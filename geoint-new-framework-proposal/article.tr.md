@@ -3,7 +3,7 @@ title: "Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef
 author: "H.P. Dalkıran"
 date: "28.11.2026"
 version: "1.3.0-onbaski"
-doi: "10.5281/zenodo.24618643"
+doi: "10.5281/zenodo.24618642"
 orcid: "0009-0003-6925-4893"
 affiliation: "Bağımsız Araştırmacı"
 contact: "polatdalkiran@gmail.com"

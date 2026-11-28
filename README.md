@@ -55,11 +55,12 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
         <strong><a href="geoint-new-framework-proposal/article.en.md">Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence</a></strong><br/>
         <sub>
           <a href="geoint-new-framework-proposal/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
-          <a href="https://doi.org/10.5281/zenodo.24618864"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="geoint-new-framework-proposal/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-Local_EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24618864"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-OSF-38B9EB?style=flat-square&logo=osf&logoColor=white" alt="arXiv PDF"/></a>
         </sub>
       </td>
-      <td align="left"><code>PENDING: 10.5281/zenodo.24618864</code></td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24618864"><code>10.5281/zenodo.24618864</code></a></td>
       <td align="center"><code>1.3.0-preprint</code></td>
       <td align="center">27.11.2026</td>
       <td align="center">28.11.2026</td>
@@ -79,18 +80,110 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
       <th align="center">Last Updated</th>
     </tr>
   </thead>
+  <tbody>
     <tr>
       <td align="left">
         <strong><a href="geoint-new-framework-proposal/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
         <sub>
           <a href="geoint-new-framework-proposal/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
-          <a href="https://doi.org/10.5281/zenodo.24618643"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="geoint-new-framework-proposal/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-Local_TR-0F766E?style=flat-square" alt="TR PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24618642"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-OSF-38B9EB?style=flat-square&logo=osf&logoColor=white" alt="arXiv PDF"/></a>
         </sub>
       </td>
-      <td align="left"><code>Published: 10.5281/zenodo.24618643</code></td>
-      <td align="center"><code>1.3.0-preprint</code></td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24618642"><code>10.5281/zenodo.24618642</code></a></td>
+      <td align="center"><code>1.3.0-onbaski</code></td>
       <td align="center">27.11.2026</td>
+      <td align="center">28.11.2026</td>
+    </tr>
+  </tbody>
+</table>
+
+### [Neukonzeption der Geointelligence: Eine siebenteilige konzeptuelle Architektur zur Trennung von Geografischer, Räumlicher, Ziel-, GeoAI-, Prädiktiver und Counter-Geointelligence](geoint-new-framework-proposal/article.de.md)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Article &amp; Publication Links</th>
+      <th align="left">DOI</th>
+      <th align="center">Version</th>
+      <th align="center">First Published</th>
+      <th align="center">Last Updated</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <strong><a href="geoint-new-framework-proposal/article.de.md">Neukonzeption der Geointelligence: Eine siebenteilige konzeptuelle Architektur zur Trennung von Geografischer, Räumlicher, Ziel-, GeoAI-, Prädiktiver und Counter-Geointelligence</a></strong><br/>
+        <sub>
+          <a href="geoint-new-framework-proposal/article.de.md"><img src="https://img.shields.io/badge/Manuscript-DE_Markdown-334155?style=flat-square" alt="DE Markdown"/></a>
+          <a href="geoint-new-framework-proposal/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-Local_DE-334155?style=flat-square" alt="DE PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24622777"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24622777"><code>10.5281/zenodo.24622777</code></a></td>
+      <td align="center"><code>1.3.0-preprint</code></td>
+      <td align="center">28.11.2026</td>
+      <td align="center">28.11.2026</td>
+    </tr>
+  </tbody>
+</table>
+
+### [Repenser le géorenseignement : une architecture conceptuelle en sept volets distinguant renseignement géographique, spatial, de ciblage, GeoAI, prédictif et contre-renseignement géospatial](geoint-new-framework-proposal/article.fr.md)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Article &amp; Publication Links</th>
+      <th align="left">DOI</th>
+      <th align="center">Version</th>
+      <th align="center">First Published</th>
+      <th align="center">Last Updated</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <strong><a href="geoint-new-framework-proposal/article.fr.md">Repenser le géorenseignement : une architecture conceptuelle en sept volets distinguant renseignement géographique, spatial, de ciblage, GeoAI, prédictif et contre-renseignement géospatial</a></strong><br/>
+        <sub>
+          <a href="geoint-new-framework-proposal/article.fr.md"><img src="https://img.shields.io/badge/Manuscript-FR_Markdown-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
+          <a href="geoint-new-framework-proposal/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-Local_FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24622833"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24622833"><code>10.5281/zenodo.24622833</code></a></td>
+      <td align="center"><code>1.3.0-prepublication</code></td>
+      <td align="center">28.11.2026</td>
+      <td align="center">28.11.2026</td>
+    </tr>
+  </tbody>
+</table>
+
+### [重构地理空间情报：区分地理情报、空间情报、目标情报、GeoAI、预测性地理空间情报与反地理空间情报的七要素概念架构](geoint-new-framework-proposal/article.zh.md)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Article &amp; Publication Links</th>
+      <th align="left">DOI</th>
+      <th align="center">Version</th>
+      <th align="center">First Published</th>
+      <th align="center">Last Updated</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <strong><a href="geoint-new-framework-proposal/article.zh.md">重构地理空间情报：区分地理情报、空间情报、目标情报、GeoAI、预测性地理空间情报与反地理空间情报的七要素概念架构</a></strong><br/>
+        <sub>
+          <a href="geoint-new-framework-proposal/article.zh.md"><img src="https://img.shields.io/badge/Manuscript-ZH_Markdown-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
+          <a href="geoint-new-framework-proposal/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-Local_ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24622868"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24622868"><code>10.5281/zenodo.24622868</code></a></td>
+      <td align="center"><code>1.3.0-preprint</code></td>
+      <td align="center">28.11.2026</td>
       <td align="center">28.11.2026</td>
     </tr>
   </tbody>

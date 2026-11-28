@@ -3,7 +3,7 @@ title: "Reframing Geointelligence: A Seven-Part Conceptual Architecture Separati
 author: "H.P. Dalkıran"
 date: "28.11.2026"
 version: "1.3.0-preprint"
-doi: "PENDING: 10.5281/zenodo.24618864"
+doi: "10.5281/zenodo.24618864"
 orcid: "0009-0003-6925-4893"
 affiliation: "Independent Researcher"
 contact: "polatdalkiran@gmail.com"
