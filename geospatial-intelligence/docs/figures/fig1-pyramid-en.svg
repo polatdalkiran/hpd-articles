@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 725" width="2400" height="1450" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Figure 1. Three-Tier Geointelligence Pyramid and Asymmetric Bidirectional Service Architecture</title>
+  <desc id="d1">Conceptual pyramid architecture placing Geographic Intelligence (Tier 1) at the base, Spatial Intelligence (Tier 2) in the middle, and Target Intelligence (Tier 3) at the apex, linked by open bottom-up supply and security-scoped top-down demand, flanked by cross-cutting Geo-AI (GAVLLM MoE) and Predictive GEOINT.</desc>
+  <defs>
+    <style>
+      .sans { font-family: "DejaVu Sans", "Liberation Sans", "Inter", Arial, sans-serif; }
+      .mono { font-family: "DejaVu Sans Mono", "Liberation Mono", Consolas, monospace; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #64748B; }
+      .fig-title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .fig-sub { font-size: 12px; fill: #475569; }
+      .tier-h { font-size: 12.0px; font-weight: 700; letter-spacing: 0.3px; }
+      .tier-s { font-size: 10.6px; fill: #1E293B; }
+      .tier-m { font-size: 9.8px; fill: #475569; }
+      .side-h { font-size: 12.6px; font-weight: 700; }
+      .side-item { font-size: 10.8px; }
+      .side-foot { font-size: 10.0px; font-style: italic; fill: #475569; }
+      .flank { font-size: 11.2px; font-weight: 700; }
+    </style>
+    <filter id="sh1" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="725" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1198" height="723" rx="11" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="36" y="34" class="sans kicker">CONCEPTUAL ARCHITECTURE · SECTION 4.4</text>
+  <text x="36" y="58" class="sans fig-title">Three-Tier Geointelligence Pyramid and Asymmetric Bidirectional Service Architecture</text>
+  <text x="36" y="78" class="sans fig-sub">Author&#x27;s conceptual architecture | Open bottom-up supply (push), scoped top-down demand (pull), and D7 protective shield</text>
+  <line x1="28" y1="90" x2="1172" y2="90" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Left Pillar: Geo-AI (MoE) -->
+  <g filter="url(#sh1)">
+    <rect x="24" y="114" width="206" height="480" rx="12" fill="#F8FAFC" stroke="#2563EB" stroke-width="2"/>
+    <rect x="24" y="114" width="206" height="6" rx="3" fill="#2563EB"/>
+    <text x="127" y="148" text-anchor="middle" class="sans side-h" fill="#1D4ED8">GEOSPATIAL AI</text>
+    <text x="127" y="167" text-anchor="middle" class="sans side-h" fill="#1D4ED8">(Geo-AI · MoE)</text>
+    <line x1="42" y1="184" x2="212" y2="184" stroke="#BFDBFE" stroke-width="1.2"/>
+    <text x="38" y="218" class="sans side-item" font-weight="700" fill="#1E3A8A">GAVLLM-cloud (Cloud)</text>
+  <text x="38" y="246" class="sans side-item" font-weight="700" fill="#1E3A8A">Geo-SLM-edge (Soldier)</text>
+  <text x="38" y="274" class="sans side-item" font-weight="700" fill="#1E3A8A">Geo-NLM-edge (Sensor)</text>
+  <text x="38" y="302" class="sans side-item" fill="#1E293B">• Spatially native MoE</text>
+  <text x="38" y="330" class="sans side-item" fill="#1E293B">• Deterministic kernel</text>
+  <text x="38" y="358" class="sans side-item" fill="#1E293B">• GAVLLM-Sentinel (D7)</text>
+  <text x="38" y="386" class="sans side-item" fill="#1E293B">• Feature &amp; info fusion</text>
+  <text x="38" y="414" class="sans side-item" fill="#1E293B">• Reporting &amp; alerts</text>
+    <line x1="42" y1="538" x2="212" y2="538" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="127" y="566" text-anchor="middle" class="sans side-foot">Cross-cutting engine across Tiers 1–3</text>
+  </g>
+
+  <!-- Right Pillar: Predictive GEOINT -->
+  <g filter="url(#sh1)">
+    <rect x="970" y="114" width="206" height="480" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+    <rect x="970" y="114" width="206" height="6" rx="3" fill="#6D28D9"/>
+    <text x="1073" y="148" text-anchor="middle" class="sans side-h" fill="#5B21B6">PREDICTIVE</text>
+    <text x="1073" y="167" text-anchor="middle" class="sans side-h" fill="#5B21B6">GEOINT (D6)</text>
+    <line x1="988" y1="184" x2="1158" y2="184" stroke="#DDD6FE" stroke-width="1.2"/>
+    <text x="984" y="222" class="sans side-item" font-weight="700" fill="#5B21B6">Geo-AI + deterministic</text>
+  <text x="984" y="253" class="sans side-item" font-weight="700" fill="#5B21B6">physical/doctrinal models</text>
+  <text x="984" y="284" class="sans side-item" fill="#1E293B">• Ingests D1–D3 outputs</text>
+  <text x="984" y="315" class="sans side-item" fill="#1E293B">• Collection experiments</text>
+  <text x="984" y="346" class="sans side-item" fill="#1E293B">• Scenario simulation</text>
+  <text x="984" y="377" class="sans side-item" fill="#1E293B">• Spatio-temporal forecast</text>
+  <text x="984" y="408" class="sans side-item" fill="#1E293B">• Continuous closed loop</text>
+    <line x1="988" y1="538" x2="1158" y2="538" stroke="#DDD6FE" stroke-width="1"/>
+    <text x="1073" y="566" text-anchor="middle" class="sans side-foot">Strategic national HQ / NSC</text>
+  </g>
+
+  <!-- Asymmetric Arrows -->
+  <line x1="252" y1="548" x2="404" y2="162" stroke="#0F766E" stroke-width="3.2" marker-end="url(#arrTeal)"/>
+  <g transform="translate(292, 340) rotate(-68)">
+    <rect x="-82" y="-22" width="164" height="38" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="0" y="-4" text-anchor="middle" class="sans flank" fill="#0F766E">Open Supply</text>
+    <text x="0" y="12" text-anchor="middle" class="sans" font-size="10.0" font-weight="600" fill="#0F766E">(Standardized Push)</text>
+  </g>
+
+  <line x1="796" y1="162" x2="948" y2="548" stroke="#B45309" stroke-width="2.8" stroke-dasharray="7 4" marker-end="url(#arrAmber)"/>
+  <g transform="translate(908, 340) rotate(68)">
+    <rect x="-82" y="-22" width="164" height="38" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="0" y="-4" text-anchor="middle" class="sans flank" fill="#B45309">Scoped Demand</text>
+    <text x="0" y="12" text-anchor="middle" class="sans" font-size="10.0" font-weight="600" fill="#B45309">(Restricted Pull)</text>
+  </g>
+
+  <!-- Pyramid Tier 3 (Apex) -->
+  <g filter="url(#sh1)">
+    <polygon points="600,100 410,258 790,258" fill="#FEF3C7" stroke="#D97706" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="600" y="208" text-anchor="middle" class="sans" font-size="10.4" font-weight="700" fill="#92400E">TIER 3 · TARGET INTELLIGENCE</text>
+    <text x="600" y="228" text-anchor="middle" class="sans" font-size="10.0" font-weight="600" fill="#1E293B">Decision-Grade GEOINT · Action Gate</text>
+    <text x="600" y="246" text-anchor="middle" class="sans" font-size="9.2" fill="#475569">Confidence bounds, CDE, legal &amp; COA matrix</text>
+  </g>
+
+  <!-- Pyramid Tier 2 (Middle) -->
+  <g filter="url(#sh1)">
+    <polygon points="410,274 790,274 862,422 338,422" fill="#D9F3EF" stroke="#0F766E" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="600" y="316" text-anchor="middle" class="sans tier-h" fill="#0F766E">TIER 2 · SPATIAL INTELLIGENCE (Dynamic GEOINT)</text>
+    <text x="600" y="352" text-anchor="middle" class="sans tier-s">Living actors, mobile platforms &amp; relocatable tactical objects</text>
+    <text x="600" y="384" text-anchor="middle" class="sans tier-m">Multi-INT fusion (IMINT / SIGINT / HUMINT / OSINT) anchored on Tier 1</text>
+  </g>
+
+  <!-- Pyramid Tier 1 (Base) -->
+  <g filter="url(#sh1)">
+    <polygon points="324,438 876,438 940,594 260,594" fill="#E0ECFF" stroke="#1E3A5F" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="600" y="480" text-anchor="middle" class="sans tier-h" fill="#1E3A5F">TIER 1 · GEOGRAPHIC INTELLIGENCE (Foundational GEOINT)</text>
+    <text x="600" y="518" text-anchor="middle" class="sans tier-s">Natural &amp; fixed artificial entities • n-dimensional attributes (spatial, spectral, human)</text>
+    <text x="600" y="552" text-anchor="middle" class="sans tier-m">Static / semi-static Foundation Data • Location is only one attribute (Mapping Agencies)</text>
+  </g>
+
+  <!-- Bottom Protective Bar: D7 Counter-GEOINT & GAVLLM-Sentinel -->
+  <g filter="url(#sh1)">
+    <rect x="24" y="616" width="1152" height="66" rx="10" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.8"/>
+    <rect x="24" y="616" width="8" height="66" rx="3" fill="#BE123C"/>
+    <text x="600" y="641" text-anchor="middle" class="sans" font-size="12.2" font-weight="700" fill="#9F1239">D7 · COUNTER-GEOSPATIAL INTELLIGENCE (COUNTER-GEOINT) &amp; GAVLLM-SENTINEL SHIELD</text>
+    <text x="600" y="663" text-anchor="middle" class="sans" font-size="11.0" fill="#1E293B">Physical Terrain Decoys / Mock-Ups  •  Digital Geospatial Data Pollution  •  GNSS/PNT Manipulation  •  OSINT Bot-Poisoning Defense</text>
+  </g>
+
+  <text x="600" y="706" text-anchor="middle" class="sans" font-size="10.6" fill="#64748B">Source: Author&#x27;s conceptual architecture; aligned with open service &amp; fundamental theme standards (UN-GGIM, 2018–2019) and NGA layering principles (2018).</text>
+</svg>

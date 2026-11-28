@@ -1,0 +1,73 @@
+# HPD Articles — Independent Research Repository
+
+*[Türkçe sürüm için tıklayın (README.tr.md)](README.tr.md)*
+
+Welcome to **HPD Articles**, an open-access repository of conceptual, theoretical, and applied research manuscripts authored by **H.P. Dalkıran**.
+
+---
+
+## Author & Independence Statement
+
+- **Independent Researcher:** All manuscripts, frameworks, and analyses in this repository are written from the perspective of an independent researcher and thinker.
+- **No Institutional Affiliation:** The ideas, definitions, and arguments presented here do not bind any person, institution, or organization, and do not represent any group, structure, or official doctrine.
+
+## Copyright, Citation & Attribution
+
+- **Respect for Intellectual Property:** This repository strictly respects copyright and quotation/citation rights. Third-party full-text documents are never redistributed.
+- **Prompt Attribution:** If any unintentional omission or attribution issue is demonstrated with evidence, the relevant person(s) or source(s) will be promptly credited and corrected.
+- **Cloning & Reuse:** You are welcome to clone, share, and build upon this repository, **provided that proper reference and attribution are given** to the original work and author (see individual article licenses, e.g., CC BY 4.0).
+
+## AI Assistance & Ethical Transparency
+
+- **Active & Transparent AI Use:** Artificial intelligence tools are actively used in this repository for literature discovery, indexing, verification scripting, editorial drafting, and simulation.
+- **Evolving Global Ethics:** Because global ethical standards for AI-assisted scholarship are still evolving and not yet fully standardized, this work strives to adhere to the highest possible standards of transparency, human authorship responsibility, and honest AI disclosure. All original concepts, theoretical frameworks, and final scholarly responsibility belong solely to the author.
+
+## Invitation to Contribute
+
+This repository is **open to researchers, thinkers, and practitioners** who wish to critique, test, refine, or contribute to these ideas. Constructive dialogue, peer critique, and collaborative contributions are warmly welcomed.
+
+- **Contact:** `polatdalkiran@gmail.com`
+- **Repository:** `https://github.com/polatdalkiran/hpd-articles`
+
+---
+
+## Article Index
+
+<!-- ARTICLE-INDEX:START -->
+<!-- ARTICLE-CARD:geospatial-intelligence:START -->
+<div align="left">
+
+### [Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence](geospatial-intelligence/article.en.md)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Article &amp; Publication Links</th>
+      <th align="left">DOI</th>
+      <th align="center">Version</th>
+      <th align="center">First Published</th>
+      <th align="center">Last Updated</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <strong><a href="geospatial-intelligence/article.en.md">Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence</a></strong><br/>
+        <sub>
+          <a href="geospatial-intelligence/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
+          <a href="geospatial-intelligence/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
+          <a href="#pending-zenodo-pdf"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><code>PENDING: DOI</code></td>
+      <td align="center"><code>1.3.0-preprint</code></td>
+      <td align="center">27.11.2026</td>
+      <td align="center">28.11.2026</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+<!-- ARTICLE-CARD:geospatial-intelligence:END -->
+<!-- ARTICLE-INDEX:END -->

@@ -1,0 +1,27 @@
+# Ignore all root-level files/folders by default so only explicit READMEs and articles upload to GitHub
+/*
+!.gitignore
+!README.md
+!README.*.md
+!geospatial-intelligence/
+
+# Global non-publishable tooling, local agent/CLI state, caches, and third-party sources
+**/.codebase-memory/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.serena/
+**/.agents/
+**/.claude/
+**/.shared/
+**/AGENTS.md
+**/CLAUDE.md
+**/resources/
+
+# geospatial-intelligence: only publish docs/, research/, scripts/, and assembled article.*.md
+geospatial-intelligence/*
+!geospatial-intelligence/article.*.md
+!geospatial-intelligence/docs/
+!geospatial-intelligence/research/
+!geospatial-intelligence/scripts/

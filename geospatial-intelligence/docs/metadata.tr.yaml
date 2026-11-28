@@ -1,0 +1,22 @@
+---
+title: "Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari"
+author: "H.P. Dalkıran"
+date: "28.11.2026"
+version: "1.3.0-onbaski"
+affiliation: "Bağımsız Araştırmacı"
+contact: "polatdalkiran@gmail.com"
+correspondence: "H.P. Dalkıran — polatdalkiran@gmail.com"
+repository: "https://github.com/polatdalkiran/hpd-articles/"
+funding: "Bağımsız araştırma; herhangi bir dış finansman alınmamıştır."
+competing_interests: "Yazar tarafından beyan edilen herhangi bir çıkar çatışması yoktur."
+data_repository: "https://github.com/polatdalkiran/hpd-articles/ (geospatial-intelligence). Kaynak manifestleri research/sources/, alıntı doğrulamalı kanıt kayıtları research/evidence/, araştırma protokolü research/geoint/protocol.md, 18 çift dilli vektör şekil üretim betiği scripts/generate_figures.py ve eşlik eden stratejik zihin deneyi alt projesi scenario/ konumundadır. resources/library/ ve resources/ontology/ altındaki üçüncü taraf tam metin belgeler ve dökümler yeniden dağıtılmamaktadır."
+author_verification: "Yazar incelemesine hazır önbaskı taslağı. Tüm özgün kavram tanımları (D7 Karşı Coğrafi İstihbarat, GAVLLM (Bulut Tabanlı) / GSLM (Mobil) / GNLM (uç) ve GAVLLM-S (Sentinel) dâhil), konumsal farkındalıklı görsel modeller için ontolojik temellendirme (Bölüm 5), satranç analojisi, dört sorulu Coğrafi İstihbarat Yelpazesi ('Karara esas seçeneklerim neler?' dâhil) ve stratejik zihin deneyi senaryosu tamamen yazara aittir; dergi gönderimi öncesinde her alıntı, atıf ve doktrinel yorumun nihai doğrulama sorumluluğu yazardadır."
+contributors:
+  - "H.P. Dalkıran — Yazar (özgün kavramsal çerçeve, Karşı Coğrafi İstihbarat dâhil yedi temel tanım, GAVLLM (Bulut Tabanlı) / GSLM (Mobil) / GNLM (uç) vd GAVLLM-S (Sentinel)  MoE mimarisi, konumsal farkındalıklı görsel modeller için ontolojik temellendirme ve nöro-sembolik uygulama hattı, üç katmanlı piramit ve asimetrik servis modeli, satranç analojisi, dört sorulu coğrafi istihbarat yelpazesi ve karar seçenekleri kapısı, stratejik senaryo zihin deneyi, kapsam kararları ve nihai bilimsel sorumluluk)"
+  - "Yapay Zekâ Araştırma Asistanı (Antigravity / Büyük Dil Modeli, yazar değildir) — Firecrawl destekli açık web taraması, açık akademik API sorgulaması, belge dizinleme, birebir alıntı doğrulama betikleri, şekil üretim betikleri, editoryal taslak desteği ve yazar yönlendirmesi altında çoklu ajan senaryo simülasyonu"
+license: "CC BY 4.0 — Bu çalışmaya atıf yapılarak kullanımı, paylaşımı ve uyarlanması serbesttir"
+privacy_policy: "Açık erişimli kavramsal ve doktrinel önbaskı. İnsan katılımcı veya kişisel veri toplanmamıştır; tüm atıflar kamuya açık yasalar, askerî doktrinler, kamu denetim raporları ve bilimsel yayınlara dayanmaktadır."
+keywords: "coğrafi istihbarat; konumsal istihbarat; hedef istihbaratı; karşı coğrafi istihbarat; Counter-GEOINT; GEOINT; coğrafi yapay zekâ; GAVLLM; GAVLLM-Sentinel; çoklu uzman mimarisi; uç SLM; nano dil modeli; tahminsel coğrafi istihbarat; karar seçenekleri; coğrafi jamming; faaliyet temelli istihbarat; ontoloji; bilgi grafı; TBox; ABox; açık dünya varsayımı; nöro-sembolik yapay zekâ; konumsal farkındalıklı görsel modeller; askerî doktrin; kurumsal yönetişim"
+ai_disclaimer: "Henüz hakem değerlendirmesinden geçmemiş önbaskıdır. Şeffaf yapay zekâ teknik ve editoryal desteğiyle (yazar değildir) hazırlanmıştır. Tüm özgün fikirler, tanımlar ve kuramsal çerçeve bütünüyle yazara aittir; yapay zekâ sistemleri hata üretebilir ve nihai doğruluk sorumluluğu yazara aittir."
+contribution_invitation: "Bilimsel ve doktrinel değerlendirmeye açık çağrı: istihbarat araştırmacıları, savunma doktrini uzmanları, geomatik mühendisleri ve GeoAI akademisyenleri tanım ve hipotezleri eleştirmek ve sınamak için polatdalkiran@gmail.com üzerinden katkı sunmaya davetlidir."
+---

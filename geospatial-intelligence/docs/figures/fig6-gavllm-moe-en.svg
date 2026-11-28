@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="2560" height="1300" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" role="img" aria-labelledby="t6 d6">
+  <title id="t6">Figure 6. Stratified GAVLLM-cloud, Geo-SLM-edge, and Geo-NLM-edge Mixture-of-Experts Architecture</title>
+  <desc id="d6">Stratified geospatial-aware Mixture-of-Experts architecture showing GAVLLM-cloud with sparse domain experts coupled to a deterministic geodetic verification kernel, distilled down to tactical and dismounted-soldier Geo-SLM-edge units and ultra-low-SWaP embedded sensor Geo-NLM-edge nodes.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: "DejaVu Sans", "Liberation Sans", "Inter", Arial, sans-serif; }
+      .mono { font-family: "DejaVu Sans Mono", "Liberation Mono", Consolas, monospace; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #64748B; }
+      .fig-title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .band-tag { font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; }
+      .band-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .band-sub { font-size: 11.4px; fill: #475569; }
+      .box-t { font-size: 10.8px; font-weight: 700; fill: #0F172A; }
+      .box-s { font-size: 9.8px; fill: #475569; }
+      .kern-t { font-size: 10.8px; font-weight: 700; fill: #FFFFFF; }
+      .kern-l { font-size: 10.0px; fill: #E2E8F0; }
+      .arrow-lbl { font-size: 10.8px; font-weight: 700; }
+    </style>
+
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrDown" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrUp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrBi" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="650" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1278" height="648" rx="11" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="36" y="34" class="sans kicker">GEO-AI ARCHITECTURE · SECTION 4.5.1</text>
+  <text x="36" y="58" class="sans fig-title">Geospatial-Aware VLLM MoE: GAVLLM-cloud / SLM-edge / NLM-edge</text>
+  <line x1="28" y1="70" x2="1252" y2="70" stroke="#E2E8F0" stroke-width="1"/>
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="88" width="996" height="202" rx="12" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.8"/>
+    <rect x="32" y="88" width="996" height="6" rx="3" fill="#1E3A5F"/>
+    <text x="50" y="112" class="mono band-tag" fill="#1E3A5F">ECHELON 1 · STRATEGIC &amp; OPERATIONAL CLOUD</text>
+    <text x="50" y="133" class="sans band-title">GAVLLM-cloud (Spatially Native MoE Vision-Large Language Model)</text>
+    <text x="50" y="151" class="sans band-sub">Replaces bolt-on RAG wrappers with coordinate-grounded sparse experts offloading multi-step geoprocessing</text>
+
+    <rect x="50" y="164" width="596" height="112" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+    <text x="348" y="182" text-anchor="middle" class="mono band-tag" fill="#1D4ED8">SPARSE GEOSPATIAL MoE ROUTER</text>
+
+    <rect x="60" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="115" y="220" text-anchor="middle" class="sans box-t">D1 Photogram.</text>
+    <text x="115" y="242" text-anchor="middle" class="sans box-s">Foundation &amp; DSM</text>
+
+    <rect x="177" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="232" y="220" text-anchor="middle" class="sans box-t">D2 Multi-INT</text>
+    <text x="232" y="242" text-anchor="middle" class="sans box-s">Track &amp; fusion</text>
+
+    <rect x="294" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="349" y="220" text-anchor="middle" class="sans box-t">D3 Target/CDE</text>
+    <text x="349" y="242" text-anchor="middle" class="sans box-s">Options &amp; conf.</text>
+
+    <rect x="411" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="466" y="220" text-anchor="middle" class="sans box-t">D6 Forecast</text>
+    <text x="466" y="242" text-anchor="middle" class="sans box-s">Sim &amp; collection</text>
+
+    <rect x="528" y="194" width="110" height="70" rx="6" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.3"/>
+    <text x="583" y="220" text-anchor="middle" class="sans box-t" fill="#9F1239">Sentinel (D7)</text>
+    <text x="583" y="242" text-anchor="middle" class="sans box-s">Counter-GEOINT</text>
+
+    <line x1="650" y1="212" x2="680" y2="212" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrBi)"/>
+    <line x1="680" y1="232" x2="650" y2="232" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrBi)"/>
+
+    <rect x="684" y="164" width="328" height="112" rx="8" fill="#0F172A" stroke="#EA580C" stroke-width="1.6"/>
+    <text x="848" y="186" text-anchor="middle" class="mono kern-t">DETERMINISTIC GEODETIC &amp; PHYSICS KERNEL</text>
+    <text x="698" y="212" class="sans kern-l">• Exact WGS84 / GGRF datum &amp; projection lock</text>
+    <text x="698" y="234" class="sans kern-l">• Anti-hallucination geometry, LOS &amp; slope check</text>
+    <text x="698" y="256" class="sans kern-l">• OGC/ISO schema &amp; human-governed V&amp;V gate</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="318" width="996" height="132" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.8"/>
+    <rect x="32" y="318" width="996" height="6" rx="3" fill="#0F766E"/>
+    <text x="50" y="342" class="mono band-tag" fill="#0F766E">ECHELON 2 · TACTICAL &amp; DISMOUNTED SOLDIER EDGE (DDIL AUTONOMOUS)</text>
+    <text x="50" y="363" class="sans band-title">Geo-SLM-edge (Distilled Geospatial Small Language Model)</text>
+
+    <rect x="50" y="376" width="308" height="58" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+    <text x="204" y="400" text-anchor="middle" class="sans box-t">Command Vehicles &amp; UAV GCS</text>
+    <text x="204" y="419" text-anchor="middle" class="sans box-s">Local multi-INT context &amp; corridor routing</text>
+
+    <rect x="376" y="376" width="308" height="58" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+    <text x="530" y="400" text-anchor="middle" class="sans box-t">Dismounted Soldier Compute</text>
+    <text x="530" y="419" text-anchor="middle" class="sans box-s">Offline defilade, LOS &amp; micro-terrain cues</text>
+
+    <rect x="702" y="376" width="310" height="58" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+    <text x="857" y="400" text-anchor="middle" class="sans box-t">Local Deterministic Lock</text>
+    <text x="857" y="419" text-anchor="middle" class="sans box-s">Pre-cached D1 tiles &amp; offline MGRS kernel</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="476" width="996" height="126" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="32" y="476" width="996" height="6" rx="3" fill="#D97706"/>
+    <text x="50" y="500" class="mono band-tag" fill="#B45309">ECHELON 3 · EMBEDDED SENSOR &amp; MICRO-EDGE (ULTRA-LOW SWaP)</text>
+    <text x="50" y="520" class="sans band-title">Geo-NLM-edge (Spatial, Situational &amp; Environmental Nano Model)</text>
+
+    <rect x="50" y="532" width="308" height="56" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+    <text x="204" y="555" text-anchor="middle" class="sans box-t">Unattended Ground Sensors</text>
+    <text x="204" y="574" text-anchor="middle" class="sans box-s">Seismic/acoustic local anomaly gating</text>
+
+    <rect x="376" y="532" width="308" height="56" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+    <text x="530" y="555" text-anchor="middle" class="sans box-t">Micro-UAV &amp; EO/IR Nodes</text>
+    <text x="530" y="574" text-anchor="middle" class="sans box-s">Fog/occlusion alerts &amp; burst filtering</text>
+
+    <rect x="702" y="532" width="310" height="56" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+    <text x="857" y="555" text-anchor="middle" class="sans box-t">Hardware PNT / IMU Stamp</text>
+    <text x="857" y="574" text-anchor="middle" class="sans box-s">Low-bandwidth encrypted burst uplink</text>
+  </g>
+
+  <line x1="1078" y1="115" x2="1078" y2="565" stroke="#2563EB" stroke-width="2.8" stroke-dasharray="6 3" marker-end="url(#arrDown)"/>
+  <text x="1096" y="210" class="sans arrow-lbl" fill="#1D4ED8">Distillation &amp;</text>
+  <text x="1096" y="226" class="sans arrow-lbl" fill="#1D4ED8">Signed Updates</text>
+
+  <line x1="1056" y1="565" x2="1056" y2="115" stroke="#0F766E" stroke-width="2.8" marker-end="url(#arrUp)"/>
+  <text x="1096" y="425" class="sans arrow-lbl" fill="#0F766E">Verified Geo-Tagged</text>
+  <text x="1096" y="441" class="sans arrow-lbl" fill="#0F766E">Telemetry Upflow</text>
+
+  <text x="640" y="630" text-anchor="middle" class="sans" font-size="10.4" fill="#64748B">Source: Author&#x27;s original GAVLLM-cloud / SLM-edge / NLM-edge architecture (Section 4.5.1). VLLM denotes Vision-Large Language Model (distinct from vLLM runtime).</text>
+</svg>

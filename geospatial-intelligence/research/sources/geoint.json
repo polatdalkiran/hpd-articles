@@ -1,0 +1,144 @@
+[
+  {
+    "id": "nga-geoint-basic-doctrine-2018",
+    "title": "GEOINT Basic Doctrine, Publication 1.0",
+    "authors": [
+      "National Geospatial-Intelligence Agency"
+    ],
+    "year": 2018,
+    "venue": "National System for Geospatial Intelligence",
+    "url": "https://www.nga.mil/assets/files/170901-038_GEOINT_Basic_Doctrine_Pub_1.pdf",
+    "pdf_url": "https://www.nga.mil/assets/files/170901-038_GEOINT_Basic_Doctrine_Pub_1.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G3"
+    ]
+  },
+  {
+    "id": "jp-2-03-2012-geoint-joint-ops",
+    "title": "Joint Publication 2-03: Geospatial Intelligence in Joint Operations",
+    "authors": [
+      "US Joint Chiefs of Staff"
+    ],
+    "year": 2012,
+    "venue": "Joint Publication 2-03",
+    "url": "https://edocs.nps.edu/2012/December/joint%20pub%202_03.pdf",
+    "pdf_url": "https://edocs.nps.edu/2012/December/joint%20pub%202_03.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2"
+    ]
+  },
+  {
+    "id": "nato-aap-06-2020-glossary",
+    "title": "AAP-06 (2020) NATO Glossary of Terms and Definitions (English and French)",
+    "authors": [
+      "NATO"
+    ],
+    "year": 2020,
+    "venue": "NATO Standardization Office",
+    "url": "https://www.coemed.org/files/stanags/05_AAP/AAP-06_2020_EF_(1).pdf",
+    "pdf_url": "https://www.coemed.org/files/stanags/05_AAP/AAP-06_2020_EF_(1).pdf",
+    "countries": [],
+    "type": "report",
+    "propositions": [
+      "G2"
+    ]
+  },
+  {
+    "id": "uk-jdp-2-00-ed4",
+    "title": "JDP 2-00 Understanding and Intelligence Support to Joint Operations, Edition 4",
+    "authors": [
+      "UK Ministry of Defence"
+    ],
+    "year": 2023,
+    "venue": "Joint Doctrine Publication 2-00",
+    "url": "https://assets.publishing.service.gov.uk/media/653a4b0780884d0013f71bb0/JDP_2_00_Ed_4_web.pdf",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/653a4b0780884d0013f71bb0/JDP_2_00_Ed_4_web.pdf",
+    "countries": [
+      "GB"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2"
+    ]
+  },
+  {
+    "id": "uk-jdp-0-01-1-terminology",
+    "title": "JDP 0-01.1 UK Terminology Supplement to NATOTerm",
+    "authors": [
+      "UK Ministry of Defence"
+    ],
+    "year": 2025,
+    "venue": "Joint Doctrine Publication 0-01.1",
+    "url": "https://assets.publishing.service.gov.uk/media/67e67ba896745eff958c9fd2/JDP_0_01_1_UK_Terminology_NATOTerm.pdf",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/67e67ba896745eff958c9fd2/JDP_0_01_1_UK_Terminology_NATOTerm.pdf",
+    "countries": [
+      "GB"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2"
+    ]
+  },
+  {
+    "id": "jamestown-pla-battlefield-recon",
+    "title": "Mapping Everything, Everywhere at Once: Examining New Advances in PLA Battlefield Reconnaissance Capabilities",
+    "authors": [
+      "The Jamestown Foundation"
+    ],
+    "year": null,
+    "venue": "China Brief",
+    "url": "https://jamestown.org/mapping-everything-everywhere-at-once-examining-new-advances-in-pla-battlefield-reconnaissance-capabilities/",
+    "countries": [
+      "CN"
+    ],
+    "type": "study",
+    "propositions": [
+      "G6"
+    ]
+  },
+  {
+    "id": "ndu-china-ssf-force-new-era",
+    "title": "China's Strategic Support Force: A Force for a New Era",
+    "authors": [
+      "Costello, John",
+      "McReynolds, Joe"
+    ],
+    "year": 2018,
+    "venue": "China Strategic Perspectives 13, Institute for National Strategic Studies, National Defense University Press",
+    "url": "https://ndupress.ndu.edu/Portals/68/Documents/stratperspective/china/china-perspectives_13.pdf",
+    "pdf_url": "https://ndupress.ndu.edu/Portals/68/Documents/stratperspective/china/china-perspectives_13.pdf",
+    "countries": [
+      "CN"
+    ],
+    "type": "study",
+    "propositions": [
+      "G6"
+    ]
+  },
+  {
+    "id": "usc-10-467-geospatial-intelligence",
+    "title": "10 U.S.C. 467: Geospatial intelligence",
+    "authors": [
+      "United States Code"
+    ],
+    "year": 2021,
+    "venue": "Title 10, United States Code",
+    "url": "https://www.law.cornell.edu/uscode/text/10/467",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2"
+    ]
+  }
+]

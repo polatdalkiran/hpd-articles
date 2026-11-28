@@ -1,0 +1,147 @@
+[
+  {
+    "id": "janowicz-2020-geoai-spatially-explicit",
+    "title": "GeoAI: spatially explicit artificial intelligence techniques for geographic knowledge discovery and beyond",
+    "authors": [
+      "Janowicz, Krzysztof",
+      "Gao, Song",
+      "McKenzie, Grant",
+      "Hu, Yingjie",
+      "Bhaduri, Budhendra"
+    ],
+    "year": 2020,
+    "venue": "International Journal of Geographical Information Science",
+    "doi": "10.1080/13658816.2019.1684500",
+    "url": "https://doi.org/10.1080/13658816.2019.1684500",
+    "pdf_url": "https://www.osti.gov/servlets/purl/1619012",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H4"
+    ]
+  },
+  {
+    "id": "li-2022-geoai-large-scale-image",
+    "title": "GeoAI for Large-Scale Image Analysis and Machine Vision: Recent Progress of Artificial Intelligence in Geography",
+    "authors": [
+      "Li, Wenwen",
+      "Hsu, Chia-Yu"
+    ],
+    "year": 2022,
+    "venue": "ISPRS International Journal of Geo-Information",
+    "doi": "10.3390/ijgi11070385",
+    "url": "https://www.mdpi.com/2220-9964/11/7/385",
+    "pdf_url": "https://www.mdpi.com/2220-9964/11/7/385/pdf",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H4"
+    ]
+  },
+  {
+    "id": "liu-2024-change-agent-rs",
+    "title": "Change-Agent: Towards Interactive Comprehensive Remote Sensing Change Interpretation and Analysis",
+    "authors": [
+      "Liu, Chenyang",
+      "Chen, Keyan",
+      "Zhang, Haotian",
+      "Qi, Zipeng",
+      "Zou, Zhengxia",
+      "Shi, Zhenwei"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint 2403.19646",
+    "url": "https://arxiv.org/abs/2403.19646",
+    "pdf_url": "https://arxiv.org/pdf/2403.19646",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H4"
+    ]
+  },
+  {
+    "id": "hegre-2019-views-early-warning",
+    "title": "ViEWS: A political violence early-warning system",
+    "authors": [
+      "Hegre, Havard",
+      "Allansson, Marie",
+      "Basedau, Matthias",
+      "Colaresi, Michael",
+      "Croicu, Mihai",
+      "Fjelde, Hanne",
+      "Hoyles, Frederick",
+      "Hultman, Lisa",
+      "Hogbladh, Stina",
+      "Jansen, Remco",
+      "Mouhleb, Naima",
+      "Muhammad, Sayyed Auwn",
+      "Nilsson, Desiree",
+      "Nygard, Havard Mokleiv",
+      "Olafsdottir, Gudlaug",
+      "Petrozza, Kristina",
+      "Randahl, David",
+      "Roder, Espen Geelmuyden",
+      "Schneider, Gerald",
+      "von Uexkull, Nina",
+      "Vesco, Paola"
+    ],
+    "year": 2019,
+    "venue": "Journal of Peace Research",
+    "doi": "10.1177/0022343319823860",
+    "url": "https://journals.sagepub.com/doi/10.1177/0022343319823860",
+    "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/0022343319823860",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H3"
+    ]
+  },
+  {
+    "id": "hegre-2021-views2020",
+    "title": "ViEWS2020: Revising and evaluating the ViEWS political Violence Early-Warning System",
+    "authors": [
+      "Hegre, Havard",
+      "Bell, Curtis",
+      "Colaresi, Michael",
+      "Croicu, Mihai",
+      "Hoyles, Frederick",
+      "Jansen, Remco",
+      "Leis, Maxine Ria",
+      "Lindqvist-McGowan, Angelica",
+      "Randahl, David",
+      "Roder, Espen Geelmuyden",
+      "Vesco, Paola"
+    ],
+    "year": 2021,
+    "venue": "Journal of Peace Research",
+    "doi": "10.1177/0022343320962157",
+    "url": "https://journals.sagepub.com/doi/10.1177/0022343320962157",
+    "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/0022343320962157",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H3"
+    ]
+  },
+  {
+    "id": "li-2024-rs-spatiotemporal-vlm",
+    "title": "Remote Sensing SpatioTemporal Vision-Language Models: A Comprehensive Survey",
+    "authors": [
+      "Liu, Chenyang",
+      "Zhang, Jiafan",
+      "Chen, Keyan",
+      "Wang, Man",
+      "Zou, Zhengxia",
+      "Shi, Zhenwei"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint 2412.02573",
+    "url": "https://arxiv.org/abs/2412.02573",
+    "pdf_url": "https://arxiv.org/pdf/2412.02573",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H4"
+    ]
+  }
+]

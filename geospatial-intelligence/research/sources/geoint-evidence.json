@@ -1,0 +1,144 @@
+[
+  {
+    "id": "gao-13-94-geospatial-duplication",
+    "title": "Geospatial Information: OMB and Agencies Need to Make Coordination a Priority to Reduce Duplication",
+    "authors": [
+      "US Government Accountability Office"
+    ],
+    "year": 2013,
+    "venue": "GAO-13-94",
+    "url": "https://www.gao.gov/products/gao-13-94",
+    "pdf_url": "https://www.gao.gov/assets/gao-13-94-highlights.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "H1"
+    ]
+  },
+  {
+    "id": "gao-15-193-geospatial-duplication",
+    "title": "Geospatial Data: Progress Needed on Identifying Expenditures, Building and Utilizing a Data Infrastructure, and Reducing Duplicative Efforts",
+    "authors": [
+      "US Government Accountability Office"
+    ],
+    "year": 2015,
+    "venue": "GAO-15-193",
+    "url": "https://www.gao.gov/products/gao-15-193",
+    "pdf_url": "https://www.gao.gov/assets/gao-15-193.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "H1"
+    ]
+  },
+  {
+    "id": "llinas-2014-abi-foundations",
+    "title": "Foundational technologies for activity-based intelligence: a review",
+    "authors": [
+      "Llinas, James",
+      "Scrofani, James"
+    ],
+    "year": 2014,
+    "venue": "Naval Postgraduate School",
+    "url": "https://calhoun.nps.edu/server/api/core/bitstreams/b2675077-9f04-470e-a311-b498ab8458db/content",
+    "pdf_url": "https://calhoun.nps.edu/server/api/core/bitstreams/b2675077-9f04-470e-a311-b498ab8458db/content",
+    "countries": [
+      "US"
+    ],
+    "type": "study",
+    "propositions": [
+      "H2"
+    ]
+  },
+  {
+    "id": "ndu-jfq77-abi-revolutionizing",
+    "title": "Activity-Based Intelligence: Revolutionizing Military Intelligence Analysis",
+    "authors": [
+      "Atwood, Chandler P."
+    ],
+    "year": 2015,
+    "venue": "Joint Force Quarterly 77",
+    "url": "https://ndupress.ndu.edu/portals/68/documents/jfq/jfq-77/jfq-77_24-33_atwood.pdf",
+    "pdf_url": "https://ndupress.ndu.edu/portals/68/documents/jfq/jfq-77/jfq-77_24-33_atwood.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "study",
+    "propositions": [
+      "H2"
+    ],
+    "pages": "24-33"
+  },
+  {
+    "id": "radford-2022-views-conflict-forecasting",
+    "title": "High Resolution Conflict Forecasting with Spatial Convolutions and Long Short-Term Memory",
+    "authors": [
+      "Radford, Benjamin J."
+    ],
+    "year": 2022,
+    "venue": "International Interactions",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/03050629.2022.2031182",
+    "pdf_url": "https://www.benradford.com/images/publications/ViEWS_paper_Radford.pdf",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H3"
+    ],
+    "volume": "48",
+    "pages": "739-758"
+  },
+  {
+    "id": "yerzhanuly-2025-deepfake-geography",
+    "title": "Deepfake Geography: Detecting AI-Generated Satellite Images",
+    "authors": [
+      "Yerzhanuly, Mansur"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint 2511.17766",
+    "url": "https://arxiv.org/html/2511.17766v1",
+    "pdf_url": "https://arxiv.org/html/2511.17766v1",
+    "countries": [],
+    "type": "study",
+    "propositions": [
+      "H4"
+    ]
+  },
+  {
+    "id": "breakingdefense-2025-maven-targeting-timelines",
+    "title": "AI unchained: NGA's Maven tool significantly decreasing time to targeting, agency chief says",
+    "authors": [
+      "Hitchens, Theresa"
+    ],
+    "year": 2025,
+    "venue": "Breaking Defense",
+    "url": "https://breakingdefense.com/2025/05/ai-unchained-ngas-maven-tool-significantly-decreasing-time-to-targeting-agency-chief-says/",
+    "countries": [
+      "US"
+    ],
+    "type": "news",
+    "propositions": [
+      "H5"
+    ]
+  },
+  {
+    "id": "airwars-maven-dawn-civilian-harm",
+    "title": "Maven's dawn: Introduction of AI to U.S. targeting saw increased civilian harm",
+    "authors": [
+      "Airwars"
+    ],
+    "year": 2026,
+    "venue": "Airwars",
+    "url": "https://airwars.org/maven-s-dawn-introduction-of-ai-to-u-s-military-targeting-saw-increased-civilian-harm",
+    "countries": [
+      "US"
+    ],
+    "type": "news",
+    "propositions": [
+      "H5"
+    ]
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "grau-bartles-2016-russian-way-of-war",
+    "title": "The Russian Way of War: Force Structure, Tactics, and Modernization of the Russian Ground Forces",
+    "authors": [
+      "Grau, Lester W.",
+      "Bartles, Charles K."
+    ],
+    "year": 2016,
+    "venue": "U.S. Army Foreign Military Studies Office (FMSO)",
+    "url": "https://www.armyupress.army.mil/Portals/7/Hot%20Spots/Documents/Russia/2017-07-The-Russian-Way-of-War-Grau-Bartles.pdf",
+    "pdf_url": "https://www.armyupress.army.mil/Portals/7/Hot%20Spots/Documents/Russia/2017-07-The-Russian-Way-of-War-Grau-Bartles.pdf",
+    "countries": [
+      "RU"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G5"
+    ]
+  },
+  {
+    "id": "boston-massicot-2017-russian-way-of-warfare",
+    "title": "The Russian Way of Warfare: A Primer",
+    "authors": [
+      "Boston, Scott",
+      "Massicot, Dara"
+    ],
+    "year": 2017,
+    "venue": "RAND Corporation, PE-231",
+    "url": "https://www.rand.org/pubs/perspectives/PE231.html",
+    "pdf_url": "https://www.rand.org/content/dam/rand/pubs/perspectives/PE200/PE231/RAND_PE231.pdf",
+    "countries": [
+      "RU"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G5"
+    ]
+  },
+  {
+    "id": "cna-2024-central-brain-russian-armed-forces",
+    "title": "The Central Brain of the Russian Armed Forces: The Modern Russian General Staff in Institutional Context",
+    "authors": [
+      "Waller, Julian G.",
+      "Gorenburg, Dmitry"
+    ],
+    "year": 2024,
+    "venue": "CNA Occasional Paper (DOP-2024-U-038956-1Rev)",
+    "url": "https://www.cna.org/reports/2024/10/The-Central-Brain-of-the-Russian-Armed-Forces.pdf",
+    "pdf_url": "https://www.cna.org/reports/2024/10/The-Central-Brain-of-the-Russian-Armed-Forces.pdf",
+    "countries": [
+      "RU"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G5"
+    ]
+  },
+  {
+    "id": "cna-2023-russia-space-ukraine",
+    "title": "The Role of Space in Russia's Operations in Ukraine",
+    "authors": [
+      "Connell, Michael"
+    ],
+    "year": 2023,
+    "venue": "CNA Occasional Paper (IOP-2023-U-035989-1Rev)",
+    "url": "https://www.cna.org/reports/2023/11/Role-of-Space-in-Russias-Operations-in-Ukraine.pdf",
+    "pdf_url": "https://www.cna.org/reports/2023/11/Role-of-Space-in-Russias-Operations-in-Ukraine.pdf",
+    "countries": [
+      "RU"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G5"
+    ]
+  },
+  {
+    "id": "rusi-2026-russia-precision-strike",
+    "title": "The Evolution of Russia's Precision Strike: Adopting Mass Precision",
+    "authors": [
+      "Kaushal, Sidharth",
+      "Cranny-Evans, Sam"
+    ],
+    "year": 2026,
+    "venue": "Royal United Services Institute (RUSI) Research Paper",
+    "url": "https://static.rusi.org/the-evolution-of-russias-precision-strike_1.pdf",
+    "pdf_url": "https://static.rusi.org/the-evolution-of-russias-precision-strike_1.pdf",
+    "countries": [
+      "RU"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G5",
+      "H5"
+    ]
+  },
+  {
+    "id": "casi-2024-plaasf-base-37-geospatial",
+    "title": "PLA Aerospace Force Base 37: An Open-Source Case Study in Integrating Geospatial Data",
+    "authors": [
+      "Eveleth, Decker"
+    ],
+    "year": 2024,
+    "venue": "Air University, China Aerospace Studies Institute",
+    "url": "https://www.airuniversity.af.edu/Portals/10/CASI/documents/Research/Space/2024-09-16%20PLAASF%20Base%2037.pdf",
+    "pdf_url": "https://www.airuniversity.af.edu/Portals/10/CASI/documents/Research/Space/2024-09-16%20PLAASF%20Base%2037.pdf",
+    "countries": [
+      "CN"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G6"
+    ]
+  },
+  {
+    "id": "rand-2017-pla-strategic-support-force",
+    "title": "The Creation of the PLA Strategic Support Force and Its Implications for Chinese Military Space Operations",
+    "authors": [
+      "Pollpeter, Kevin",
+      "Chase, Michael S.",
+      "Heginbotham, Eric"
+    ],
+    "year": 2017,
+    "venue": "RAND Corporation, RR-2058",
+    "url": "https://www.rand.org/pubs/research_reports/RR2058.html",
+    "pdf_url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR2000/RR2058/RAND_RR2058.pdf",
+    "countries": [
+      "CN"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G6"
+    ]
+  },
+  {
+    "id": "takshashila-2025-china-new-military-forces",
+    "title": "New Frontiers in China's Military Organisation: From SSF to ISF, CSF and ASF",
+    "authors": [
+      "Saxena, Anushka"
+    ],
+    "year": 2025,
+    "venue": "Takshashila Discussion Document 2025-28",
+    "url": "https://takshashila.org.in/content/publications/assets/20251030-china-new-military-forces.pdf",
+    "pdf_url": "https://takshashila.org.in/content/publications/assets/20251030-china-new-military-forces.pdf",
+    "countries": [
+      "CN"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "G6"
+    ]
+  },
+  {
+    "id": "nato-ajp-3-9-joint-targeting",
+    "title": "Allied Joint Doctrine for Joint Targeting (AJP-3.9), Edition B, Version 1",
+    "authors": [
+      "NATO"
+    ],
+    "year": 2021,
+    "venue": "NATO Standardization Office",
+    "url": "https://assets.publishing.service.gov.uk/media/618e7da28fa8f5037ffaa03f/AJP-3.9_EDB_V1_E.pdf",
+    "pdf_url": "https://assets.publishing.service.gov.uk/media/618e7da28fa8f5037ffaa03f/AJP-3.9_EDB_V1_E.pdf",
+    "countries": [],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "H5"
+    ]
+  },
+  {
+    "id": "us-jp-3-60-2018-joint-targeting",
+    "title": "Joint Publication 3-60: Joint Targeting",
+    "authors": [
+      "US Joint Chiefs of Staff"
+    ],
+    "year": 2018,
+    "venue": "Joint Publication 3-60",
+    "url": "https://jfsc.ndu.edu/Portals/72/Documents/JC2IOS/Additional_Reading/1F4_jp3-60.pdf",
+    "pdf_url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Joint_Staff/21-F-0520_JP_3-60_9-28-2018.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "H5"
+    ]
+  },
+  {
+    "id": "un-ggim-2019-fundamental-geospatial-data",
+    "title": "The Global Fundamental Geospatial Data Themes",
+    "authors": [
+      "UN-GGIM"
+    ],
+    "year": 2019,
+    "venue": "United Nations Committee of Experts on Global Geospatial Information Management",
+    "url": "https://ggim.un.org/documents/Global_Fundamental_Geospatial_Data_Theme.pdf",
+    "pdf_url": "https://ggim.un.org/documents/Global_Fundamental_Geospatial_Data_Theme.pdf",
+    "countries": [],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "H1"
+    ]
+  },
+  {
+    "id": "un-ggim-ogc-iso-2018-standards-guide",
+    "title": "A Guide to the Role of Standards in Geospatial Information Management",
+    "authors": [
+      "UN-GGIM",
+      "OGC",
+      "ISO/TC 211",
+      "IHO"
+    ],
+    "year": 2018,
+    "venue": "United Nations Committee of Experts on Global Geospatial Information Management",
+    "url": "https://ggim.un.org/meetings/GGIM-committee/8th-Session/documents/Standards_Guide_2018.pdf",
+    "pdf_url": "https://ggim.un.org/meetings/GGIM-committee/8th-Session/documents/Standards_Guide_2018.pdf",
+    "countries": [],
+    "type": "report",
+    "propositions": [
+      "G2",
+      "H1"
+    ]
+  }
+]

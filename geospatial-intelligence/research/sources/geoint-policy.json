@@ -1,0 +1,78 @@
+[
+  {
+    "id": "dodd-3000-09-autonomy-weapon-systems-2023",
+    "title": "DoD Directive 3000.09, Autonomy in Weapon Systems",
+    "authors": [
+      "US Department of Defense"
+    ],
+    "year": 2023,
+    "venue": "DoD Directive 3000.09",
+    "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf",
+    "pdf_url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "H5"
+    ]
+  },
+  {
+    "id": "breakingdefense-2026-nato-ai-geospatial-standards",
+    "title": "NATO needs policies, standards for sharing AI-enhanced geospatial intel",
+    "authors": [
+      "Hitchens, Theresa"
+    ],
+    "year": 2026,
+    "venue": "Breaking Defense",
+    "url": "https://breakingdefense.com/2026/05/nato-needs-policies-standards-for-sharing-ai-enhanced-geospatial-intel-official/",
+    "countries": [],
+    "type": "news",
+    "propositions": [
+      "H4",
+      "H5"
+    ]
+  },
+  {
+    "id": "dod-dcip-geospatial-data-strategy",
+    "title": "DCIP Geospatial Data Strategy",
+    "authors": [
+      "US Department of Defense, Intelligence and Security"
+    ],
+    "year": 2006,
+    "venue": "DoD Defense Intelligence Strategy document",
+    "url": "https://policy.defense.gov/portals/11/Documents/hdasa/dcip/DCIP_Geospatial_Data_Strategy.pdf",
+    "pdf_url": "https://policy.defense.gov/portals/11/Documents/hdasa/dcip/DCIP_Geospatial_Data_Strategy.pdf",
+    "countries": [
+      "US"
+    ],
+    "type": "report",
+    "propositions": [
+      "H1",
+      "H2"
+    ]
+  },
+  {
+    "id": "cetas-2024-space-ai-convergence",
+    "title": "The Role of the Space Domain in the Russia-Ukraine War: The impact of converging space and AI technologies",
+    "authors": [
+      "Ogden, Theodora",
+      "Knack, Anna",
+      "Lebret, Mélusine",
+      "Black, James",
+      "Mavroudis, Vasilios"
+    ],
+    "year": 2024,
+    "venue": "The Alan Turing Institute, CETAS Expert Analysis",
+    "url": "https://cetas.turing.ac.uk/sites/default/files/2024-02/cetas_expert_analysis_space_and_ai_convergence.pdf",
+    "pdf_url": "https://cetas.turing.ac.uk/sites/default/files/2024-02/cetas_expert_analysis_space_and_ai_convergence.pdf",
+    "countries": [
+      "GB"
+    ],
+    "type": "report",
+    "propositions": [
+      "H4",
+      "H5"
+    ]
+  }
+]
