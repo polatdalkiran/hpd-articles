@@ -64,6 +64,21 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
       <td align="center">27.11.2026</td>
       <td align="center">28.11.2026</td>
     </tr>
+  </tbody>
+</table>
+
+### [Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari](geoint-new-framework-proposal/article.tr.md)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Article &amp; Publication Links</th>
+      <th align="left">DOI</th>
+      <th align="center">Version</th>
+      <th align="center">First Published</th>
+      <th align="center">Last Updated</th>
+    </tr>
+  </thead>
     <tr>
       <td align="left">
         <strong><a href="geoint-new-framework-proposal/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
@@ -80,7 +95,6 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
     </tr>
   </tbody>
 </table>
-
 </div>
 <!-- ARTICLE-CARD:geoint-new-framework-proposal:END -->
 <!-- ARTICLE-INDEX:END -->
