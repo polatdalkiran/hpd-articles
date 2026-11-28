@@ -55,12 +55,25 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
         <strong><a href="geoint-new-framework-proposal/article.en.md">Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence</a></strong><br/>
         <sub>
           <a href="geoint-new-framework-proposal/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
-          <a href="geoint-new-framework-proposal/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
-          <a href="#pending-zenodo-pdf"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
-          <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24618864"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-OSF-38B9EB?style=flat-square&logo=osf&logoColor=white" alt="arXiv PDF"/></a>
         </sub>
       </td>
-      <td align="left"><code>PENDING: DOI</code></td>
+      <td align="left"><code>PENDING: 10.5281/zenodo.24618864</code></td>
+      <td align="center"><code>1.3.0-preprint</code></td>
+      <td align="center">27.11.2026</td>
+      <td align="center">28.11.2026</td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong><a href="geoint-new-framework-proposal/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
+        <sub>
+          <a href="geoint-new-framework-proposal/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24618643"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-OSF-38B9EB?style=flat-square&logo=osf&logoColor=white" alt="arXiv PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><code>Published: 10.5281/zenodo.24618643</code></td>
       <td align="center"><code>1.3.0-preprint</code></td>
       <td align="center">27.11.2026</td>
       <td align="center">28.11.2026</td>
