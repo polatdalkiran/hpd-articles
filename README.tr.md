@@ -34,10 +34,10 @@ Bu depo; sunulan fikirleri eleştirmek, sınamak, geliştirmek veya yeni bakış
 ## Makale İndeksi
 
 <!-- ARTICLE-INDEX:START -->
-<!-- ARTICLE-CARD:geospatial-intelligence:START -->
+<!-- ARTICLE-CARD:geoint-new-framework-proposal:START -->
 <div align="left">
 
-### [Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari](geospatial-intelligence/article.tr.md)
+### [Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari](geoint-new-framework-proposal/article.tr.md)
 
 <table>
   <thead>
@@ -52,10 +52,10 @@ Bu depo; sunulan fikirleri eleştirmek, sınamak, geliştirmek veya yeni bakış
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="geospatial-intelligence/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
+        <strong><a href="geoint-new-framework-proposal/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
         <sub>
-          <a href="geospatial-intelligence/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
-          <a href="geospatial-intelligence/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
+          <a href="geoint-new-framework-proposal/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
+          <a href="geoint-new-framework-proposal/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
           <a href="#pending-zenodo-pdf"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
         </sub>
@@ -69,5 +69,5 @@ Bu depo; sunulan fikirleri eleştirmek, sınamak, geliştirmek veya yeni bakış
 </table>
 
 </div>
-<!-- ARTICLE-CARD:geospatial-intelligence:END -->
+<!-- ARTICLE-CARD:geoint-new-framework-proposal:END -->
 <!-- ARTICLE-INDEX:END -->

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="2560" height="1300" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" role="img" aria-labelledby="t6 d6">
+  <title id="t6">Şekil 6. Katmanlı GAVLLM, GSLM, GNLM ve GAVLLM-S Çoklu Uzman Mimarisi</title>
+  <desc id="d6">Stratejik bulut katmanında (GAVLLM) seyrek coğrafi uzman yönlendiricisinin ve GAVLLM-S gözcü uzmanının deterministik jeodezik doğrulama çekirdeğiyle nasıl birleştiği; mobil/taktik katmana (GSLM) ve gömülü uç sensör düğümlerine (GNLM) nasıl damıtıldığı gösterilmektedir.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: "DejaVu Sans", "Liberation Sans", "Inter", Arial, sans-serif; }
+      .mono { font-family: "DejaVu Sans Mono", "Liberation Mono", Consolas, monospace; }
+      .kicker { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #64748B; }
+      .fig-title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .band-tag { font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; }
+      .band-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .band-sub { font-size: 11.4px; fill: #475569; }
+      .box-t { font-size: 10.8px; font-weight: 700; fill: #0F172A; }
+      .box-s { font-size: 9.8px; fill: #475569; }
+      .kern-t { font-size: 10.8px; font-weight: 700; fill: #FFFFFF; }
+      .kern-l { font-size: 10.0px; fill: #E2E8F0; }
+      .arrow-lbl { font-size: 10.8px; font-weight: 700; }
+    </style>
+
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrDown" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrUp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrBi" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="650" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1278" height="648" rx="11" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="36" y="34" class="sans kicker">GEOAI MİMARİSİ · BÖLÜM 4.5.1</text>
+  <text x="36" y="58" class="sans fig-title">Konumsal Farkındalıklı Çoklu Uzman Modeli: GAVLLM / GSLM / GNLM ve GAVLLM-S</text>
+  <line x1="28" y1="70" x2="1252" y2="70" stroke="#E2E8F0" stroke-width="1"/>
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="88" width="996" height="202" rx="12" fill="#F8FAFC" stroke="#1E3A5F" stroke-width="1.8"/>
+    <rect x="32" y="88" width="996" height="6" rx="3" fill="#1E3A5F"/>
+    <text x="50" y="112" class="mono band-tag" fill="#1E3A5F">1. KADEME · STRATEJİK / OPERATİF BULUT</text>
+    <text x="50" y="133" class="sans band-title">GAVLLM (Bulut Tabanlı Konumsal Farkındalıklı MoE Görsel-Dil Modeli)</text>
+    <text x="50" y="151" class="sans band-sub">Dış RAG yaması yerine koordinat-temelli çoklu uzman yönlendirmesi; ağır çok adımlı coğrafi işleme orkestrasyonu</text>
+
+    <rect x="50" y="164" width="596" height="112" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+    <text x="348" y="182" text-anchor="middle" class="mono band-tag" fill="#1D4ED8">SEYREK COĞRAFİ UZMAN YÖNLENDİRİCİSİ (MoE Router)</text>
+
+    <rect x="60" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="115" y="220" text-anchor="middle" class="sans box-t">D1 Fotogram.</text>
+    <text x="115" y="242" text-anchor="middle" class="sans box-s">Altlık &amp; DSM</text>
+
+    <rect x="177" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="232" y="220" text-anchor="middle" class="sans box-t">D2 Çoklu-İST</text>
+    <text x="232" y="242" text-anchor="middle" class="sans box-s">Füzyon &amp; iz</text>
+
+    <rect x="294" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="349" y="220" text-anchor="middle" class="sans box-t">D3 Hedef/CDE</text>
+    <text x="349" y="242" text-anchor="middle" class="sans box-s">Seçenek &amp; güven</text>
+
+    <rect x="411" y="194" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
+    <text x="466" y="220" text-anchor="middle" class="sans box-t">D6 Öngörü</text>
+    <text x="466" y="242" text-anchor="middle" class="sans box-s">Simülasyon</text>
+
+    <rect x="528" y="194" width="110" height="70" rx="6" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.3"/>
+    <text x="583" y="220" text-anchor="middle" class="sans box-t" fill="#9F1239">GAVLLM-S (D7)</text>
+    <text x="583" y="242" text-anchor="middle" class="sans box-s">Gözcü / Sentinel</text>
+
+    <line x1="650" y1="212" x2="680" y2="212" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrBi)"/>
+    <line x1="680" y1="232" x2="650" y2="232" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrBi)"/>
+
+    <rect x="684" y="164" width="328" height="112" rx="8" fill="#0F172A" stroke="#EA580C" stroke-width="1.6"/>
+    <text x="848" y="186" text-anchor="middle" class="mono kern-t">DETERMİNİSTİK JEODEZİK VE FİZİK ÇEKİRDEĞİ</text>
+    <text x="698" y="212" class="sans kern-l">• Kesin WGS84 / GGRF koordinat ve datum kilidi</text>
+    <text x="698" y="234" class="sans kern-l">• Halüsinasyon kesici geometri &amp; görüş hattı</text>
+    <text x="698" y="256" class="sans kern-l">• OGC/ISO şema &amp; insan onaylı V&amp;V geçidi</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="318" width="996" height="132" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.8"/>
+    <rect x="32" y="318" width="996" height="6" rx="3" fill="#0F766E"/>
+    <text x="50" y="342" class="mono band-tag" fill="#0F766E">2. KADEME · TAKTİK, MOBİL VE TEK ER UÇ BİRİMİ (DDIL ÖZERK)</text>
+    <text x="50" y="363" class="sans band-title">GSLM (Damıtılmış Mobil / Taktik Küçük Konumsal Dil Modeli)</text>
+
+    <rect x="50" y="376" width="308" height="58" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+    <text x="204" y="400" text-anchor="middle" class="sans box-t">Komuta Araçları &amp; İHA İst.</text>
+    <text x="204" y="419" text-anchor="middle" class="sans box-s">Yerel füzyon, rota &amp; tehdit bağlamı</text>
+
+    <rect x="376" y="376" width="308" height="58" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+    <text x="530" y="400" text-anchor="middle" class="sans box-t">Tek Er Giyilebilir Uç Birim</text>
+    <text x="530" y="419" text-anchor="middle" class="sans box-s">Çevrimdışı sütre, görüş hattı &amp; mikro arazi</text>
+
+    <rect x="702" y="376" width="310" height="58" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+    <text x="857" y="400" text-anchor="middle" class="sans box-t">Yerel Deterministik Kilit</text>
+    <text x="857" y="419" text-anchor="middle" class="sans box-s">Önceden yüklü D1 karoları &amp; MGRS çekirdeği</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="476" width="996" height="126" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+    <rect x="32" y="476" width="996" height="6" rx="3" fill="#D97706"/>
+    <text x="50" y="500" class="mono band-tag" fill="#B45309">3. KADEME · GÖMÜLÜ SENSÖR VE MİKRO-UÇ (ULTRA DÜŞÜK SWaP)</text>
+    <text x="50" y="520" class="sans band-title">GNLM (Uç Konumsal, Durumsal ve Çevresel Nano Dil Modeli)</text>
+
+    <rect x="50" y="532" width="308" height="56" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+    <text x="204" y="555" text-anchor="middle" class="sans box-t">Sahipsiz Yer Sensörleri (UGS)</text>
+    <text x="204" y="574" text-anchor="middle" class="sans box-s">Sismik/akustik anomali kapılaması</text>
+
+    <rect x="376" y="532" width="308" height="56" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+    <text x="530" y="555" text-anchor="middle" class="sans box-t">Mikro-İHA &amp; EO/IR Düğüm</text>
+    <text x="530" y="574" text-anchor="middle" class="sans box-s">Sis/örtünme ikazı &amp; özet paketleme</text>
+
+    <rect x="702" y="532" width="310" height="56" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+    <text x="857" y="555" text-anchor="middle" class="sans box-t">Donanım PNT / IMU Damga</text>
+    <text x="857" y="574" text-anchor="middle" class="sans box-s">Dar bant kesintili şifreli telemetri</text>
+  </g>
+
+  <line x1="1078" y1="115" x2="1078" y2="565" stroke="#2563EB" stroke-width="2.8" stroke-dasharray="6 3" marker-end="url(#arrDown)"/>
+  <text x="1096" y="210" class="sans arrow-lbl" fill="#1D4ED8">Damıtma &amp; İmzalı</text>
+  <text x="1096" y="226" class="sans arrow-lbl" fill="#1D4ED8">Model Güncellemesi</text>
+
+  <line x1="1056" y1="565" x2="1056" y2="115" stroke="#0F766E" stroke-width="2.8" marker-end="url(#arrUp)"/>
+  <text x="1096" y="425" class="sans arrow-lbl" fill="#0F766E">Coğrafi Etiketli</text>
+  <text x="1096" y="441" class="sans arrow-lbl" fill="#0F766E">Doğrulanmış Akış</text>
+
+  <text x="640" y="630" text-anchor="middle" class="sans" font-size="10.4" fill="#64748B">Kaynak: Yazarın özgün GAVLLM / GSLM / GNLM ve GAVLLM-S kavramı (Bölüm 4.5.1 ve Tablo 1). VLLM burada çıkarım motoru vLLM değil Vision-Large Language Model anlamındadır.</text>
+</svg>

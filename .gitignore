@@ -3,7 +3,7 @@
 !.gitignore
 !README.md
 !README.*.md
-!geospatial-intelligence/
+!geoint-new-framework-proposal/
 
 # Global non-publishable tooling, local agent/CLI state, caches, and third-party sources
 **/.codebase-memory/
@@ -19,9 +19,10 @@
 **/CLAUDE.md
 **/resources/
 
-# geospatial-intelligence: only publish docs/, research/, scripts/, and assembled article.*.md
-geospatial-intelligence/*
-!geospatial-intelligence/article.*.md
-!geospatial-intelligence/docs/
-!geospatial-intelligence/research/
-!geospatial-intelligence/scripts/
+# geoint-new-framework-proposal: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
+geoint-new-framework-proposal/*
+!geoint-new-framework-proposal/article.*.md
+!geoint-new-framework-proposal/article.*.zip
+!geoint-new-framework-proposal/docs/
+!geoint-new-framework-proposal/research/
+!geoint-new-framework-proposal/scripts/
