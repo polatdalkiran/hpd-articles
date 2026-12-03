@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" width="1160" height="700" role="img" aria-label="Figure 1. Epistemic Demarcation Plane: Methodological Discipline versus Institutional Pedigree">
+  <title>Figure 1. Epistemic Demarcation Plane: Methodological Discipline versus Institutional Pedigree</title>
+  <desc>2x2 quadrant diagram separating Methodological Discipline from Institutional Pedigree.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1160" height="700" fill="#FFFFFF"/>
+
+<text x="44" y="38" class="kicker">CONCEPTUAL ARCHITECTURE · SECTION 3</text>
+<text x="44" y="66" class="title">Figure 1. The Demarcation Plane: Methodological Discipline vs. Institutional Pedigree</text>
+<text x="44" y="88" class="subtitle">Author conceptual model grounded in Popper, Lakatos, Longino, Merton, and Hansson [thornton-2026; hansson-2025; reiss-sprenger-2014] | Unit: Epistemic Classification</text>
+<rect x="130" y="122" width="472" height="225" rx="12" fill="#ECFDF5" stroke="#0F766E" stroke-width="2"/>
+<rect x="618" y="122" width="472" height="225" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/>
+<rect x="130" y="363" width="472" height="225" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+<rect x="618" y="363" width="472" height="225" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+<line x1="106" y1="355" x2="1114" y2="355" stroke="#0F172A" stroke-width="3" stroke-dasharray="9 5"/>
+<rect x="415" y="341" width="390" height="28" rx="14" fill="#0F172A"/>
+<text x="610" y="359" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">DOMAIN-INDEXED METHODOLOGICAL DISCIPLINE</text>
+<line x1="610" y1="112" x2="610" y2="598" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="52" y="355" transform="rotate(-90 52,355)" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">METHODOLOGICAL DISCIPLINE (Low  →  High)</text>
+<text x="610" y="622" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">INSTITUTIONAL PEDIGREE &amp; SHELTER (Low / Outsider  →  High / Elite Umbrella)</text>
+<rect x="148" y="138" width="185" height="22" rx="11" fill="#0F766E"/>
+<text x="240.5" y="153" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">TARGET: SOVEREIGN SCIENCE</text>
+<text x="150" y="182" class="h2">Sovereign Disciplined Science</text>
+<text x="150" y="206.0" class="body" >• Unaffiliated problem-solvers &amp; field practitioners</text>
+  <text x="150" y="227.0" class="body" >• Six-Gate verification + auxiliary &amp; failure contracts</text>
+  <text x="150" y="248.0" class="body" >• Simulated Dimension used adversarially (not oracle)</text>
+  <text x="150" y="269.0" class="body" >• Credential-blind review evaluates Solution Intelligence</text>
+  <text x="150" y="290.0" class="body" >• Historical analogues: Leeuwenhoek, Faraday, 1905 Einstein</text>
+<rect x="636" y="138" width="176" height="22" rx="11" fill="#1D4ED8"/>
+<text x="724.0" y="153" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">ESTABLISHED BENCHMARK</text>
+<text x="638" y="182" class="h2">Credentialed Rigorous Science</text>
+<text x="638" y="206.0" class="body" >• Supported by infrastructure &amp; institutional training</text>
+  <text x="638" y="227.0" class="body" >• Preregistration, formal proof kernels, replication</text>
+  <text x="638" y="248.0" class="body" >• Resource privilege: 80% US faculty from 20.4% PhDs</text>
+  <text x="638" y="269.0" class="body" >• High status boosts acceptance (&gt;20% vs &lt;2% in RCT)</text>
+  <text x="638" y="290.0" class="body" >• Rigorous core, yet gatekeeping filters outsiders</text>
+<rect x="148" y="381" width="218" height="22" rx="11" fill="#B91C1C"/>
+<text x="257.0" y="396" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">PROPOSED SIX-GATE FILTER</text>
+<text x="150" y="425" class="h2">Epistemic Noise &amp; Speculation</text>
+<text x="150" y="449.0" class="body" >• Untested leaps without auxiliary or failure controls</text>
+  <text x="150" y="470.0" class="body" >• Sycophantic AI validation reinforces misconceptions</text>
+  <text x="150" y="491.0" class="body" >• Zero prior-art audit or reproducible data trail</text>
+  <text x="150" y="512.0" class="body" >• Epistemic conscientiousness deficit (Hansson 2025)</text>
+  <text x="150" y="533.0" class="body" >• Screened out on method, independent of social origin</text>
+<rect x="636" y="381" width="256" height="22" rx="11" fill="#B45309"/>
+<text x="764.0" y="396" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">CREDENTIALS &amp; MAINSTREAM PATHOLOGY</text>
+<text x="638" y="425" class="h2">Cartels, Replication Gaps &amp; Slop</text>
+<text x="638" y="449.0" class="body" >• Citation cartels inflating JIFs by 17–130% (Kojaku 2021)</text>
+  <text x="638" y="470.0" class="body" >• Replication drop: 97% orig. sig. vs 36% replicated</text>
+  <text x="638" y="491.0" class="body" >• ~500 questionable tortured-phrase articles (Cabanac 2021)</text>
+  <text x="638" y="512.0" class="body" >• 17.5% CS abstracts &amp; 16.9% EMNLP reviews AI-modified</text>
+  <text x="638" y="533.0" class="body" >• Formal venue status fails to prevent systemic slop</text>
+<text x="44" y="666.0" class="cap" >Source: Author conceptual synthesis anchored in [@hansson-2025-science-pseudoscience; @thornton-2026-karl-popper; @huber-2022-nobel-novice;</text>
+  <text x="44" y="680.0" class="cap" >@wapman-2022-us-faculty-hiring; @kojaku-2021-citation-cartels-cidre; @osc-2015-reproducibility].</text>
+</svg>

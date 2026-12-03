@@ -1,0 +1,419 @@
+{
+  "generated": "2026-11-29",
+  "log": [
+    {
+      "url": "https://sai.whu.edu.cn/en/team/Faculty.htm",
+      "status": "disallowed-by-robots"
+    },
+    {
+      "url": "https://www.irsgis.pku.edu.cn/english/facultystaff/gis/index.htm",
+      "status": "ok",
+      "title": "404 Not Found",
+      "emails_found": 0
+    },
+    {
+      "url": "https://english.aircas.ac.cn/about/Profile/",
+      "status": "ok",
+      "title": "Profile----Aerospace Information research Institute, Chinese Academy of Sciences",
+      "emails_found": 0
+    },
+    {
+      "url": "https://www.polyu.edu.hk/lsgi/people/research-staff/?sc_lang=sc",
+      "status": "ok",
+      "title": "Home | Department of Land Surveying and Geospatial Science",
+      "emails_found": 0
+    },
+    {
+      "url": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "status": "ok",
+      "title": "LSGS",
+      "emails_found": 42
+    },
+    {
+      "url": "https://www.keio.ac.jp/en/faculty/k_100000383/",
+      "status": "ok",
+      "title": "Kawabata, Mizuki | Faculty of Economics | Keio University",
+      "emails_found": 0
+    }
+  ],
+  "contacts": [
+    {
+      "email": "bo.wu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "chengxiang.zhuge@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "coco-yt.kwok@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "diansheng.guo@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "dongju.peng@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "farhan.saleem@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "geo-ai.ismaeel@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "george.liu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "guoqiang.shi@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "jc-jingcai.guo@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "jianli.chen@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "john.wz.shi@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "joseph.awange@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "ls.charles@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "lsgi-lawrence.lau@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "lssongbo.wu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "mengyu94.ding@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "michael-yue.yu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "nmajid.nazeer@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "pir.mohammad@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "qihao.weng@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "ran.rd.duan@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "robert.tenzer@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "sergey.krasilnikov@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "shane-xing.wang@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "shuo.s.wang@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "sissi-lsgi.chen@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "tiangang.yin@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "wallace.wai.lok.lai@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "wu.chen@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xiao-shaw.li@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xiaolin.zhu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xiaolong.mi@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xintao.liu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xinyu.yu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xl.ding@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "xuanyu.qu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "yang.ls.xu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "yangjie.sun@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "yanxu.xu@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "yufeng.nie@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "yyoung.yang@polyu.edu.hk",
+      "organization": "PolyU — LSGS academic staff",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "LSGS",
+      "source": "https://www.polyu.edu.hk/lsgs/people/academic-staff/?sc_lang=en",
+      "collected": "2026-11-29"
+    }
+  ]
+}

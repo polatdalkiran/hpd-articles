@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 690" width="1280" height="690" role="img" aria-label="Şekil 7. Hipotez H1–H6 Arası Ampirik Kanıt Dengesi ve Epistemik Kararlar">
+  <title>Şekil 7. Hipotez H1–H6 Arası Ampirik Kanıt Dengesi ve Epistemik Kararlar</title>
+  <desc>H1 ile H6 arasındaki doğrulanmış kanıt sayılarını gösteren yatay ıraksak çubuk grafik.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="690" fill="#FFFFFF"/>
+
+<text x="40" y="36" class="kicker">HİPOTEZ DEĞERLENDİRMESİ · BÖLÜM 9</text>
+<text x="40" y="64" class="title">Şekil 7. Hipotez H1–H6 Genelinde Kanıt Dengesi ve Epistemik Kararlar</text>
+<text x="40" y="86" class="subtitle">134 doğrulanmış kayıttan 176 önerme ataması (Derece A=37, B=33, C=59, D=5) | Birim: Doğrulanmış Kanıt Satırı Ataması</text>
+<rect x="40" y="102" width="16" height="14" rx="3" fill="#0F766E"/>
+<text x="62" y="113" class="small" style="font-weight:700;">Destekler (Sağ)</text>
+<rect x="220" y="102" width="16" height="14" rx="3" fill="#F59E0B"/>
+<text x="242" y="113" class="small" style="font-weight:700;">Nitelendirir (Sol)</text>
+<rect x="400" y="102" width="16" height="14" rx="3" fill="#DC2626"/>
+<text x="422" y="113" class="small" style="font-weight:700;">Çelişir (Sol)</text>
+<text x="585" y="113" class="cap">(Bağlamsal satırlar her satır etiketinde sayısal olarak verilir)</text>
+<line x1="670" y1="137" x2="670" y2="598" stroke="#0F172A" stroke-width="2"/>
+<line x1="460.0" y1="142" x2="460.0" y2="598" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460.0" y="616" text-anchor="middle" class="cap">20</text>
+<line x1="565.0" y1="142" x2="565.0" y2="598" stroke="#E2E8F0" stroke-width="1"/>
+<text x="565.0" y="616" text-anchor="middle" class="cap">10</text>
+<line x1="670.0" y1="142" x2="670.0" y2="598" stroke="#E2E8F0" stroke-width="1"/>
+<text x="670.0" y="616" text-anchor="middle" class="cap">0</text>
+<line x1="775.0" y1="142" x2="775.0" y2="598" stroke="#E2E8F0" stroke-width="1"/>
+<text x="775.0" y="616" text-anchor="middle" class="cap">10</text>
+<line x1="880.0" y1="142" x2="880.0" y2="598" stroke="#E2E8F0" stroke-width="1"/>
+<text x="880.0" y="616" text-anchor="middle" class="cap">20</text>
+<line x1="985.0" y1="142" x2="985.0" y2="598" stroke="#E2E8F0" stroke-width="1"/>
+<text x="985.0" y="616" text-anchor="middle" class="cap">30</text>
+<rect x="40" y="152" width="1200" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="176" class="h2">H1: Statü Yanlılığı &amp; Kurumsal Şemsiye</text>
+<text x="56" y="196" class="cap">Atamalar=34 | Derece [A:20 B:8 C:6 D:0] | Bağlam=2</text>
+<rect x="628.0" y="170" width="42.0" height="24" fill="#F59E0B"/>
+<rect x="607.0" y="170" width="21.0" height="24" fill="#DC2626"/>
+<text x="599.0" y="186" text-anchor="end" class="small" style="font-weight:700;fill:#991B1B;">-6 (Q:4, C:2)</text>
+<rect x="670" y="170" width="273.0" height="24" fill="#0F766E"/>
+<text x="951.0" y="186" class="small" style="font-weight:700;fill:#0F766E;">+26 destekler</text>
+<rect x="1080" y="168" width="144" height="28" rx="14" fill="#0F766E"/>
+<text x="1152" y="186" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">DESTEKLENDİ</text>
+<rect x="40" y="228" width="1200" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="252" class="h2">H2: Tarihsel Direnç &amp; Araçlar</text>
+<text x="56" y="272" class="cap">Atamalar=27 | Derece [A:5 B:4 C:14 D:4] | Bağlam=4</text>
+<rect x="596.5" y="246" width="73.5" height="24" fill="#F59E0B"/>
+<rect x="586.0" y="246" width="10.5" height="24" fill="#DC2626"/>
+<text x="578.0" y="262" text-anchor="end" class="small" style="font-weight:700;fill:#991B1B;">-8 (Q:7, C:1)</text>
+<rect x="670" y="246" width="157.5" height="24" fill="#0F766E"/>
+<text x="835.5" y="262" class="small" style="font-weight:700;fill:#0F766E;">+15 destekler</text>
+<rect x="1080" y="244" width="144" height="28" rx="14" fill="#B45309"/>
+<text x="1152" y="262" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">NİTELENDİRİLDİ</text>
+<rect x="40" y="304" width="1200" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="328" class="h2">H3: Sorun Algısı vs. Psikometri</text>
+<text x="56" y="348" class="cap">Atamalar=32 | Derece [A:9 B:11 C:10 D:2] | Bağlam=3</text>
+<rect x="596.5" y="322" width="73.5" height="24" fill="#F59E0B"/>
+<rect x="523.0" y="322" width="73.5" height="24" fill="#DC2626"/>
+<text x="515.0" y="338" text-anchor="end" class="small" style="font-weight:700;fill:#991B1B;">-14 (Q:7, C:7)</text>
+<rect x="670" y="322" width="157.5" height="24" fill="#0F766E"/>
+<text x="835.5" y="338" class="small" style="font-weight:700;fill:#0F766E;">+15 destekler</text>
+<rect x="1080" y="320" width="144" height="28" rx="14" fill="#B45309"/>
+<text x="1152" y="338" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">NİTELENDİRİLDİ</text>
+<rect x="40" y="380" width="1200" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="404" class="h2">H4: YZ Çifte Keskinliği (Eşitleyici/Çöp)</text>
+<text x="56" y="424" class="cap">Atamalar=22 | Derece [A:6 B:8 C:7 D:1] | Bağlam=0</text>
+<rect x="628.0" y="398" width="42.0" height="24" fill="#F59E0B"/>
+<text x="620.0" y="414" text-anchor="end" class="small" style="font-weight:700;fill:#991B1B;">-4 (Q:4, C:0)</text>
+<rect x="670" y="398" width="189.0" height="24" fill="#0F766E"/>
+<text x="867.0" y="414" class="small" style="font-weight:700;fill:#0F766E;">+18 destekler</text>
+<rect x="1080" y="396" width="144" height="28" rx="14" fill="#0F766E"/>
+<text x="1152" y="414" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">DESTEKLENDİ</text>
+<rect x="40" y="456" width="1200" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="480" class="h2">H5: Hesaplama Uçurumu &amp; Feodalizm</text>
+<text x="56" y="500" class="cap">Atamalar=17 | Derece [A:0 B:5 C:11 D:1] | Bağlam=1</text>
+<rect x="628.0" y="474" width="42.0" height="24" fill="#F59E0B"/>
+<rect x="617.5" y="474" width="10.5" height="24" fill="#DC2626"/>
+<text x="609.5" y="490" text-anchor="end" class="small" style="font-weight:700;fill:#991B1B;">-5 (Q:4, C:1)</text>
+<rect x="670" y="474" width="115.5" height="24" fill="#0F766E"/>
+<text x="793.5" y="490" class="small" style="font-weight:700;fill:#0F766E;">+11 destekler</text>
+<rect x="1080" y="472" width="144" height="28" rx="14" fill="#B45309"/>
+<text x="1152" y="490" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">NİTELENDİRİLDİ</text>
+<rect x="40" y="532" width="1200" height="62" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="556" class="h2">H6: İki Aşamalı &amp; Altı Kapılı Yönetişim</text>
+<text x="56" y="576" class="cap">Atamalar=44 | Derece [A:5 B:8 C:29 D:2] | Bağlam=1</text>
+<rect x="544.0" y="550" width="126.0" height="24" fill="#F59E0B"/>
+<rect x="470.5" y="550" width="73.5" height="24" fill="#DC2626"/>
+<text x="462.5" y="566" text-anchor="end" class="small" style="font-weight:700;fill:#991B1B;">-19 (Q:12, C:7)</text>
+<rect x="670" y="550" width="252.0" height="24" fill="#0F766E"/>
+<text x="930.0" y="566" class="small" style="font-weight:700;fill:#0F766E;">+24 destekler</text>
+<rect x="1080" y="548" width="144" height="28" rx="14" fill="#1D4ED8"/>
+<text x="1152" y="566" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">DENEME GEREKLİ</text>
+<text x="40" y="672" class="cap">Kaynak: Beş doğrulanmış kanıt defterinden synthesis-matrix.md §1.1 kesin çoklu etiket dökümleri (n=134 benzersiz kayıt, 176 atama).</text>
+</svg>

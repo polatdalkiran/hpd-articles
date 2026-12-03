@@ -126,4 +126,96 @@ Bu depo; sunulan fikirleri eleştirmek, sınamak, geliştirmek veya yeni bakış
 
 </div>
 <!-- ARTICLE-CARD:geoint-new-framework-proposal:END -->
+<!-- ARTICLE-CARD:ai-assisted-open-science:START -->
+<div align="left">
+
+### [Manifesto - Kim Olduğunuz mu, Ne Çözdüğünüz mü? Yapay Zekâ Çağında Bilimsel Liyakati ve Akademik Egemen Epistemolojiyi Yeniden Tanımlamak](ai-assisted-open-science/article.tr.md)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Makale ve Yayın Bağlantıları</th>
+      <th align="left">DOI</th>
+      <th align="center">Sürüm</th>
+      <th align="center">İlk Yayımlama</th>
+      <th align="center">Son Güncelleme</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        <strong><a href="ai-assisted-open-science/article.tr.md">Manifesto - Kim Olduğunuz mu, Ne Çözdüğünüz mü? Yapay Zekâ Çağında Bilimsel Liyakati ve Akademik Egemen Epistemolojiyi Yeniden Tanımlamak</a></strong><br/>
+        <sub>
+          <a href="ai-assisted-open-science/article.tr.md"><img src="https://img.shields.io/badge/El_Yazması-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
+          <a href="ai-assisted-open-science/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-Local_TR-0F766E?style=flat-square" alt="TR PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24777660"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24777660"><code>10.5281/zenodo.24777660</code></a></td>
+      <td align="center"><code>1.0.1-onbaski</code></td>
+      <td align="center">02.12.2026</td>
+      <td align="center">03.12.2026</td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong><a href="ai-assisted-open-science/article.en.md">Manifesto - Who You Are vs. What You Solve (EN)</a></strong><br/>
+        <sub>
+          <a href="ai-assisted-open-science/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
+          <a href="ai-assisted-open-science/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-Local_EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24776959"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24776959"><code>10.5281/zenodo.24776959</code></a></td>
+      <td align="center"><code>1.0.1-preprint</code></td>
+      <td align="center">02.12.2026</td>
+      <td align="center">03.12.2026</td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong><a href="ai-assisted-open-science/article.de.md">Manifesto - Wer man ist vs. was man löst (DE)</a></strong><br/>
+        <sub>
+          <a href="ai-assisted-open-science/article.de.md"><img src="https://img.shields.io/badge/Manuscript-DE_Markdown-334155?style=flat-square" alt="DE Markdown"/></a>
+          <a href="ai-assisted-open-science/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-Local_DE-334155?style=flat-square" alt="DE PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24777664"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24777664"><code>10.5281/zenodo.24777664</code></a></td>
+      <td align="center"><code>1.0.1-preprint</code></td>
+      <td align="center">02.12.2026</td>
+      <td align="center">03.12.2026</td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong><a href="ai-assisted-open-science/article.fr.md">Manifesto - Qui vous êtes contre ce que vous résolvez (FR)</a></strong><br/>
+        <sub>
+          <a href="ai-assisted-open-science/article.fr.md"><img src="https://img.shields.io/badge/Manuscript-FR_Markdown-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
+          <a href="ai-assisted-open-science/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-Local_FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24777667"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24777667"><code>10.5281/zenodo.24777667</code></a></td>
+      <td align="center"><code>1.0.1-prepublication</code></td>
+      <td align="center">02.12.2026</td>
+      <td align="center">03.12.2026</td>
+    </tr>
+    <tr>
+      <td align="left">
+        <strong><a href="ai-assisted-open-science/article.zh.md">Manifesto - 你是谁与你解决了什么 (ZH)</a></strong><br/>
+        <sub>
+          <a href="ai-assisted-open-science/article.zh.md"><img src="https://img.shields.io/badge/Manuscript-ZH_Markdown-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
+          <a href="ai-assisted-open-science/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-Local_ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.24777668"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
+        </sub>
+      </td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.24777668"><code>10.5281/zenodo.24777668</code></a></td>
+      <td align="center"><code>1.0.1-preprint</code></td>
+      <td align="center">02.12.2026</td>
+      <td align="center">03.12.2026</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+<!-- ARTICLE-CARD:ai-assisted-open-science:END -->
 <!-- ARTICLE-INDEX:END -->

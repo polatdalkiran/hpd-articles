@@ -1,0 +1,278 @@
+{
+  "en": {
+    "record_id": "24776959",
+    "submitted": [
+      {
+        "id": "720f2dee-ca44-4843-a1f0-2545f312d7bb",
+        "slug": "bibliometrics",
+        "title": "scientometrics",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/bibliometrics/"
+      },
+      {
+        "id": "0be75331-6456-4d2b-86ec-20be8f8d50f7",
+        "slug": "sci-gov-scientometrics",
+        "title": "Science Governance and Scientometrics",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/sci-gov-scientometrics/"
+      },
+      {
+        "id": "e48c74bb-72c9-4378-9b2c-620b152505aa",
+        "slug": "metasci",
+        "title": "Critical Metascience",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/metasci/"
+      },
+      {
+        "id": "522d149f-fa3f-44b2-bf89-3d996a0f9a7b",
+        "slug": "peerreview23",
+        "title": "Peer Review Under Review",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/peerreview23/"
+      },
+      {
+        "id": "82a6fbf8-34ee-4f66-a676-90bd91abf4d4",
+        "slug": "maposr",
+        "title": "Mapping Open Science Research - A Systematic Review of Empirical Studies on Open Science",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/maposr/"
+      }
+    ],
+    "processed": [
+      {
+        "community_id": "720f2dee-ca44-4843-a1f0-2545f312d7bb",
+        "request": {
+          "created": "2026-12-03T10:05:14.364161+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "6e3b48d0-25bf-47fb-be30-d48f4cea30ea",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:14.414658+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea/comments",
+            "lock": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea/lock",
+            "self": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea",
+            "self_html": "https://zenodo.org/me/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea",
+            "timeline": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/6e3b48d0-25bf-47fb-be30-d48f4cea30ea/unlock"
+          },
+          "number": "3551g",
+          "receiver": {
+            "community": "720f2dee-ca44-4843-a1f0-2545f312d7bb"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology",
+          "topic": {
+            "record": "24776959"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:14.414658+00:00"
+        },
+        "request_id": "6e3b48d0-25bf-47fb-be30-d48f4cea30ea"
+      },
+      {
+        "community_id": "0be75331-6456-4d2b-86ec-20be8f8d50f7",
+        "request": {
+          "created": "2026-12-03T10:05:14.482189+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "b017673e-9bb3-4019-8a5c-8d4c679041bf",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:14.532781+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf/comments",
+            "lock": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf/lock",
+            "self": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf",
+            "self_html": "https://zenodo.org/me/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf",
+            "timeline": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/b017673e-9bb3-4019-8a5c-8d4c679041bf/unlock"
+          },
+          "number": "3551h",
+          "receiver": {
+            "community": "0be75331-6456-4d2b-86ec-20be8f8d50f7"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology",
+          "topic": {
+            "record": "24776959"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:14.532781+00:00"
+        },
+        "request_id": "b017673e-9bb3-4019-8a5c-8d4c679041bf"
+      },
+      {
+        "community_id": "e48c74bb-72c9-4378-9b2c-620b152505aa",
+        "request": {
+          "created": "2026-12-03T10:05:14.573256+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "a5bc4642-7301-45ce-a074-92bbb514f03e",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:14.608756+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e/comments",
+            "lock": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e/lock",
+            "self": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e",
+            "self_html": "https://zenodo.org/me/requests/a5bc4642-7301-45ce-a074-92bbb514f03e",
+            "timeline": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/a5bc4642-7301-45ce-a074-92bbb514f03e/unlock"
+          },
+          "number": "3551j",
+          "receiver": {
+            "community": "e48c74bb-72c9-4378-9b2c-620b152505aa"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology",
+          "topic": {
+            "record": "24776959"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:14.608756+00:00"
+        },
+        "request_id": "a5bc4642-7301-45ce-a074-92bbb514f03e"
+      },
+      {
+        "community_id": "522d149f-fa3f-44b2-bf89-3d996a0f9a7b",
+        "request": {
+          "created": "2026-12-03T10:05:14.642276+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "5e722b45-c19d-47ad-be7e-e132169208fa",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:14.691549+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa/comments",
+            "lock": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa/lock",
+            "self": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa",
+            "self_html": "https://zenodo.org/me/requests/5e722b45-c19d-47ad-be7e-e132169208fa",
+            "timeline": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/5e722b45-c19d-47ad-be7e-e132169208fa/unlock"
+          },
+          "number": "3551k",
+          "receiver": {
+            "community": "522d149f-fa3f-44b2-bf89-3d996a0f9a7b"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology",
+          "topic": {
+            "record": "24776959"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:14.691549+00:00"
+        },
+        "request_id": "5e722b45-c19d-47ad-be7e-e132169208fa"
+      },
+      {
+        "community_id": "82a6fbf8-34ee-4f66-a676-90bd91abf4d4",
+        "request": {
+          "created": "2026-12-03T10:05:14.735588+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:14.775413+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8/comments",
+            "lock": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8/lock",
+            "self": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8",
+            "self_html": "https://zenodo.org/me/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8",
+            "timeline": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8/unlock"
+          },
+          "number": "3551m",
+          "receiver": {
+            "community": "82a6fbf8-34ee-4f66-a676-90bd91abf4d4"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology",
+          "topic": {
+            "record": "24776959"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:14.775413+00:00"
+        },
+        "request_id": "866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8"
+      }
+    ],
+    "commented_requests": [
+      "6e3b48d0-25bf-47fb-be30-d48f4cea30ea",
+      "b017673e-9bb3-4019-8a5c-8d4c679041bf",
+      "a5bc4642-7301-45ce-a074-92bbb514f03e",
+      "5e722b45-c19d-47ad-be7e-e132169208fa",
+      "866a07ce-2a80-41a7-8e4c-aa0d08e4cfe8"
+    ],
+    "skipped": [],
+    "errors": []
+  }
+}

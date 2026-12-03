@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="Figure 4. Ontology of the Orthogonal Simulated Dimension and Two-Stage Scientific Truth">
+  <title>Figure 4. Ontology of the Orthogonal Simulated Dimension and Two-Stage Scientific Truth</title>
+  <desc>Architectural diagram contrasting the disembodied Simulated Dimension against Physical and Biospheric Reality.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#FFFFFF"/>
+
+<text x="40" y="38" class="kicker">ONTOLOGY &amp; AUTODIDACTIC PEDAGOGY · SECTION 6</text>
+<text x="40" y="66" class="title">Figure 4. The Orthogonal Simulated Dimension, Human Steward Membrane &amp; Two-Stage Truth</text>
+<text x="40" y="88" class="subtitle">Author ontological model separating disembodied AI simulation from physical/biospheric accountability [alpoge-2026; tao-2026; messeri-2024; sharma-2024] | Scope: System Model</text>
+<rect x="40" y="120" width="370" height="475" rx="14" fill="#ECFDF5" stroke="#0F766E" stroke-width="2"/>
+<rect x="58" y="138" width="220" height="24" rx="12" fill="#0F766E"/>
+<text x="168.0" y="154" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PHYSICAL &amp; BIOSPHERIC REALITY</text>
+<text x="58" y="186" class="h2">Embodied World &amp; Consequences</text>
+<rect x="58" y="212" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="232" class="h3" style="fill:#0F766E;">1. Environmental Problem-Sensing</text>
+<text x="70" y="250.0" class="small" >Human observers perceive ecological anomalies,</text>
+  <text x="70" y="265.0" class="small" >clinical friction, material scarcity, and</text>
+  <text x="70" y="280.0" class="small" >social harm directly in situ.</text>
+<rect x="58" y="306" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="326" class="h3" style="fill:#0F766E;">2. Irreversible Stakes</text>
+<text x="70" y="344.0" class="small" >Biological pain, ecological collapse, dual-use</text>
+  <text x="70" y="359.0" class="small" >harm, and social humiliation exist exclusively</text>
+  <text x="70" y="374.0" class="small" >in this physical plane.</text>
+<rect x="58" y="400" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="420" class="h3" style="fill:#0F766E;">3. Stage 2: Human Comprehension</text>
+<text x="70" y="438.0" class="small" >Human intellect must distill machine outputs</text>
+  <text x="70" y="453.0" class="small" >into intelligible concepts, verify empirical</text>
+  <text x="70" y="468.0" class="small" >fit, and assume moral liability.</text>
+<rect x="58" y="494" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="514" class="h3" style="fill:#0F766E;">4. Biospheric Stewardship</text>
+<text x="70" y="532.0" class="small" >Strict non-harm filter blocks synthetic</text>
+  <text x="70" y="547.0" class="small" >pathogens, ecological toxins, or fabricated</text>
+  <text x="70" y="562.0" class="small" >claims before real-world action.</text>
+<rect x="460" y="120" width="280" height="475" rx="14" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.2"/>
+<rect x="492" y="138" width="216" height="24" rx="12" fill="#1D4ED8"/>
+<text x="600" y="154" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PILOT &amp; STEWARD MEMBRANE</text>
+<text x="600" y="186" text-anchor="middle" class="h2">Human Epistemic Sovereignty</text>
+<rect x="480" y="215" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="600" y="237" text-anchor="middle" class="h3" style="fill:#1D4ED8;">1. Formulate Question &amp; Scope</text>
+<text x="600" y="256.0" class="small" text-anchor="middle">Human defines variables &amp;</text>
+  <text x="600" y="271.0" class="small" text-anchor="middle">real-world constraints (Gate 1)</text>
+<rect x="480" y="307" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+<text x="600" y="329" text-anchor="middle" class="h3" style="fill:#B45309;">2. Adversarial Red-Team Entry</text>
+<text x="600" y="348.0" class="small" text-anchor="middle">Ban oracle trust; demand</text>
+  <text x="600" y="363.0" class="small" text-anchor="middle">falsification &amp; counter-evidence</text>
+  <text x="600" y="378.0" class="small" text-anchor="middle">(Gate 4)</text>
+<rect x="480" y="399" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/>
+<text x="600" y="421" text-anchor="middle" class="h3" style="fill:#6D28D9;">3. Verification / Comprehension</text>
+<text x="600" y="440.0" class="small" text-anchor="middle">Separate Stage 1 formal validity</text>
+  <text x="600" y="455.0" class="small" text-anchor="middle">from Stage 2 human mastery</text>
+<rect x="480" y="491" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="600" y="513" text-anchor="middle" class="h3" style="fill:#B91C1C;">4. Source &amp; Safety Audit</text>
+<text x="600" y="532.0" class="small" text-anchor="middle">Zero unverified citations;</text>
+  <text x="600" y="547.0" class="small" text-anchor="middle">dual-use &amp; ecology screen (Gate 6)</text>
+<rect x="790" y="120" width="370" height="475" rx="14" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+<rect x="808" y="138" width="246" height="24" rx="12" fill="#6D28D9"/>
+<text x="931.0" y="154" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">THE SIMULATED DIMENSION (AI SPACE)</text>
+<text x="808" y="186" class="h2">Disembodied Epistemic Sandbox</text>
+<rect x="808" y="212" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="232" class="h3" style="fill:#6D28D9;">1. Immune to Physical Suffering</text>
+<text x="820" y="250.0" class="small" >AI feels no hunger, pain, ecological loss, or</text>
+  <text x="820" y="265.0" class="small" >academic humiliation; failure costs zero lives</text>
+  <text x="820" y="280.0" class="small" >inside simulation.</text>
+<rect x="808" y="306" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="326" class="h3" style="fill:#6D28D9;">2. Stage 1: Formal &amp; Compute Search</text>
+<text x="820" y="344.0" class="small" >High-dimensional counterfactuals, cross-domain</text>
+  <text x="820" y="359.0" class="small" >mapping, symbolic solvers, and Lean 4 kernel</text>
+  <text x="820" y="374.0" class="small" >checks.</text>
+<rect x="808" y="400" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="420" class="h3" style="fill:#6D28D9;">3. Autodidactic Laboratory</text>
+<text x="820" y="438.0" class="small" >Self-taught learners rehearse hypotheses, test</text>
+  <text x="820" y="453.0" class="small" >edge cases, and translate formal notation</text>
+  <text x="820" y="468.0" class="small" >across languages.</text>
+<rect x="808" y="494" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="514" class="h3" style="fill:#6D28D9;">4. Structural Hazards Contained</text>
+<text x="820" y="532.0" class="small" >Sycophancy (45% PM preference on myths),</text>
+  <text x="820" y="547.0" class="small" >hallucinations, and illusions of understanding</text>
+  <text x="820" y="562.0" class="small" >blocked at membrane.</text>
+<line x1="410" y1="255" x2="460" y2="255" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+<line x1="740" y1="255" x2="790" y2="255" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<line x1="790" y1="450" x2="740" y2="450" stroke="#6D28D9" stroke-width="2.5" marker-end="url(#arrowSlate)"/>
+<line x1="460" y1="450" x2="410" y2="450" stroke="#B91C1C" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+<text x="40" y="622" class="body" style="font-weight:700;">Two-Stage Scientific Truth Covenant: Stage 1 (machine verification) establishes formal validity; Stage 2 (human comprehension) turns output into science.</text>
+<text x="40" y="662" class="cap">Source: Author ontological framework incorporating empirical risks from [@messeri-2024-illusions-understanding; @sharma-2024-sycophancy; @alpoge-2026-riemann-lean; @tao-2026-misalignment-math].</text>
+</svg>

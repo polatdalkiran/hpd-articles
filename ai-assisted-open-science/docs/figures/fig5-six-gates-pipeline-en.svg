@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680" role="img" aria-label="Figure 5. Executable Six-Gate Verification Pipeline for Sovereign Open Science">
+  <title>Figure 5. Executable Six-Gate Verification Pipeline for Sovereign Open Science</title>
+  <desc>Sequential pass/fail pre-publication workflow with automated deterministic pre-screening triage.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="680" fill="#FFFFFF"/>
+
+<text x="40" y="38" class="kicker">EXECUTABLE GOVERNANCE PIPELINE · SECTION 7 &amp; DISCIPLINE_CHECKLIST.MD</text>
+<text x="40" y="66" class="title">Figure 5. The Six-Gate Sovereign Verification Pipeline (Untested Design Proposal)</text>
+<text x="40" y="88" class="subtitle">Layer 4 operational workflow linking automated pre-screening triage, human adversarial protocols, and credential-blind review | Scope: Pre-Publication Gates</text>
+<rect x="40" y="114" width="1200" height="58" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+<text x="58" y="138" class="h3" style="fill:#1D4ED8;">Stage 0 — Automated Deterministic Pre-Screen (Protects Scarce Reviewer Capacity)</text>
+<text x="58" y="158" class="small">Citation existence &amp; DOI check · Verbatim quote alignment · Tortured-phrase / AI-slop filter [cabanac-2021] · Hidden prompt-injection sanitizer [ec-era-2025] · Credential stripping</text>
+<rect x="40.0" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<rect x="52.0" y="219" width="66" height="22" rx="11" fill="#0F766E"/>
+<text x="85.0" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">GATE 1</text>
+<text x="52.0" y="261.0" class="h3" >Scope, Baseline &amp;</text>
+  <text x="52.0" y="278.0" class="h3" >Pre-Analysis</text>
+<text x="52.0" y="309.0" class="small" >Define anomaly in clear</text>
+  <text x="52.0" y="325.0" class="small" >variables, anchor prior</text>
+  <text x="52.0" y="341.0" class="small" >baselines, separate</text>
+  <text x="52.0" y="357.0" class="small" >Layers 1–4, register</text>
+  <text x="52.0" y="373.0" class="small" >analytical exclusions.</text>
+<rect x="52.0" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="131.0" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E">PASS  /  FAIL-RETURN</text>
+<line x1="222.0" y1="340.0" x2="241.6" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="243.6" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="255.6" y="219" width="66" height="22" rx="11" fill="#1D4ED8"/>
+<text x="288.6" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">GATE 2</text>
+<text x="255.6" y="261.0" class="h3" >Cryptographic</text>
+  <text x="255.6" y="278.0" class="h3" >Provenance</text>
+<text x="255.6" y="309.0" class="small" >Verify citations</text>
+  <text x="255.6" y="325.0" class="small" >verbatim, compute</text>
+  <text x="255.6" y="341.0" class="small" >SHA-256 dataset hashes,</text>
+  <text x="255.6" y="357.0" class="small" >enforce 3-tier code</text>
+  <text x="255.6" y="373.0" class="small" >transparency</text>
+  <text x="255.6" y="389.0" class="small" >[creel-2020].</text>
+<rect x="255.6" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="334.6" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8">PASS  /  FAIL-RETURN</text>
+<line x1="425.6" y1="340.0" x2="445.2" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="447.2" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="459.2" y="219" width="66" height="22" rx="11" fill="#1D4ED8"/>
+<text x="492.2" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">GATE 3</text>
+<text x="459.2" y="261.0" class="h3" >Pluralist</text>
+  <text x="459.2" y="278.0" class="h3" >Demarcation</text>
+<text x="459.2" y="309.0" class="small" >Declare Lakatosian</text>
+  <text x="459.2" y="325.0" class="small" >auxiliaries,</text>
+  <text x="459.2" y="341.0" class="small" >disconfirming limits,</text>
+  <text x="459.2" y="357.0" class="small" >simulation compromises,</text>
+  <text x="459.2" y="373.0" class="small" >and specialist critic</text>
+  <text x="459.2" y="389.0" class="small" >community.</text>
+<rect x="459.2" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="538.2" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8">PASS  /  FAIL-RETURN</text>
+<line x1="629.2" y1="340.0" x2="648.8" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="650.8" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<rect x="662.8" y="219" width="66" height="22" rx="11" fill="#6D28D9"/>
+<text x="695.8" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">GATE 4</text>
+<text x="662.8" y="261.0" class="h3" >Anti-Sycophancy</text>
+  <text x="662.8" y="278.0" class="h3" >Red-Team</text>
+<text x="662.8" y="309.0" class="small" >Run fresh-context</text>
+  <text x="662.8" y="325.0" class="small" >Protocols 4A–4C, save</text>
+  <text x="662.8" y="341.0" class="small" >failed probes, pair</text>
+  <text x="662.8" y="357.0" class="small" >prompts with non-LLM</text>
+  <text x="662.8" y="373.0" class="small" >frontier baselines.</text>
+<rect x="662.8" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="741.8" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#6D28D9">PASS  /  FAIL-RETURN</text>
+<line x1="832.8" y1="340.0" x2="852.4" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="854.4" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<rect x="866.4" y="219" width="66" height="22" rx="11" fill="#0F766E"/>
+<text x="899.4" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">GATE 5</text>
+<text x="866.4" y="261.0" class="h3" >Stage 1</text>
+  <text x="866.4" y="278.0" class="h3" >Reproducibility</text>
+<text x="866.4" y="309.0" class="small" >Pass Lean/HOL Light</text>
+  <text x="866.4" y="325.0" class="small" >kernels (0 sorry),</text>
+  <text x="866.4" y="341.0" class="small" >deterministic rule</text>
+  <text x="866.4" y="357.0" class="small" >checks, or clean-room</text>
+  <text x="866.4" y="373.0" class="small" >statistical/spatial</text>
+  <text x="866.4" y="389.0" class="small" >reruns.</text>
+<rect x="866.4" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="945.4" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E">PASS  /  FAIL-RETURN</text>
+<line x1="1036.4" y1="340.0" x2="1056.0" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="1058.0" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<rect x="1070.0" y="219" width="66" height="22" rx="11" fill="#B91C1C"/>
+<text x="1103.0" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">GATE 6</text>
+<text x="1070.0" y="261.0" class="h3" >Stage 2 &amp; Biospheric</text>
+  <text x="1070.0" y="278.0" class="h3" >Check</text>
+<text x="1070.0" y="309.0" class="small" >Write plain human causal</text>
+  <text x="1070.0" y="325.0" class="small" >distillation, note tacit</text>
+  <text x="1070.0" y="341.0" class="small" >limits, and screen</text>
+  <text x="1070.0" y="357.0" class="small" >physical dual-use</text>
+  <text x="1070.0" y="373.0" class="small" >synthesis risks.</text>
+<rect x="1070.0" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="1149.0" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">PASS  /  FAIL-RETURN</text>
+<line x1="131" y1="172" x2="131" y2="203" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+<path d="M 1149 475 L 1149 525 L 131 525 L 131 477" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowRed)"/>
+<rect x="315" y="510" width="650" height="28" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.3"/>
+<text x="640" y="528" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#991B1B">FAIL-FAST FEEDBACK LOOP: Fix Methodological Flaw or Log Negative Result (No Humiliation)</text>
+<rect x="40" y="562" width="1200" height="62" rx="10" fill="#ECFDF5" stroke="#0F766E" stroke-width="1.8"/>
+<text x="58" y="586" class="h3" style="fill:#0F766E;">Outcome — Credential-Blind Merit Evaluation &amp; Open Provenance Deposit</text>
+<text x="58" y="608" class="small">Reviewed strictly on Solution Intelligence with constructive Anti-Humiliation norms; archived openly with tamper-evident provenance and Manifesto Compliance Statement.</text>
+<text x="40" y="662" class="cap">Source: Author operational specification (docs/DISCIPLINE_CHECKLIST.md); requires prospective field trial under Hypothesis H6.</text>
+</svg>

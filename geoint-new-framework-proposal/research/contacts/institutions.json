@@ -1,0 +1,161 @@
+{
+  "generated": "2026-11-29",
+  "log": [
+    {
+      "url": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "status": "ok",
+      "title": "Team - Universität Salzburg",
+      "emails_found": 7
+    },
+    {
+      "url": "https://ufind.univie.ac.at/en/person.html?id=1001662",
+      "status": "ok",
+      "title": "u:find - Krzysztof Janowicz",
+      "emails_found": 1
+    },
+    {
+      "url": "https://geoinfo.geo.tuwien.ac.at/",
+      "status": "ok",
+      "title": "Home - Research Group Geoinformation",
+      "emails_found": 2
+    },
+    {
+      "url": "https://aip.riken.jp/labs/domain_intel/geoinf/",
+      "status": "ok",
+      "title": "Geoinformatics Team | Center for Advanced Intelligence Project",
+      "emails_found": 0
+    },
+    {
+      "url": "https://www.gisci.ics.saitama-u.ac.jp/overview.html",
+      "status": "ok",
+      "title": "研究室概要",
+      "emails_found": 0
+    },
+    {
+      "url": "https://www.gisa-japan.org/content/files/conferences/20251212,%20GeoAI-Seminar.pdf",
+      "status": "ok",
+      "title": "",
+      "emails_found": 0
+    },
+    {
+      "url": "https://usgif.org/symposium-2026-call-for-speakers/",
+      "status": "disallowed-by-robots"
+    },
+    {
+      "url": "https://www.polyu.edu.hk/kteo/about-kteo/news-and-events/news-releases/2024/20240408/",
+      "status": "ok",
+      "title": "PolyU harnesses GeoAI technologies to enable sustainable urban development | The Hong Kong Polytechnic University",
+      "emails_found": 2
+    }
+  ],
+  "contacts": [
+    {
+      "email": "ce.li@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "floriansebastian.kienhoefer@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "franz.welscher@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "georg.weinberger@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "johannes.scholz@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "omidreza.abbasi@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "thomas.schneidergruber@plus.ac.at",
+      "organization": "Z_GIS, University of Salzburg — GeoAI team",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Team - Universität Salzburg",
+      "source": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "krzysztof.janowicz@univie.ac.at",
+      "organization": "University of Vienna — Krzysztof Janowicz (person page)",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "u:find - Krzysztof Janowicz",
+      "source": "https://ufind.univie.ac.at/en/person.html?id=1001662",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "geoinfo@geo.tuwien.ac.at",
+      "organization": "TU Wien — Geoinformation Research Unit",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Home - Research Group Geoinformation",
+      "source": "https://geoinfo.geo.tuwien.ac.at/",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "hello@divihigh.com",
+      "organization": "TU Wien — Geoinformation Research Unit",
+      "country": "Austria",
+      "category": "academic",
+      "page_title": "Home - Research Group Geoinformation",
+      "source": "https://geoinfo.geo.tuwien.ac.at/",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "anniewy.wong@polyu.edu.hk",
+      "organization": "PolyU — GeoAI research news (Hong Kong/China)",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "PolyU harnesses GeoAI technologies to enable sustainable urban development | The Hong Kong Polytechnic University",
+      "source": "https://www.polyu.edu.hk/kteo/about-kteo/news-and-events/news-releases/2024/20240408/",
+      "collected": "2026-11-29"
+    },
+    {
+      "email": "syiris.lai@polyu.edu.hk",
+      "organization": "PolyU — GeoAI research news (Hong Kong/China)",
+      "country": "China (Hong Kong)",
+      "category": "academic",
+      "page_title": "PolyU harnesses GeoAI technologies to enable sustainable urban development | The Hong Kong Polytechnic University",
+      "source": "https://www.polyu.edu.hk/kteo/about-kteo/news-and-events/news-releases/2024/20240408/",
+      "collected": "2026-11-29"
+    }
+  ]
+}

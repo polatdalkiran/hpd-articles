@@ -3,6 +3,7 @@
 !.gitignore
 !README.md
 !README.*.md
+!ai-assisted-open-science/
 !geoint-new-framework-proposal/
 
 # Global non-publishable tooling, local agent/CLI state, caches, and third-party sources
@@ -19,6 +20,7 @@
 **/CLAUDE.md
 **/resources/
 **/wks/
+**/.incubation/
 
 # geoint-new-framework-proposal: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
 geoint-new-framework-proposal/*
@@ -27,3 +29,11 @@ geoint-new-framework-proposal/*
 !geoint-new-framework-proposal/docs/
 !geoint-new-framework-proposal/research/
 !geoint-new-framework-proposal/scripts/
+
+# ai-assisted-open-science: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
+ai-assisted-open-science/*
+!ai-assisted-open-science/article.*.md
+!ai-assisted-open-science/article.*.zip
+!ai-assisted-open-science/docs/
+!ai-assisted-open-science/research/
+!ai-assisted-open-science/scripts/

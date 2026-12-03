@@ -1,0 +1,50 @@
+[
+  {
+    "org": "Z_GIS, University of Salzburg — GeoAI team",
+    "country": "Austria",
+    "category": "academic",
+    "url": "https://www.plus.ac.at/geoinformatik/research/geoai/team/?lang=en"
+  },
+  {
+    "org": "University of Vienna — Krzysztof Janowicz (person page)",
+    "country": "Austria",
+    "category": "academic",
+    "url": "https://ufind.univie.ac.at/en/person.html?id=1001662"
+  },
+  {
+    "org": "TU Wien — Geoinformation Research Unit",
+    "country": "Austria",
+    "category": "academic",
+    "url": "https://geoinfo.geo.tuwien.ac.at/"
+  },
+  {
+    "org": "RIKEN AIP — Geoinformatics group",
+    "country": "Japan",
+    "category": "academic / research institute",
+    "url": "https://aip.riken.jp/labs/domain_intel/geoinf/"
+  },
+  {
+    "org": "Saitama University — GIS/Science lab",
+    "country": "Japan",
+    "category": "academic",
+    "url": "https://www.gisci.ics.saitama-u.ac.jp/overview.html"
+  },
+  {
+    "org": "GISA Japan — GeoAI seminar materials",
+    "country": "Japan",
+    "category": "professional association",
+    "url": "https://www.gisa-japan.org/content/files/conferences/20251212,%20GeoAI-Seminar.pdf"
+  },
+  {
+    "org": "USGIF — GEOINT Symposium 2026 call for speakers",
+    "country": "US",
+    "category": "conference",
+    "url": "https://usgif.org/symposium-2026-call-for-speakers/"
+  },
+  {
+    "org": "PolyU — GeoAI research news (Hong Kong/China)",
+    "country": "China (Hong Kong)",
+    "category": "academic",
+    "url": "https://www.polyu.edu.hk/kteo/about-kteo/news-and-events/news-releases/2024/20240408/"
+  }
+]

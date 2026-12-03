@@ -1,0 +1,278 @@
+{
+  "en": {
+    "record_id": "24618865",
+    "submitted": [
+      {
+        "id": "59c3920b-f09b-4dd3-914e-d81ade60b3ae",
+        "slug": "remote-sensing",
+        "title": "Remote sensing",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/remote-sensing/"
+      },
+      {
+        "id": "ce2ecfc9-0c89-4287-a34b-5e6c79f42740",
+        "slug": "gis",
+        "title": "GIS Data",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/gis/"
+      },
+      {
+        "id": "0a4bffd3-13fe-4b0a-ace7-1866721da867",
+        "slug": "gnss-for-geodesy-positioning-navigation",
+        "title": "GNSS for Geodesy, Positioning, Navigation, and Multi-Sensor-Fusions",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/gnss-for-geodesy-positioning-navigation/"
+      },
+      {
+        "id": "6f50e027-dcea-45f6-82d3-978e15779356",
+        "slug": "semantic-web",
+        "title": "Semantic Web",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/semantic-web/"
+      },
+      {
+        "id": "159bdc48-0640-4d7e-9579-80ebf27f15cd",
+        "slug": "geospatialcapabilitiescommunityofpractice",
+        "title": "Geospatial Capabilities Community Of Practice",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/geospatialcapabilitiescommunityofpractice/"
+      }
+    ],
+    "processed": [
+      {
+        "community_id": "59c3920b-f09b-4dd3-914e-d81ade60b3ae",
+        "request": {
+          "created": "2026-12-03T10:05:52.174413+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "eacdc73e-3990-4f9d-8c5a-41f03319ae12",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:52.275607+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12/comments",
+            "lock": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12/lock",
+            "self": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12",
+            "self_html": "https://zenodo.org/me/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12",
+            "timeline": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/eacdc73e-3990-4f9d-8c5a-41f03319ae12/unlock"
+          },
+          "number": "3551p",
+          "receiver": {
+            "community": "59c3920b-f09b-4dd3-914e-d81ade60b3ae"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, GeoAI, Predictive, and Counter-Geospatial Intelligence",
+          "topic": {
+            "record": "24618865"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:52.275607+00:00"
+        },
+        "request_id": "eacdc73e-3990-4f9d-8c5a-41f03319ae12"
+      },
+      {
+        "community_id": "ce2ecfc9-0c89-4287-a34b-5e6c79f42740",
+        "request": {
+          "created": "2026-12-03T10:05:52.402288+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "61701ffa-21bb-4b02-853b-9e8c437a6000",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:52.456144+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000/comments",
+            "lock": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000/lock",
+            "self": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000",
+            "self_html": "https://zenodo.org/me/requests/61701ffa-21bb-4b02-853b-9e8c437a6000",
+            "timeline": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/61701ffa-21bb-4b02-853b-9e8c437a6000/unlock"
+          },
+          "number": "3551q",
+          "receiver": {
+            "community": "ce2ecfc9-0c89-4287-a34b-5e6c79f42740"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, GeoAI, Predictive, and Counter-Geospatial Intelligence",
+          "topic": {
+            "record": "24618865"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:52.456144+00:00"
+        },
+        "request_id": "61701ffa-21bb-4b02-853b-9e8c437a6000"
+      },
+      {
+        "community_id": "0a4bffd3-13fe-4b0a-ace7-1866721da867",
+        "request": {
+          "created": "2026-12-03T10:05:52.513407+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "088f7164-e029-4bd8-a42e-1a908d88ae33",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:52.576764+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33/comments",
+            "lock": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33/lock",
+            "self": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33",
+            "self_html": "https://zenodo.org/me/requests/088f7164-e029-4bd8-a42e-1a908d88ae33",
+            "timeline": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/088f7164-e029-4bd8-a42e-1a908d88ae33/unlock"
+          },
+          "number": "3551r",
+          "receiver": {
+            "community": "0a4bffd3-13fe-4b0a-ace7-1866721da867"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, GeoAI, Predictive, and Counter-Geospatial Intelligence",
+          "topic": {
+            "record": "24618865"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:52.576764+00:00"
+        },
+        "request_id": "088f7164-e029-4bd8-a42e-1a908d88ae33"
+      },
+      {
+        "community_id": "6f50e027-dcea-45f6-82d3-978e15779356",
+        "request": {
+          "created": "2026-12-03T10:05:52.662785+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "f866f14f-03c1-40eb-b478-e7c1097736d1",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:52.714441+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1/comments",
+            "lock": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1/lock",
+            "self": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1",
+            "self_html": "https://zenodo.org/me/requests/f866f14f-03c1-40eb-b478-e7c1097736d1",
+            "timeline": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/f866f14f-03c1-40eb-b478-e7c1097736d1/unlock"
+          },
+          "number": "3551s",
+          "receiver": {
+            "community": "6f50e027-dcea-45f6-82d3-978e15779356"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, GeoAI, Predictive, and Counter-Geospatial Intelligence",
+          "topic": {
+            "record": "24618865"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:52.714441+00:00"
+        },
+        "request_id": "f866f14f-03c1-40eb-b478-e7c1097736d1"
+      },
+      {
+        "community_id": "159bdc48-0640-4d7e-9579-80ebf27f15cd",
+        "request": {
+          "created": "2026-12-03T10:05:52.772894+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "42aa6848-b57c-4f07-8f85-1c268fe7a979",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-03T10:05:52.807867+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979/comments",
+            "lock": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979/lock",
+            "self": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979",
+            "self_html": "https://zenodo.org/me/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979",
+            "timeline": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/42aa6848-b57c-4f07-8f85-1c268fe7a979/unlock"
+          },
+          "number": "3551t",
+          "receiver": {
+            "community": "159bdc48-0640-4d7e-9579-80ebf27f15cd"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, GeoAI, Predictive, and Counter-Geospatial Intelligence",
+          "topic": {
+            "record": "24618865"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-03T10:05:52.807867+00:00"
+        },
+        "request_id": "42aa6848-b57c-4f07-8f85-1c268fe7a979"
+      }
+    ],
+    "commented_requests": [
+      "eacdc73e-3990-4f9d-8c5a-41f03319ae12",
+      "61701ffa-21bb-4b02-853b-9e8c437a6000",
+      "088f7164-e029-4bd8-a42e-1a908d88ae33",
+      "f866f14f-03c1-40eb-b478-e7c1097736d1",
+      "42aa6848-b57c-4f07-8f85-1c268fe7a979"
+    ],
+    "skipped": [],
+    "errors": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "article": "geoint-new-framework-proposal",
+  "open_only": true,
+  "queries": [
+    "remote sensing",
+    "geospatial",
+    "GIS",
+    "semantic web",
+    "geodesy"
+  ],
+  "unique_count": 19,
+  "communities": [
+    {
+      "id": "59c3920b-f09b-4dd3-914e-d81ade60b3ae",
+      "slug": "remote-sensing",
+      "title": "Remote sensing",
+      "description": "This is the starting point for all publications, data, scripts and software related to remote sensing.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/remote-sensing/",
+      "matched_query": "remote sensing"
+    },
+    {
+      "id": "de13d4cc-922d-4213-8d28-ff6cf360ea9d",
+      "slug": "cars-actris",
+      "title": "Centre for Aerosol Remote Sensing",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/cars-actris/",
+      "matched_query": "remote sensing"
+    },
+    {
+      "id": "e58f491d-4697-4e3d-a6e5-9a25eb9517c3",
+      "slug": "polarops",
+      "title": "Operational Polar Remote Sensing and GIS",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/polarops/",
+      "matched_query": "remote sensing"
+    },
+    {
+      "id": "195d83b7-ae49-4b14-bebf-880c9f9e977f",
+      "slug": "geo_ptl",
+      "title": "geospatial plant trait library",
+      "description": "In this community we collect datasets of plant traits that have been sampled in the field and have a geospatial reference",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/geo_ptl/",
+      "matched_query": "geospatial"
+    },
+    {
+      "id": "6fa8331d-4dec-4cf7-9430-9e436d289975",
+      "slug": "isprs",
+      "title": "ISPRS Geospatial Educational Resources",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/isprs/",
+      "matched_query": "geospatial"
+    },
+    {
+      "id": "159bdc48-0640-4d7e-9579-80ebf27f15cd",
+      "slug": "geospatialcapabilitiescommunityofpractice",
+      "title": "Geospatial Capabilities Community Of Practice",
+      "description": "Resources associated with the Geospatial Capabilities Community Of Practice\n\nhttps://sites.google.com/ardc.edu.au/geospatialcapcop/home",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/geospatialcapabilitiescommunityofpractice/",
+      "matched_query": "geospatial"
+    },
+    {
+      "id": "56f08132-d3c1-4f62-b148-5a6b6d40ee5c",
+      "slug": "geomop",
+      "title": "Modern Geospatial Practices for Ancient Movement Praxis",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/geomop/",
+      "matched_query": "geospatial"
+    },
+    {
+      "id": "ce2ecfc9-0c89-4287-a34b-5e6c79f42740",
+      "slug": "gis",
+      "title": "GIS Data",
+      "description": "Open data related to Geographical Information Systems (GIS) in research.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/gis/",
+      "matched_query": "GIS"
+    },
+    {
+      "id": "ead7e176-9b24-44c9-ad0d-ad0ce10e05c8",
+      "slug": "gis4schoolscommunity",
+      "title": "GIS4Schools community",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/gis4schoolscommunity/",
+      "matched_query": "GIS"
+    },
+    {
+      "id": "cf42ea1e-277a-4c9e-a779-3edf7e839193",
+      "slug": "gis-business",
+      "title": "GIS Business",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/gis-business/",
+      "matched_query": "GIS"
+    },
+    {
+      "id": "21328ad8-d710-44f0-9127-380ceb804868",
+      "slug": "gisruk2022",
+      "title": "30th GISRUK Conference 2022",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/gisruk2022/",
+      "matched_query": "GIS"
+    },
+    {
+      "id": "7d8d6caa-86d7-496b-a2e9-1c3d0e2ae883",
+      "slug": "ingweb-usal",
+      "title": "Procesos y Métodos de Modelado para\u000bla Ingeniería Web y Web Semántica",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ingweb-usal/",
+      "matched_query": "semantic web"
+    },
+    {
+      "id": "6f50e027-dcea-45f6-82d3-978e15779356",
+      "slug": "semantic-web",
+      "title": "Semantic Web",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/semantic-web/",
+      "matched_query": "semantic web"
+    },
+    {
+      "id": "cfa3fe34-bfbe-466d-a1b8-1802857dd4af",
+      "slug": "rwc-nes",
+      "title": "Roberts Wesleyan College and Northeastern Seminary",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/rwc-nes/",
+      "matched_query": "semantic web"
+    },
+    {
+      "id": "53307089-a924-480c-afed-9cf9d9886ae6",
+      "slug": "wsmpa_1",
+      "title": "Weddell Sea MPA P1",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/wsmpa_1/",
+      "matched_query": "semantic web"
+    },
+    {
+      "id": "fc4e1b62-2759-4bab-8ec5-0279205993b1",
+      "slug": "kongeos",
+      "title": "Konferenz der GeodäsieStudierenden",
+      "description": "Community of the Konferenz der GeodäsieStudierenden",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/kongeos/",
+      "matched_query": "geodesy"
+    },
+    {
+      "id": "0a4bffd3-13fe-4b0a-ace7-1866721da867",
+      "slug": "gnss-for-geodesy-positioning-navigation",
+      "title": "GNSS for Geodesy, Positioning, Navigation, and Multi-Sensor-Fusions",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/gnss-for-geodesy-positioning-navigation/",
+      "matched_query": "geodesy"
+    },
+    {
+      "id": "0dc41256-a316-4a3d-bcd2-2d86eac79785",
+      "slug": "geohum",
+      "title": "Geografía Humana",
+      "description": "Repositorio que contiene trabajos relativos a la geografía humana",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/geohum/",
+      "matched_query": "geodesy"
+    },
+    {
+      "id": "668314e7-ea66-4906-a4e3-4e5c177f3567",
+      "slug": "mg",
+      "title": "Minería y Geología",
+      "description": "Revista Minería y Geología. Editada por la Universidad de Moa, Cuba",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/mg/",
+      "matched_query": "geodesy"
+    }
+  ]
+}

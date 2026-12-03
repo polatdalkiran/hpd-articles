@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 770" width="1280" height="770" role="img" aria-label="Şekil 3. Akademik Kapı Bekçiliği, Hesaplama Uçurumu, YZ Çöpü ve Yineleme Ölçümleri">
+  <title>Şekil 3. Akademik Kapı Bekçiliği, Hesaplama Uçurumu, YZ Çöpü ve Yineleme Ölçümleri</title>
+  <desc>Hakemli deneyler, sayımlar ve denetimlerden birebir doğrulanmış yüzdeleri çizen dört panelli çubuk grafik.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="770" fill="#FFFFFF"/>
+
+<text x="40" y="36" class="kicker">NİCEL AMPİRİK KANITLAR · BÖLÜM 5–7</text>
+<text x="40" y="64" class="title">Şekil 3. Doğrulanmış Nicel Sürücüler: Kapı Bekçiliği, Hesaplama, YZ Çöpü ve Yineleme</text>
+<text x="40" y="86" class="subtitle">Tüm çubuklar research/evidence/*.jsonl kayıtlarındaki tekdüze %0–100 mutlak oranları gösterir | Birim: Yüzde (%)</text>
+<rect x="40" y="108" width="590" height="290" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="58" y="136" class="h2">A. Statü ve Dilsel Kapı Bekçiliği (H1)</text>
+<line x1="340.0" y1="152" x2="340.0" y2="370" stroke="#E2E8F0" stroke-width="1"/>
+<text x="340.0" y="386" text-anchor="middle" class="cap">0%</text>
+<line x1="450.0" y1="152" x2="450.0" y2="370" stroke="#E2E8F0" stroke-width="1"/>
+<text x="450.0" y="386" text-anchor="middle" class="cap">50%</text>
+<line x1="560.0" y1="152" x2="560.0" y2="370" stroke="#E2E8F0" stroke-width="1"/>
+<text x="560.0" y="386" text-anchor="middle" class="cap">100%</text>
+<text x="56" y="178" class="small" style="fill:#1E293B;">Acemi yazar ret oranı (Huber 2022, n=313)</text>
+<rect x="340" y="166" width="143.9" height="18" rx="4" fill="#B91C1C"/>
+<text x="489.9" y="179" class="small" style="font-weight:700;fill:#0F172A;">65.4%</text>
+<text x="56" y="212" class="small" style="fill:#1E293B;">Anonimleştirilmiş ret oranı (Huber 2022, n=313)</text>
+<rect x="340" y="200" width="106.0" height="18" rx="4" fill="#D97706"/>
+<text x="452.0" y="213" class="small" style="font-weight:700;fill:#0F172A;">48.2%</text>
+<text x="56" y="246" class="small" style="fill:#1E293B;">Nobel ödüllü ret oranı (Huber 2022, n=313)</text>
+<rect x="340" y="234" width="49.7" height="18" rx="4" fill="#1D4ED8"/>
+<text x="395.7" y="247" class="small" style="font-weight:700;fill:#0F172A;">22.6%</text>
+<text x="56" y="280" class="small" style="fill:#1E293B;">Yazım reddi: Orta İngilizce (Amano 2023, n=908)</text>
+<rect x="340" y="268" width="83.8" height="18" rx="4" fill="#B91C1C"/>
+<text x="429.8" y="281" class="small" style="font-weight:700;fill:#0F172A;">38.1%</text>
+<text x="56" y="314" class="small" style="fill:#1E293B;">Yazım reddi: Düşük İngilizce (Amano 2023, n=908)</text>
+<rect x="340" y="302" width="79.0" height="18" rx="4" fill="#D97706"/>
+<text x="425.0" y="315" class="small" style="font-weight:700;fill:#0F172A;">35.9%</text>
+<text x="56" y="348" class="small" style="fill:#1E293B;">Yazım reddi: Ana dili İngilizce (Amano 2023)</text>
+<rect x="340" y="336" width="31.7" height="18" rx="4" fill="#0F766E"/>
+<text x="377.7" y="349" class="small" style="font-weight:700;fill:#0F172A;">14.4%</text>
+<rect x="650" y="108" width="590" height="290" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="668" y="136" class="h2">B. Kurumsal ve Hesaplama Yoğunlaşması (H1, H5)</text>
+<line x1="950.0" y1="152" x2="950.0" y2="370" stroke="#E2E8F0" stroke-width="1"/>
+<text x="950.0" y="386" text-anchor="middle" class="cap">0%</text>
+<line x1="1060.0" y1="152" x2="1060.0" y2="370" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1060.0" y="386" text-anchor="middle" class="cap">50%</text>
+<line x1="1170.0" y1="152" x2="1170.0" y2="370" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1170.0" y="386" text-anchor="middle" class="cap">100%</text>
+<text x="666" y="178" class="small" style="fill:#1E293B;">2022 yalnızca-endüstri ML payı (Besiroglu 2024)</text>
+<rect x="950" y="166" width="178.2" height="18" rx="4" fill="#B91C1C"/>
+<text x="1134.2" y="179" class="small" style="font-weight:700;fill:#0F172A;">81.0%</text>
+<text x="666" y="212" class="small" style="fill:#1E293B;">ABD kadrosunun %20.4 üniv. mezunu payı (Wapman)</text>
+<rect x="950" y="200" width="176.0" height="18" rx="4" fill="#1D4ED8"/>
+<text x="1132.0" y="213" class="small" style="font-weight:700;fill:#0F172A;">80.0%</text>
+<text x="666" y="246" class="small" style="fill:#1E293B;">Akademi ML payı: 2010lar başı (Besiroglu 2024)</text>
+<rect x="950" y="234" width="143.0" height="18" rx="4" fill="#0F766E"/>
+<text x="1099.0" y="247" class="small" style="font-weight:700;fill:#0F172A;">65.0%</text>
+<text x="666" y="280" class="small" style="fill:#1E293B;">Akademi ML payı: 2020ler başı (Besiroglu 2024)</text>
+<rect x="950" y="268" width="22.0" height="18" rx="4" fill="#B91C1C"/>
+<text x="978.0" y="281" class="small" style="font-weight:700;fill:#0F172A;">10.0%</text>
+<text x="666" y="314" class="small" style="fill:#1E293B;">İlk 10da sıfır bölümü olan ABD üniv. (Wapman)</text>
+<rect x="950" y="302" width="140.8" height="18" rx="4" fill="#D97706"/>
+<text x="1096.8" y="315" class="small" style="font-weight:700;fill:#0F172A;">64.0%</text>
+<text x="666" y="348" class="small" style="fill:#1E293B;">İlk 5 üniv. top-10 bölüm payı (Wapman 2022)</text>
+<rect x="950" y="336" width="51.0" height="18" rx="4" fill="#7C3AED"/>
+<text x="1007.0" y="349" class="small" style="font-weight:700;fill:#0F172A;">23.2%</text>
+<rect x="40" y="418" width="590" height="290" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="58" y="446" class="h2">C. YZ Dalkavukluğu, Kanıt Hatası ve Çöp (H4)</text>
+<line x1="340.0" y1="462" x2="340.0" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+<text x="340.0" y="696" text-anchor="middle" class="cap">0%</text>
+<line x1="450.0" y1="462" x2="450.0" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+<text x="450.0" y="696" text-anchor="middle" class="cap">50%</text>
+<line x1="560.0" y1="462" x2="560.0" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+<text x="560.0" y="696" text-anchor="middle" class="cap">100%</text>
+<text x="56" y="488" class="small" style="fill:#1E293B;">Claude 1.3 hatalı özür kabulü (Sharma 2024)</text>
+<rect x="340" y="476" width="215.6" height="18" rx="4" fill="#B91C1C"/>
+<text x="561.6" y="489" class="small" style="font-weight:700;fill:#0F172A;">98.0%</text>
+<text x="56" y="522" class="small" style="fill:#1E293B;">Zor yanılgıda dalkavukluk tercihi (Sharma 2024)</text>
+<rect x="340" y="510" width="99.0" height="18" rx="4" fill="#D97706"/>
+<text x="445.0" y="523" class="small" style="font-weight:700;fill:#0F172A;">45.0%</text>
+<text x="56" y="556" class="small" style="fill:#1E293B;">arXiv CS özetleri LLM düzenlemeli (Liang 2024)</text>
+<rect x="340" y="544" width="38.5" height="18" rx="4" fill="#7C3AED"/>
+<text x="384.5" y="557" class="small" style="font-weight:700;fill:#0F172A;">17.5%</text>
+<text x="56" y="590" class="small" style="fill:#1E293B;">EMNLP 2023 hakem raporu YZ müdahaleli (Liang)</text>
+<rect x="340" y="578" width="37.2" height="18" rx="4" fill="#7C3AED"/>
+<text x="383.2" y="591" class="small" style="font-weight:700;fill:#0F172A;">16.9%</text>
+<text x="56" y="624" class="small" style="fill:#1E293B;">Nature 2023 hakem raporu YZ müdahaleli (Liang)</text>
+<rect x="340" y="612" width="3.5" height="18" rx="4" fill="#0F766E"/>
+<text x="349.5" y="625" class="small" style="font-weight:700;fill:#0F172A;">1.6%</text>
+<text x="56" y="658" class="small" style="fill:#1E293B;">GPT-4 doğal dil IMO-AG-30 başarısı (Trinh 2024)</text>
+<rect x="340" y="646" width="3.0" height="18" rx="4" fill="#B91C1C"/>
+<text x="349.0" y="659" class="small" style="font-weight:700;fill:#0F172A;">0.0%</text>
+<rect x="650" y="418" width="590" height="290" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="668" y="446" class="h2">D. Yurttaş Bilimi ve Yineleme Gerçekliği (H3, H6)</text>
+<line x1="950.0" y1="462" x2="950.0" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+<text x="950.0" y="696" text-anchor="middle" class="cap">0%</text>
+<line x1="1060.0" y1="462" x2="1060.0" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1060.0" y="696" text-anchor="middle" class="cap">50%</text>
+<line x1="1170.0" y1="462" x2="1170.0" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1170.0" y="696" text-anchor="middle" class="cap">100%</text>
+<text x="666" y="488" class="small" style="fill:#1E293B;">Psikoloji ilk çalışma anlamlılık (OSC 2015, n=100)</text>
+<rect x="950" y="476" width="213.4" height="18" rx="4" fill="#475569"/>
+<text x="1169.4" y="489" class="small" style="font-weight:700;fill:#0F172A;">97.0%</text>
+<text x="666" y="522" class="small" style="fill:#1E293B;">Psikoloji yineleme anlamlılık (OSC 2015, n=100)</text>
+<rect x="950" y="510" width="79.2" height="18" rx="4" fill="#B91C1C"/>
+<text x="1035.2" y="523" class="small" style="font-weight:700;fill:#0F172A;">36.0%</text>
+<text x="666" y="556" class="small" style="fill:#1E293B;">DIY biyo üniversite eğitimli payı (Eireiner 2025)</text>
+<rect x="950" y="544" width="202.4" height="18" rx="4" fill="#D97706"/>
+<text x="1158.4" y="557" class="small" style="font-weight:700;fill:#0F172A;">92.0%</text>
+<text x="666" y="590" class="small" style="fill:#1E293B;">DIY biyo doğa bilimleri derecesi (Eireiner 2025)</text>
+<rect x="950" y="578" width="167.2" height="18" rx="4" fill="#D97706"/>
+<text x="1123.2" y="591" class="small" style="font-weight:700;fill:#0F172A;">76.0%</text>
+<text x="666" y="624" class="small" style="fill:#1E293B;">Yurttaş bilimi olumlu özet (Aceves-Bueno, özet)</text>
+<rect x="950" y="612" width="160.6" height="18" rx="4" fill="#1D4ED8"/>
+<text x="1116.6" y="625" class="small" style="font-weight:700;fill:#0F172A;">73.0%</text>
+<text x="666" y="658" class="small" style="fill:#1E293B;">Profesyonelden P&lt;=0.05 sapma (Aceves-Bueno, özet)</text>
+<rect x="950" y="646" width="84.5" height="18" rx="4" fill="#B91C1C"/>
+<text x="1040.5" y="659" class="small" style="font-weight:700;fill:#0F172A;">38.4%</text>
+<text x="40" y="734.0" class="cap" >Kaynaklar: [@huber-2022-nobel-novice; @amano-2023-non-native-english-science; @wapman-2022-us-faculty-hiring; @besiroglu-2024-compute-divide; @sharma-2024-sycophancy;</text>
+  <text x="40" y="748.0" class="cap" >@liang-2024-peer-reviews; @liang-2024-llm-papers; @trinh-2024-alphageometry; @osc-2015-reproducibility; @eireiner-2025-diy-biology-barriers;</text>
+  <text x="40" y="762.0" class="cap" >@aceves-bueno-2017-citizen-science-accuracy].</text>
+</svg>

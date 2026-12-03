@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680" role="img" aria-label="Şekil 5. Egemen Açık Bilim İçin Uygulanabilir Altı Kapılı Doğrulama Boru Hattı">
+  <title>Şekil 5. Egemen Açık Bilim İçin Uygulanabilir Altı Kapılı Doğrulama Boru Hattı</title>
+  <desc>Otomatik deterministik ön tarama triyajı içeren sıralı geçer/kalır yayım öncesi iş akışı.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="680" fill="#FFFFFF"/>
+
+<text x="40" y="38" class="kicker">UYGULANABİLİR YÖNETİŞİM BORU HATTI · BÖLÜM 7 &amp; DISCIPLINE_CHECKLIST.MD</text>
+<text x="40" y="66" class="title">Şekil 5. Altı Kapılı Egemen Doğrulama Boru Hattı (Sınanmamış Tasarım Önerisi)</text>
+<text x="40" y="88" class="subtitle">Otomatik ön tarama triyajını, çekişmeli insan protokollerini ve unvandan bağımsız değerlendirmeyi birleştiren Katman 4 akışı</text>
+<rect x="40" y="114" width="1200" height="58" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+<text x="58" y="138" class="h3" style="fill:#1D4ED8;">Aşama 0: Otomatik Deterministik Ön Tarama (Kıt Hakem Kapasitesini Korur)</text>
+<text x="58" y="158" class="small">Atıf ve DOI kontrolü · Birebir alıntı uyumu · Bozulmuş ifade / YZ çöp süzgeci [cabanac-2021] · Gizli istem enjeksiyonu temizliği [ec-era-2025] · Kimlik ayıklama</text>
+<rect x="40.0" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<rect x="52.0" y="219" width="66" height="22" rx="11" fill="#0F766E"/>
+<text x="85.0" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">KAPI 1</text>
+<text x="52.0" y="261.0" class="h3" >Kapsam, Taban &amp; Ön</text>
+  <text x="52.0" y="278.0" class="h3" >Analiz</text>
+<text x="52.0" y="309.0" class="small" >Olguyu açık değişkenle</text>
+  <text x="52.0" y="325.0" class="small" >kur, öncül literatürü</text>
+  <text x="52.0" y="341.0" class="small" >bağla, Katman 1–4ü ayır,</text>
+  <text x="52.0" y="357.0" class="small" >dışlamaları kaydet.</text>
+<rect x="52.0" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="131.0" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E">GEÇER  /  İADE</text>
+<line x1="222.0" y1="340.0" x2="241.6" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="243.6" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="255.6" y="219" width="66" height="22" rx="11" fill="#1D4ED8"/>
+<text x="288.6" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">KAPI 2</text>
+<text x="255.6" y="261.0" class="h3" >Kriptografik</text>
+  <text x="255.6" y="278.0" class="h3" >İzlenebilirlik</text>
+<text x="255.6" y="309.0" class="small" >Alıntıları birebir</text>
+  <text x="255.6" y="325.0" class="small" >doğrula, SHA-256</text>
+  <text x="255.6" y="341.0" class="small" >özetleri al, 3 katmanlı</text>
+  <text x="255.6" y="357.0" class="small" >kod şeffaflığı sağla</text>
+  <text x="255.6" y="373.0" class="small" >[creel-2020].</text>
+<rect x="255.6" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="334.6" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8">GEÇER  /  İADE</text>
+<line x1="425.6" y1="340.0" x2="445.2" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="447.2" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="459.2" y="219" width="66" height="22" rx="11" fill="#1D4ED8"/>
+<text x="492.2" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">KAPI 3</text>
+<text x="459.2" y="261.0" class="h3" >Çoğulcu Sınır Çizimi</text>
+<text x="459.2" y="309.0" class="small" >Lakatosçu yardımcıları,</text>
+  <text x="459.2" y="325.0" class="small" >çürütme sınırlarını,</text>
+  <text x="459.2" y="341.0" class="small" >simülasyon uzlaşmalarını</text>
+  <text x="459.2" y="357.0" class="small" >ve eleştirmen alanını</text>
+  <text x="459.2" y="373.0" class="small" >yaz.</text>
+<rect x="459.2" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="538.2" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8">GEÇER  /  İADE</text>
+<line x1="629.2" y1="340.0" x2="648.8" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="650.8" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<rect x="662.8" y="219" width="66" height="22" rx="11" fill="#6D28D9"/>
+<text x="695.8" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">KAPI 4</text>
+<text x="662.8" y="261.0" class="h3" >Dalkavukluk Kırmızı</text>
+  <text x="662.8" y="278.0" class="h3" >Takımı</text>
+<text x="662.8" y="309.0" class="small" >Taze oturumlu 4A–4C</text>
+  <text x="662.8" y="325.0" class="small" >protokolleri koş,</text>
+  <text x="662.8" y="341.0" class="small" >başarısız yoklamaları</text>
+  <text x="662.8" y="357.0" class="small" >sakla, LLM dışı taban</text>
+  <text x="662.8" y="373.0" class="small" >ekle.</text>
+<rect x="662.8" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="741.8" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#6D28D9">GEÇER  /  İADE</text>
+<line x1="832.8" y1="340.0" x2="852.4" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="854.4" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<rect x="866.4" y="219" width="66" height="22" rx="11" fill="#0F766E"/>
+<text x="899.4" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">KAPI 5</text>
+<text x="866.4" y="261.0" class="h3" >Aşama 1</text>
+  <text x="866.4" y="278.0" class="h3" >Yinelenebilirlik</text>
+<text x="866.4" y="309.0" class="small" >Lean/HOL çekirdeklerini</text>
+  <text x="866.4" y="325.0" class="small" >(0 sorry), kural</text>
+  <text x="866.4" y="341.0" class="small" >doğrulayıcıları veya</text>
+  <text x="866.4" y="357.0" class="small" >temiz oda</text>
+  <text x="866.4" y="373.0" class="small" >istatistiklerini geçir.</text>
+<rect x="866.4" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="945.4" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E">GEÇER  /  İADE</text>
+<line x1="1036.4" y1="340.0" x2="1056.0" y2="340.0" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+<rect x="1058.0" y="205" width="182" height="270" rx="12" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<rect x="1070.0" y="219" width="66" height="22" rx="11" fill="#B91C1C"/>
+<text x="1103.0" y="234" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">KAPI 6</text>
+<text x="1070.0" y="261.0" class="h3" >Aşama 2 &amp; Biyosfer</text>
+  <text x="1070.0" y="278.0" class="h3" >Denetimi</text>
+<text x="1070.0" y="309.0" class="small" >Yalın insan kavramsal</text>
+  <text x="1070.0" y="325.0" class="small" >damıtması yaz, örtük</text>
+  <text x="1070.0" y="341.0" class="small" >beceri sınırını ve</text>
+  <text x="1070.0" y="357.0" class="small" >fiziksel çift kullanım</text>
+  <text x="1070.0" y="373.0" class="small" >riskini tara.</text>
+<rect x="1070.0" y="441" width="158" height="22" rx="6" fill="#F1F5F9"/>
+<text x="1149.0" y="456" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">GEÇER  /  İADE</text>
+<line x1="131" y1="172" x2="131" y2="203" stroke="#1D4ED8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+<path d="M 1149 475 L 1149 525 L 131 525 L 131 477" fill="none" stroke="#B91C1C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowRed)"/>
+<rect x="315" y="510" width="650" height="28" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.3"/>
+<text x="640" y="528" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#991B1B">HIZLI GERİ BİLDİRİM DÖNGÜSÜ: Yöntem Kusurunu Onar veya Negatif Sonucu Kaydet (Aşağılama Yok)</text>
+<rect x="40" y="562" width="1200" height="62" rx="10" fill="#ECFDF5" stroke="#0F766E" stroke-width="1.8"/>
+<text x="58" y="586" class="h3" style="fill:#0F766E;">Sonuç: Unvandan Bağımsız Liyakat Değerlendirmesi ve Açık Kayıt</text>
+<text x="58" y="608" class="small">Yalnızca Çözüm Zekâsı üzerinden aşağılamasız yapıcı eleştiriyle incelenir; kurcalamaya karşı korumalı iz ve Manifesto Uyum Beyanıyla arşivlenir.</text>
+<text x="40" y="662" class="cap">Kaynak: Yazarın işlevsel şartnamesi (docs/DISCIPLINE_CHECKLIST.md); Hipotez H6 altında prospektif alan denemesi gerektirir.</text>
+</svg>

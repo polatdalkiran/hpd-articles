@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 725" width="1240" height="725" role="img" aria-label="Şekil 2. Yıkıcı Araçlar, Kurum Dışı Aktörler ve Epistemik Direncin Beş Yüzyılı">
+  <title>Şekil 2. Yıkıcı Araçlar, Kurum Dışı Aktörler ve Epistemik Direncin Beş Yüzyılı</title>
+  <desc>1670ler Leeuwenhoek mikroskopisinden Kasım 2026 Lean 4 doğrulamasına zaman çizelgesi.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="725" fill="#FFFFFF"/>
+
+<text x="40" y="38" class="kicker">TARİHSEL-KARŞILAŞTIRMALI SENTEZ · BÖLÜM 4</text>
+<text x="40" y="66" class="title">Şekil 2. Yıkıcı Araçlar, Kurum Dışı Aktörler ve Doğrulama Normları (1670ler–2026)</text>
+<text x="40" y="88" class="subtitle">Belgelenmiş vakalar [lane-2015; faraday-1832; weinstein-2012; mcclintock-1950; bansal-2023; hales-2017; jumper-2021; trinh-2024; alpoge-2026; leanfro-2026] | Vaka Sırası</text>
+<line x1="55" y1="338" x2="1185" y2="338" stroke="#1D4ED8" stroke-width="4" marker-end="url(#arrowBlue)"/>
+<circle cx="115" cy="338" r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="115" y1="329" x2="115" y2="306" stroke="#0F766E" stroke-width="1.8"/>
+<rect x="24" y="158" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#0F766E" stroke-width="1.6"/>
+<rect x="36" y="170" width="64" height="20" rx="10" fill="#0F766E"/>
+<text x="68" y="184" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">1670ler</text>
+<text x="36" y="210" class="h3" style="fill:#0F172A;">Leeuwenhoek</text>
+<text x="36" y="232.0" class="small" >Yüksek çözünürlük; &lt;1 um</text>
+  <text x="36" y="248.0" class="small" >mikrop kuşkusu [lane-2015]</text>
+<circle cx="255" cy="338" r="9" fill="#0F766E" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="255" y1="347" x2="255" y2="370" stroke="#0F766E" stroke-width="1.8"/>
+<rect x="153" y="370" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#0F766E" stroke-width="1.6"/>
+<rect x="165" y="382" width="64" height="20" rx="10" fill="#0F766E"/>
+<text x="197" y="396" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">1832</text>
+<text x="165" y="422" class="h3" style="fill:#0F172A;">Michael Faraday</text>
+<text x="165" y="444.0" class="small" >Demirsiz ortamda sonsuz</text>
+  <text x="165" y="460.0" class="small" >cisimde indüksiyon</text>
+  <text x="165" y="476.0" class="small" >[faraday-1832]</text>
+<circle cx="395" cy="338" r="9" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="395" y1="329" x2="395" y2="306" stroke="#1D4ED8" stroke-width="1.8"/>
+<rect x="293" y="158" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.6"/>
+<rect x="305" y="170" width="64" height="20" rx="10" fill="#1D4ED8"/>
+<text x="337" y="184" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">1905</text>
+<text x="305" y="210" class="h3" style="fill:#0F172A;">Albert Einstein</text>
+<text x="305" y="232.0" class="small" >Bern patent memuru; 1907 tezi</text>
+  <text x="305" y="248.0" class="small" >iade [weinstein-2012]</text>
+<circle cx="535" cy="338" r="9" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="535" y1="347" x2="535" y2="370" stroke="#1D4ED8" stroke-width="1.8"/>
+<rect x="433" y="370" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.6"/>
+<rect x="445" y="382" width="64" height="20" rx="10" fill="#1D4ED8"/>
+<text x="477" y="396" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">1950</text>
+<text x="445" y="422" class="h3" style="fill:#0F172A;">B. McClintock</text>
+<text x="445" y="444.0" class="small" >Drosophila dışı mısır</text>
+  <text x="445" y="460.0" class="small" >transpozisyonu ihmal</text>
+  <text x="445" y="476.0" class="small" >[mcclintock-1950]</text>
+<circle cx="675" cy="338" r="9" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="675" y1="329" x2="675" y2="306" stroke="#1D4ED8" stroke-width="1.8"/>
+<rect x="573" y="158" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.6"/>
+<rect x="585" y="170" width="64" height="20" rx="10" fill="#1D4ED8"/>
+<text x="617" y="184" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">2005</text>
+<text x="585" y="210" class="h3" style="fill:#0F172A;">Karikó &amp; Weissman</text>
+<text x="585" y="232.0" class="small" >mRNA Nature &amp; Science reddi;</text>
+  <text x="585" y="248.0" class="small" >kararsızlık [bansal-2023]</text>
+<circle cx="815" cy="338" r="9" fill="#6D28D9" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="815" y1="347" x2="815" y2="370" stroke="#6D28D9" stroke-width="1.8"/>
+<rect x="713" y="370" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#6D28D9" stroke-width="1.6"/>
+<rect x="725" y="382" width="64" height="20" rx="10" fill="#6D28D9"/>
+<text x="757" y="396" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">2017</text>
+<text x="725" y="422" class="h3" style="fill:#0F172A;">Kepler / Flyspeck</text>
+<text x="725" y="444.0" class="small" >Hakemler onaylayamadı; HOL</text>
+  <text x="725" y="460.0" class="small" >Light ~5.000 sa [hales-2017]</text>
+<circle cx="960" cy="338" r="9" fill="#6D28D9" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="960" y1="329" x2="960" y2="306" stroke="#6D28D9" stroke-width="1.8"/>
+<rect x="858" y="158" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#6D28D9" stroke-width="1.6"/>
+<rect x="870" y="170" width="64" height="20" rx="10" fill="#6D28D9"/>
+<text x="902" y="184" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">2021–24</text>
+<text x="870" y="210" class="h3" style="fill:#0F172A;">AlphaFold &amp; Geo</text>
+<text x="870" y="232.0" class="small" >0.96 A protein (128 TPU);</text>
+  <text x="870" y="248.0" class="small" >25/30 IMO vs %0 GPT-4</text>
+<circle cx="1105" cy="338" r="9" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="1105" y1="347" x2="1105" y2="370" stroke="#B91C1C" stroke-width="1.8"/>
+<rect x="1003" y="370" width="204" height="148" rx="10" fill="#F8FAFC" stroke="#B91C1C" stroke-width="1.6"/>
+<rect x="1015" y="382" width="64" height="20" rx="10" fill="#B91C1C"/>
+<text x="1047" y="396" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">2026</text>
+<text x="1015" y="422" class="h3" style="fill:#0F172A;">Lean 4 &amp; 25 Fields</text>
+<text x="1015" y="444.0" class="small" >Kasım RH Lean onayı vs Eylül</text>
+  <text x="1015" y="460.0" class="small" >mektubu [alpoge-2026;</text>
+  <text x="1015" y="476.0" class="small" >tao-2026]</text>
+<rect x="40" y="546" width="1160" height="114" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="58" y="570" class="h3" style="fill:#991B1B;">Yöntemsel Nitelendirme: Hayatta Kalma Yanlılığı ve Gerçek Teknik Engeller (H2)</text>
+<text x="58" y="590.0" class="small" >Geriye dönük haklı çıkmış öncüleri anmak, temel matematik veya ampirik geçerlilikten kalan kurum dışı başvuruların ölçülmemiş paydasını dışarıda</text>
+  <text x="58" y="606.0" class="small" >bırakır. Tarihsel gecikmeler gerçek teknik engelleri de yansıtmıştır: Einstein güncel literatüre erişememiştir [weinstein-2012], modifiye</text>
+  <text x="58" y="622.0" class="small" >edilmemiş mRNA hızla parçalanmıştır [bansal-2023] ve simülasyonlar özsel epistemik opaklık taşır [winsberg-alvarado-2026]. Giriş engellerini</text>
+  <text x="58" y="638.0" class="small" >indirmek bu nedenle daha sıkı biçimsel doğrulama gerektirir.</text>
+<text x="40" y="707" class="cap">Kaynak: research/evidence/philosophy-history.jsonl ve ai-science-epistemology.jsonl içindeki doğrulanmış tarihsel çalışmalardan derlenmiştir.</text>
+</svg>

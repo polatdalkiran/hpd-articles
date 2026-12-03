@@ -1,0 +1,231 @@
+{
+  "article": "ai-assisted-open-science",
+  "open_only": true,
+  "queries": [
+    "metascience",
+    "peer review",
+    "open science",
+    "philosophy of science",
+    "epistemic injustice",
+    "scientometrics"
+  ],
+  "unique_count": 24,
+  "communities": [
+    {
+      "id": "e48c74bb-72c9-4378-9b2c-620b152505aa",
+      "slug": "metasci",
+      "title": "Critical Metascience",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/metasci/",
+      "matched_query": "metascience"
+    },
+    {
+      "id": "46a212df-6591-4d52-a554-ba8ac4328d67",
+      "slug": "cosmetascience",
+      "title": "COS Metascience",
+      "description": "This community is managed by the Center for Open Science and is for research projects that the Center for Open Science leads or collaborates on in a management role.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/cosmetascience/",
+      "matched_query": "metascience"
+    },
+    {
+      "id": "3d6e5069-6dc1-4c2e-a270-caa4a438455d",
+      "slug": "tipos_de_estudio_lilacs_filtros_busqueda_2022",
+      "title": "Tipos metodológicos de estudios en la metodología LILACS y los filtros de búsqueda en la BVS",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/tipos_de_estudio_lilacs_filtros_busqueda_2022/",
+      "matched_query": "metascience"
+    },
+    {
+      "id": "54d98488-908a-4570-9f57-63650edbf040",
+      "slug": "est_met",
+      "title": "Localización estaciones meteorológicas",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/est_met/",
+      "matched_query": "metascience"
+    },
+    {
+      "id": "522d149f-fa3f-44b2-bf89-3d996a0f9a7b",
+      "slug": "peerreview23",
+      "title": "Peer Review Under Review",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/peerreview23/",
+      "matched_query": "peer review"
+    },
+    {
+      "id": "38413bea-f4ab-4d2a-a9e0-9beaff231ad0",
+      "slug": "smrtijournal",
+      "title": "Smṛti - Peer Reviewed E-Journal on Fine & Performing Arts",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/smrtijournal/",
+      "matched_query": "peer review"
+    },
+    {
+      "id": "abf5bee6-a858-422f-a349-c522945584e2",
+      "slug": "journalnx",
+      "title": "JournalNX-A Multidisciplinary Peer Reviewed Journal ",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/journalnx/",
+      "matched_query": "peer review"
+    },
+    {
+      "id": "3e55110a-7f01-4b70-84da-51b90536064e",
+      "slug": "interwoven",
+      "title": "INTERWOVEN :  Navrachana University's peer reviewed interdisciplinary journal",
+      "description": "Navrachana University's peer reviewed interdisciplinary journal",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/interwoven/",
+      "matched_query": "peer review"
+    },
+    {
+      "id": "d953b25b-d64f-4298-b31d-255519224b08",
+      "slug": "openschoolsjournal",
+      "title": "Open Schools Journal for Open Science",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/openschoolsjournal/",
+      "matched_query": "open science"
+    },
+    {
+      "id": "82a6fbf8-34ee-4f66-a676-90bd91abf4d4",
+      "slug": "maposr",
+      "title": "Mapping Open Science Research - A Systematic Review of Empirical Studies on Open Science",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/maposr/",
+      "matched_query": "open science"
+    },
+    {
+      "id": "8b1df34a-6496-448c-b109-7cff4f9572b1",
+      "slug": "cech-os",
+      "title": "Open Science",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/cech-os/",
+      "matched_query": "open science"
+    },
+    {
+      "id": "7a1de380-edea-4b6b-acdc-e73a45a744e6",
+      "slug": "opensciencehildesheim1",
+      "title": "Open Science, Hildesheim",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/opensciencehildesheim1/",
+      "matched_query": "open science"
+    },
+    {
+      "id": "4170af48-ff61-4c6d-b4c9-08c1b116b6e3",
+      "slug": "hiphilangsci",
+      "title": "History and Philosophy of the Language Sciences",
+      "description": "Hiphilangsci publishes short articles, book reviews, podcasts, interviews, videos, etc. devoted to the history of the language sciences.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/hiphilangsci/",
+      "matched_query": "philosophy of science"
+    },
+    {
+      "id": "7dc7e1ae-560b-445f-9254-6d3c2d3f60d6",
+      "slug": "vc2020",
+      "title": "Wideokonferencja „Polskie czasopisma z historii i filozofii nauki oraz naukoznawstwa ...” (2020-04-16) / The Videoconference “The Polish journals on the history and philosophy of science, and the science of science ...” (2020-04-16)",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/vc2020/",
+      "matched_query": "philosophy of science"
+    },
+    {
+      "id": "cce3350c-0612-4e8d-bc69-cd9f7a45a43b",
+      "slug": "uitmffplsfyp2023",
+      "title": "Final Year Projects 2022-2023, Department of Pharmaceutical Life Sciences, Faculty of Pharmacy, Universiti Teknologi MARA",
+      "description": "Compilation of Final Year Projects 2022-2023 for BPharm - Department of Pharmaceutical Life Sciences, Faculty of Pharmacy, Universiti Teknologi MARA, Malaysia",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/uitmffplsfyp2023/",
+      "matched_query": "philosophy of science"
+    },
+    {
+      "id": "32cbf96f-bf19-46d1-9005-9b9d4f8552f1",
+      "slug": "sedinstcjps",
+      "title": "Continental Journal of Pharmaceutical Sciences",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/sedinstcjps/",
+      "matched_query": "philosophy of science"
+    },
+    {
+      "id": "c7a3a48d-72ae-4477-8351-de139d44989c",
+      "slug": "epistemic-insight",
+      "title": "Epistemic Insight",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/epistemic-insight/",
+      "matched_query": "epistemic injustice"
+    },
+    {
+      "id": "c5631564-231b-447b-ad1c-a18411436904",
+      "slug": "manu",
+      "title": "Indian Epigraphy",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/manu/",
+      "matched_query": "epistemic injustice"
+    },
+    {
+      "id": "c5ffbcd4-b360-4102-9f0d-990d24b68e34",
+      "slug": "guhasena",
+      "title": "Western India epigraphy",
+      "description": "This community is a place for all primary source data on the epigraphy of western India.\n\nRelated communities:\n\nBurmese epigraphy\n\nPyu epigraphy\n\nKadamba epigraphy",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/guhasena/",
+      "matched_query": "epistemic injustice"
+    },
+    {
+      "id": "ea26e9ca-7e8e-4925-ab2f-6a32d6d4ecab",
+      "slug": "ceir",
+      "title": "Epidemic Interventions Research",
+      "description": "Study protocols and related documents produced by the Center for Epidemic Interventions Research (CEIR) at the Norwegian Institute of Public Health (NIPH)",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ceir/",
+      "matched_query": "epistemic injustice"
+    },
+    {
+      "id": "0be75331-6456-4d2b-86ec-20be8f8d50f7",
+      "slug": "sci-gov-scientometrics",
+      "title": "Science Governance and Scientometrics",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/sci-gov-scientometrics/",
+      "matched_query": "scientometrics"
+    },
+    {
+      "id": "720f2dee-ca44-4843-a1f0-2545f312d7bb",
+      "slug": "bibliometrics",
+      "title": "scientometrics",
+      "description": "A collection of datasets and papers on methods of exploration of artifacts of scientific communication and development of science (bibliometrics, webometrics, altmetrics).",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/bibliometrics/",
+      "matched_query": "scientometrics"
+    },
+    {
+      "id": "b1e18f1d-b404-4c39-9b8d-c58d6c4112ec",
+      "slug": "scientists4future",
+      "title": "Scientists for Future (scientists4future.org, scientistsforfuture.org)",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/scientists4future/",
+      "matched_query": "scientometrics"
+    },
+    {
+      "id": "4e9173d6-3e72-46d4-b0ab-668218201e20",
+      "slug": "rosi",
+      "title": "ROSI (Reference Implementation for Open Scientometric Indicators) project",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/rosi/",
+      "matched_query": "scientometrics"
+    }
+  ]
+}

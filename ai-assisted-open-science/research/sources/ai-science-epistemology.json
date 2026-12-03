@@ -1,0 +1,213 @@
+[
+  {
+    "id": "messeri-2024-illusions-understanding",
+    "title": "Artificial intelligence and illusions of understanding in scientific research",
+    "authors": ["Messeri, Lisa", "Crockett, M. J."],
+    "year": 2024,
+    "venue": "Nature",
+    "url": "https://www.nature.com/articles/s41586-024-07146-0",
+    "pdf_url": "https://uenf.br/posgraduacao/ciencias-naturais/wp-content/uploads/sites/4/2026/05/Interdisciplinar_Artificial-inteligence-and-illusions-of-understanding-in-scientific-research.pdf",
+    "doi": "10.1038/s41586-024-07146-0",
+    "countries": ["US"],
+    "type": "opinion",
+    "propositions": ["H4", "H6"]
+  },
+  {
+    "id": "wang-2023-scientific-discovery",
+    "title": "Scientific discovery in the age of artificial intelligence",
+    "authors": [
+      "Wang, Hanchen", "Fu, Tianfan", "Du, Yuanqi", "Gao, Wen-Hao", "Huang, Kexin",
+      "Liu, Zi-Ming", "Chandak, Payal", "Liu, Sheng-Chao", "Van Katwyk, Peter",
+      "Deac, Andreea", "Anandkumar, Anima", "Bergen, Karianne J.", "Gomes, Carla P.",
+      "Ho, Shirley", "Kohli, Pushmeet", "Lasenby, Joan", "Leskovec, Jure",
+      "Liu, Tie-Yan", "Manrai, Arjun Kumar", "Marks, Debora Susan", "Ramsundar, Bharath",
+      "Song, Le", "Sun, Ji-Meng", "Tang, Jian", "Veličković, Petar", "Welling, Max",
+      "Zhang, Lin-Feng", "Coley, Connor W.", "Bengio, Yoshua", "Zitnik, Marinka"
+    ],
+    "year": 2023,
+    "venue": "Nature",
+    "url": "https://hdl.handle.net/1721.1/165433",
+    "doi": "10.1038/s41586-023-06221-2",
+    "countries": ["US", "CA", "UK", "CN", "NL"],
+    "type": "meta",
+    "propositions": ["H2", "H4"]
+  },
+  {
+    "id": "jumper-2021-alphafold",
+    "title": "Highly accurate protein structure prediction with AlphaFold",
+    "authors": [
+      "Jumper, John", "Evans, Richard", "Pritzel, Alexander", "Green, Tim",
+      "Figurnov, Michael", "Ronneberger, Olaf", "Tunyasuvunakool, Kathryn",
+      "Bates, Russ", "Žídek, Augustin", "Potapenko, Anna", "Bridgland, Alex",
+      "Meyer, Clemens", "Kohl, Simon A. A.", "Ballard, Andrew J.", "Cowie, Andrew",
+      "Romera-Paredes, Bernardino", "Nikolov, Stanislav", "Jain, Rishub",
+      "Adler, Jonas", "Back, Trevor", "Petersen, Stig", "Reiman, David",
+      "Clancy, Ellen", "Zielinski, Michal", "Steinegger, Martin", "Pacholska, Michalina",
+      "Berghammer, Tamas", "Bodenstein, Sebastian", "Silver, David", "Vinyals, Oriol",
+      "Senior, Andrew W.", "Kavukcuoglu, Koray", "Kohli, Pushmeet", "Hassabis, Demis"
+    ],
+    "year": 2021,
+    "venue": "Nature",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371605/",
+    "doi": "10.1038/s41586-021-03819-2",
+    "countries": ["UK"],
+    "type": "study",
+    "propositions": ["H2", "H5"]
+  },
+  {
+    "id": "trinh-2024-alphageometry",
+    "title": "Solving olympiad geometry without human demonstrations",
+    "authors": ["Trinh, Trieu H.", "Wu, Yuhuai", "Le, Quoc V.", "He, He", "Luong, Thang"],
+    "year": 2024,
+    "venue": "Nature",
+    "url": "https://www.nature.com/articles/s41586-023-06747-5",
+    "doi": "10.1038/s41586-023-06747-5",
+    "countries": ["US"],
+    "type": "study",
+    "propositions": ["H2", "H5", "H6"]
+  },
+  {
+    "id": "sharma-2024-sycophancy",
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "authors": [
+      "Sharma, Mrinank", "Tong, Meg", "Korbak, Tomasz", "Duvenaud, David",
+      "Askell, Amanda", "Bowman, Samuel R.", "Cheng, Newton", "Durmus, Esin",
+      "Hatfield-Dodds, Zac", "Johnston, Scott R.", "Kravec, Shauna",
+      "Maxwell, Timothy", "McCandlish, Sam", "Ndousse, Kamal", "Rausch, Oliver",
+      "Schiefer, Nicholas", "Yan, Da", "Zhang, Miranda", "Perez, Ethan"
+    ],
+    "year": 2024,
+    "venue": "ICLR 2024 / arXiv:2310.13548",
+    "url": "https://arxiv.org/abs/2310.13548",
+    "pdf_url": "https://arxiv.org/pdf/2310.13548",
+    "countries": ["US", "UK"],
+    "type": "study",
+    "propositions": ["H4", "H6"]
+  },
+  {
+    "id": "noy-2023-productivity",
+    "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "authors": ["Noy, Shakked", "Zhang, Whitney"],
+    "year": 2023,
+    "venue": "Science",
+    "url": "https://www.aeaweb.org/conference/2024/preliminary/paper/gT7h493d",
+    "doi": "10.1126/science.adh2586",
+    "countries": ["US"],
+    "type": "study",
+    "propositions": ["H4"]
+  },
+  {
+    "id": "dellacqua-2023-jagged-frontier",
+    "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+    "authors": [
+      "Dell'Acqua, Fabrizio", "McFowland, Edward, III", "Mollick, Ethan",
+      "Lifshitz-Assaf, Hila", "Kellogg, Katherine C.", "Rajendran, Saran",
+      "Krayer, Lisa", "Candelon, François", "Lakhani, Karim R."
+    ],
+    "year": 2023,
+    "venue": "Harvard Business School Working Paper No. 24-013",
+    "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=85121",
+    "pdf_url": "https://www.hbs.edu/ris/Publication%20Files/24-013.pdf",
+    "doi": "10.2139/ssrn.4573321",
+    "countries": ["US", "GLOBAL"],
+    "type": "study",
+    "propositions": ["H4", "H6"]
+  },
+  {
+    "id": "liang-2024-peer-reviews",
+    "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+    "authors": [
+      "Liang, Weixin", "Izzo, Zachary", "Zhang, Yao-Hui", "Lepp, Haley",
+      "Cao, Hancheng", "Zhao, Xuandong", "Chen, Lingjiao", "Ye, Haotian",
+      "Liu, Sheng", "Huang, Zhi", "McFarland, Daniel A.", "Zou, James Y."
+    ],
+    "year": 2024,
+    "venue": "ICML 2024 (PMLR 235) / arXiv:2403.07183",
+    "url": "https://arxiv.org/abs/2403.07183",
+    "pdf_url": "https://arxiv.org/pdf/2403.07183",
+    "countries": ["US"],
+    "type": "study",
+    "propositions": ["H4", "H6"]
+  },
+  {
+    "id": "liang-2024-llm-papers",
+    "title": "Mapping the Increasing Use of LLMs in Scientific Papers",
+    "authors": [
+      "Liang, Weixin", "Zhang, Yaohui", "Wu, Zhengxuan", "Lepp, Haley",
+      "Ji, Wenlong", "Zhao, Xuandong", "Cao, Hancheng", "Liu, Sheng",
+      "He, Siyu", "Huang, Zhi", "Yang, Diyi", "Potts, Christopher",
+      "Manning, Christopher D.", "Zou, James Y."
+    ],
+    "year": 2024,
+    "venue": "arXiv:2404.01268",
+    "url": "https://arxiv.org/abs/2404.01268",
+    "pdf_url": "https://arxiv.org/pdf/2404.01268",
+    "countries": ["US", "GLOBAL"],
+    "type": "study",
+    "propositions": ["H4"]
+  },
+  {
+    "id": "doshi-2024-collective-diversity",
+    "title": "Generative artificial intelligence enhances individual creativity but reduces the collective diversity of novel content",
+    "authors": ["Doshi, Anil R.", "Hauser, Oliver P."],
+    "year": 2024,
+    "venue": "Science Advances",
+    "url": "https://www.science.org/doi/10.1126/sciadv.adn5290",
+    "pdf_url": "https://arxiv.org/pdf/2312.00506",
+    "doi": "10.1126/sciadv.adn5290",
+    "countries": ["UK", "US"],
+    "type": "study",
+    "propositions": ["H4"]
+  },
+  {
+    "id": "cabanac-2021-tortured-phrases",
+    "title": "Tortured phrases: A dubious writing style emerging in science. Evidence of critical issues affecting established journals",
+    "authors": ["Cabanac, Guillaume", "Labbé, Cyril", "Magazinov, Alexander"],
+    "year": 2021,
+    "venue": "arXiv:2107.06751",
+    "url": "https://arxiv.org/abs/2107.06751",
+    "pdf_url": "https://arxiv.org/pdf/2107.06751",
+    "countries": ["FR", "GLOBAL"],
+    "type": "study",
+    "propositions": ["H4", "H6"]
+  },
+  {
+    "id": "tao-2026-misalignment-math",
+    "title": "A Severe Misalignment of AI in Mathematics",
+    "authors": [
+      "Tao, Terence", "Scholze, Peter", "Deng, Yu", "Deligne, Pierre",
+      "Donaldson, Simon", "Villani, Cédric", "Avila, Artur", "Bhargava, Manjul",
+      "Birkar, Caucher", "Duminil-Copin, Hugo", "Figalli, Alessio",
+      "Hairer, Martin", "Viazovska, Maryna"
+    ],
+    "year": 2026,
+    "venue": "Open Declaration (terrytao.wordpress.com / mathandai.org)",
+    "url": "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/",
+    "countries": ["GLOBAL"],
+    "type": "opinion",
+    "propositions": ["H2", "H4", "H5", "H6"]
+  },
+  {
+    "id": "alpoge-2026-riemann-lean",
+    "title": "Remark on a Formal Proof of the Riemann Hypothesis and Generalized Riemann Hypothesis in Lean 4",
+    "authors": ["Alpöge, Levent"],
+    "year": 2026,
+    "venue": "Personal Research Archive (alpo.ge)",
+    "url": "https://alpo.ge/",
+    "pdf_url": "https://alpo.ge/remark.pdf",
+    "countries": ["US"],
+    "type": "study",
+    "propositions": ["H2", "H5", "H6"]
+  },
+  {
+    "id": "leanfro-2026-rh-verification",
+    "title": "Lean verification of the Riemann Hypothesis",
+    "authors": ["Lean FRO", "Mathlib Initiative"],
+    "year": 2026,
+    "venue": "Lean Community Blog",
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "countries": ["GLOBAL"],
+    "type": "report",
+    "propositions": ["H2", "H6"]
+  }
+]

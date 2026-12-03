@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="Şekil 4. Dik Simüle Edilmiş Boyut Ontolojisi ve İki Aşamalı Bilimsel Hakikat">
+  <title>Şekil 4. Dik Simüle Edilmiş Boyut Ontolojisi ve İki Aşamalı Bilimsel Hakikat</title>
+  <desc>Bedensiz Simüle Edilmiş Boyutu Fiziksel ve Biyosferik Gerçeklikten ayıran mimari şema.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; fill: #0F172A; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; fill: #0F172A; }
+      .kicker { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #1D4ED8; }
+      .title { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .h3 { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .small { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5px; fill: #475569; }
+      .cap { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#FFFFFF"/>
+
+<text x="40" y="38" class="kicker">ONTOLOJİ VE KENDİ KENDİNE ÖĞRENME PEDAGOJİSİ · BÖLÜM 6</text>
+<text x="40" y="66" class="title">Şekil 4. Simüle Edilmiş Boyut, İnsan Emanetçi Zarı ve İki Aşamalı Hakikat</text>
+<text x="40" y="88" class="subtitle">Bedensiz YZ simülasyonunu fiziksel/biyosferik sorumluluktan ayıran ontolojik model [alpoge-2026; tao-2026; messeri-2024; sharma-2024] | Kapsam: Sistem</text>
+<rect x="40" y="120" width="370" height="475" rx="14" fill="#ECFDF5" stroke="#0F766E" stroke-width="2"/>
+<rect x="58" y="138" width="242" height="24" rx="12" fill="#0F766E"/>
+<text x="179.0" y="154" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">FİZİKSEL VE BİYOSFERİK GERÇEKLİK</text>
+<text x="58" y="186" class="h2">Bedenselleşmiş Dünya ve Sonuçlar</text>
+<rect x="58" y="212" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="232" class="h3" style="fill:#0F766E;">1. Çevresel Sorun Algısı</text>
+<text x="70" y="250.0" class="small" >İnsan gözlemciler ekolojik aykırılıkları,</text>
+  <text x="70" y="265.0" class="small" >klinik sürtüşmeleri, maddi kıtlığı ve toplumsal</text>
+  <text x="70" y="280.0" class="small" >zararı yerinde algılar.</text>
+<rect x="58" y="306" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="326" class="h3" style="fill:#0F766E;">2. Geri Dönülmez Riskler</text>
+<text x="70" y="344.0" class="small" >Biyolojik acı, ekolojik çöküş, çift kullanım</text>
+  <text x="70" y="359.0" class="small" >zararı ve aşağılama yalnızca bu fiziksel</text>
+  <text x="70" y="374.0" class="small" >düzlemde yaşanır.</text>
+<rect x="58" y="400" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="420" class="h3" style="fill:#0F766E;">3. Aşama 2: İnsani Kavrayış</text>
+<text x="70" y="438.0" class="small" >İnsan aklı makine çıktılarını anlaşılır</text>
+  <text x="70" y="453.0" class="small" >kavramlara damıtmalı, ampirik uyumu doğrulamalı</text>
+  <text x="70" y="468.0" class="small" >ve sorumluluk almalıdır.</text>
+<rect x="58" y="494" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.3"/>
+<text x="70" y="514" class="h3" style="fill:#0F766E;">4. Biyosferik Emanetçilik</text>
+<text x="70" y="532.0" class="small" >Sıkı zararsızlık süzgeci fiziksel eylem öncesi</text>
+  <text x="70" y="547.0" class="small" >sentetik patojenleri, toksinleri ve uydurma</text>
+  <text x="70" y="562.0" class="small" >iddiaları durdurur.</text>
+<rect x="460" y="120" width="280" height="475" rx="14" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.2"/>
+<rect x="492" y="138" width="216" height="24" rx="12" fill="#1D4ED8"/>
+<text x="600" y="154" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PİLOT VE EMANETÇİ ZARI</text>
+<text x="600" y="186" text-anchor="middle" class="h2">İnsan Epistemik Egemenliği</text>
+<rect x="480" y="215" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="600" y="237" text-anchor="middle" class="h3" style="fill:#1D4ED8;">1. Soru ve Kapsam İnşası</text>
+<text x="600" y="256.0" class="small" text-anchor="middle">İnsan değişkenleri ve gerçek dünya</text>
+  <text x="600" y="271.0" class="small" text-anchor="middle">kısıtlarını tanımlar (Kapı 1)</text>
+<rect x="480" y="307" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+<text x="600" y="329" text-anchor="middle" class="h3" style="fill:#B45309;">2. Çekişmeli Kırmızı Takım</text>
+<text x="600" y="348.0" class="small" text-anchor="middle">Kâhin güvenini yasakla; karşı</text>
+  <text x="600" y="363.0" class="small" text-anchor="middle">kanıt ve çürütme iste (Kapı 4)</text>
+<rect x="480" y="399" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/>
+<text x="600" y="421" text-anchor="middle" class="h3" style="fill:#6D28D9;">3. Doğrulama / Kavrayış Ayrımı</text>
+<text x="600" y="440.0" class="small" text-anchor="middle">Aşama 1 biçimsel geçerliliği Aşama</text>
+  <text x="600" y="455.0" class="small" text-anchor="middle">2 ustalıktan ayır</text>
+<rect x="480" y="491" width="240" height="78" rx="8" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="600" y="513" text-anchor="middle" class="h3" style="fill:#B91C1C;">4. Kaynak ve Güvenlik Denetimi</text>
+<text x="600" y="532.0" class="small" text-anchor="middle">Sıfır doğrulamasız atıf; çift</text>
+  <text x="600" y="547.0" class="small" text-anchor="middle">kullanım ve ekoloji taraması (Kapı</text>
+  <text x="600" y="562.0" class="small" text-anchor="middle">6)</text>
+<rect x="790" y="120" width="370" height="475" rx="14" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+<rect x="808" y="138" width="244" height="24" rx="12" fill="#6D28D9"/>
+<text x="930.0" y="154" text-anchor="middle" font-family="'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">SİMÜLE EDİLMİŞ BOYUT (YZ UZAYI)</text>
+<text x="808" y="186" class="h2">Bedensiz Epistemik Kum Havuzu</text>
+<rect x="808" y="212" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="232" class="h3" style="fill:#6D28D9;">1. Fiziksel Acıdan Bağışık</text>
+<text x="820" y="250.0" class="small" >Yapay zekâ açlık, acı, ekolojik kayıp veya</text>
+  <text x="820" y="265.0" class="small" >aşağılama hissetmez; simülasyonda başarısızlık</text>
+  <text x="820" y="280.0" class="small" >can yakmaz.</text>
+<rect x="808" y="306" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="326" class="h3" style="fill:#6D28D9;">2. Aşama 1: Biçimsel &amp; Hesaplama</text>
+<text x="820" y="344.0" class="small" >Yüksek boyutlu karşı olgusallar, disiplinler</text>
+  <text x="820" y="359.0" class="small" >arası tarama, sembolik çözücüler ve Lean 4</text>
+  <text x="820" y="374.0" class="small" >çekirdek denetimi.</text>
+<rect x="808" y="400" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="420" class="h3" style="fill:#6D28D9;">3. Kendi Kendine Öğrenme Labı</text>
+<text x="820" y="438.0" class="small" >Bağımsız öğrenenler hipotez sınar, uç durumları</text>
+  <text x="820" y="453.0" class="small" >dener ve biçimsel gösterimleri diller arası</text>
+  <text x="820" y="468.0" class="small" >çevirir.</text>
+<rect x="808" y="494" width="334" height="84" rx="8" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.3"/>
+<text x="820" y="514" class="h3" style="fill:#6D28D9;">4. Yapısal Riskler Zarda Tutulur</text>
+<text x="820" y="532.0" class="small" >Dalkavukluk (zor yanılgıda %45), halüsinasyon</text>
+  <text x="820" y="547.0" class="small" >ve anlama yanılsamaları zar sınırında</text>
+  <text x="820" y="562.0" class="small" >engellenir.</text>
+<line x1="410" y1="255" x2="460" y2="255" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+<line x1="740" y1="255" x2="790" y2="255" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<line x1="790" y1="450" x2="740" y2="450" stroke="#6D28D9" stroke-width="2.5" marker-end="url(#arrowSlate)"/>
+<line x1="460" y1="450" x2="410" y2="450" stroke="#B91C1C" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+<text x="40" y="622" class="body" style="font-weight:700;">İki Aşamalı Bilimsel Hakikat Sözleşmesi: Aşama 1 (makine doğrulaması) biçimsel geçerliliği kurar; Aşama 2 (insan kavrayışı) çıktıyı bilime dönüştürür.</text>
+<text x="40" y="662" class="cap">Kaynak: [@messeri-2024-illusions-understanding; @sharma-2024-sycophancy; @alpoge-2026-riemann-lean; @tao-2026-misalignment-math] risklerini içeren yazar ontolojisi.</text>
+</svg>

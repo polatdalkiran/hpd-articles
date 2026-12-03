@@ -1,0 +1,685 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "title": "Manifesto - Qui vous êtes contre ce que vous résolvez : redéfinir le mérite scientifique à l'ère de l'intelligence artificielle et de l'épistémologie académique souveraine",
+    "publication_date": "2026-12-03",
+    "publisher": "Zenodo",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "family_name": "DALKIRAN",
+          "given_name": "H.Polat",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0003-6925-4893"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "NONE"
+          }
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      }
+    ],
+    "description": "<p><strong>Contributeurs:</strong><br>H.P. Dalkıran : Auteur (construits conceptuels originaux de couche 1, protocole de recherche, synthèse théorique, conception de la gouvernance aux Six Portes, vérification finale et responsabilité scientifique exclusive) · Assistant de recherche IA (Antigravity / Claude, instruments non-auteurs) : interrogation documentaire multi-archives, scripts de vérification textuelle exacte des citations, génération programmée de figures SVG, passes de revue contradictoire et assistance éditoriale sous la direction continue de l&#x27;auteur<br><br><strong>Licence:</strong><br>CC BY 4.0 : Libre d&#x27;utilisation, de partage et d&#x27;adaptation avec attribution à ce travail<br><br><strong>Politique de confidentialité:</strong><br>Prépublication scientifique en libre accès. Aucune donnée personnelle ni relative à des sujets humains n&#x27;a été collectée.<br><br><strong>Avis sur l&#x27;IA:</strong><br>Prépublication non encore évaluée par les pairs. Préparée avec une assistance technique et éditoriale transparente par IA (non-auteur). L&#x27;ensemble des concepts, définitions et cadres théoriques originaux émane exclusivement de l&#x27;auteur ; les systèmes d&#x27;IA peuvent introduire des erreurs et l&#x27;exactitude finale relève de l&#x27;entière responsabilité de l&#x27;auteur.<br><br><strong>Invitation à contribuer:</strong><br>Appel ouvert à la critique scientifique : les chercheurs, savants indépendants, méthodologistes, ingénieurs de preuve et spécialistes disciplinaires sont invités à auditer, contester ou mener des essais pilotes randomisés empiriques sur H6 via docs/CONTRIBUTING.md ou à l&#x27;adresse polatdalkiran@gmail.com.<br><br><strong>Financement:</strong><br>Recherche indépendante ; aucun financement externe reçu.<br><br><strong>Conflits d&#x27;intérêts:</strong><br>Aucun conflit d&#x27;intérêts déclaré par l&#x27;auteur.<br><br><strong>Dépôt de données:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (ai-assisted-open-science). Les manifestes de sources sont conservés dans research/sources/, les 134 enregistrements de preuves vérifiées par citation exacte dans research/evidence/, le protocole d&#x27;étude dans research/ai-assisted-open-science/protocol.md, les audits contradictoires et de synthèse dans research/reviews/ et research/brainstorm/, les figures vectorielles reproductibles dans docs/figures/*.svg, la suite opérationnelle de gouvernance associée dans docs/ (MANIFESTO.md, DISCIPLINE_CHECKLIST.md, README.md, CONTRIBUTING.md) et les scripts Python de vérification et de génération de figures dans scripts/ (generate_figures.py, stage0_check.py). Les documents tiers protégés par le droit d&#x27;auteur stockés dans resources/library/ ne sont pas redistribués.<br><br><strong>Statut de vérification par l&#x27;auteur:</strong><br>Manifesto - Qui vous êtes contre ce que vous résolvez : redéfinir le mérite scientifique à l&#x27;ère de l&#x27;intelligence artificielle et de l&#x27;épistémologie académique souveraine (ai-assisted-open-science, v1.0.1-prepublication) : relu et vérifié par l&#x27;auteur à travers 134 enregistrements de preuves textuelles exactes, un audit contradictoire ainsi que des passes indépendantes de vérification factuelle et d&#x27;évaluation par les pairs. L&#x27;ensemble des définitions conceptuelles originales, des modèles théoriques et des conclusions analytiques appartient exclusivement à l&#x27;auteur ; celui-ci conserve la responsabilité finale de chaque référence, citation et affirmation empirique.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "version": "\\\"1.0.1-prepublication\\\"",
+    "languages": [
+      {
+        "id": "fra"
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "science ouverte"
+      },
+      {
+        "subject": "philosophie des sciences"
+      },
+      {
+        "subject": "injustice épistémique"
+      },
+      {
+        "subject": "scientométrie"
+      },
+      {
+        "subject": "intelligence artificielle générative"
+      },
+      {
+        "subject": "vérification formelle"
+      },
+      {
+        "subject": "problème de la démarcation"
+      },
+      {
+        "subject": "évaluation par les pairs"
+      },
+      {
+        "subject": "gouvernance du calcul"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/polatdalkiran/hpd-articles/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.24776959",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.24777660",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.24777664",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.24777668",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      }
+    ],
+    "references": [
+      {
+        "reference": "H.P. Dalkıran. HPD Articles — Independent Research Repository (ai-assisted-open-science). https://github.com/polatdalkiran/hpd-articles/"
+      },
+      {
+        "reference": "Aceves‐Bueno, Eréndira; Adeleye, Adeyemi S.; Feraud, Marina; Huang, Yuxiong; Tao, Mengya; Yang, Yi; Anderson, Sarah E. (2017). The Accuracy of Citizen Science Data: A Quantitative Review. The Bulletin of the Ecological Society of America, 98, 278-290. https://doi.org/10.1002/bes2.1336 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Ahmed, Nur. (2023). Scientific Labor Market and Firm-level Appropriation Strategy in Artificial Intelligence Research. Mack Institute for Innovation Management, Wharton. https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/11/Ahmed-Nur_Scientific-Labor-Market-and-Firm-level-Appropriation-Strategy-in-Artificial-Intelligence-Research.pdf"
+      },
+      {
+        "reference": "Alpöge, Levent. (2026). Remark on a Formal Proof of the Riemann Hypothesis and Generalized Riemann Hypothesis in Lean 4. Personal Research Archive (alpo.ge). https://alpo.ge/"
+      },
+      {
+        "reference": "Amano, Tatsuya; Ramírez-Castañeda, Valeria; Berdejo-Espinola, Violeta; Borokini, Israel; Chowdhury, Shawan; Golivets, Marina; González-Trujillo, Juan David; Montaño-Centellas, Flavia et al. (2023). The manifold costs of being a non-native English speaker in science. PLOS Biology, 21, e3002184. https://doi.org/10.1371/journal.pbio.3002184"
+      },
+      {
+        "reference": "Antonio, Ronilo Palle; Prudente, Maricar Sison. (2023). Effects of Inquiry-Based Approaches on Students’ Higher-Order Thinking Skills in Science: A Meta-Analysis. International Journal of Education in Mathematics, Science and Technology, 12, 251-281. https://doi.org/10.46328/ijemst.3216"
+      },
+      {
+        "reference": "Aulakh, Jasmine; Wahab, Hana; Richards, Christine; Bidaisee, Satesh; Ramdass, Prakash V. A. K. (2025). Self-directed learning versus traditional didactic learning in undergraduate medical education: a systemic review and meta-analysis. BMC Medical Education, 25. https://doi.org/10.1186/s12909-024-06449-0"
+      },
+      {
+        "reference": "Bansal, Amit. (2023). From rejection to the Nobel Prize: Karikó and Weissman’s pioneering work on mRNA vaccines, and the need for diversity and inclusion in translational immunology. Frontiers in Immunology, 14. https://doi.org/10.3389/fimmu.2023.1306025"
+      },
+      {
+        "reference": "Besiroglu, Tamay; Bergerson, Sage Andrus; Michael, Amelia; Heim, Lennart; Luo, Xueyun; Thompson, Neil. (2024). The Compute Divide in Machine Learning: A Threat to Academic Contribution and Scrutiny?. arXiv. https://arxiv.org/abs/2401.02452"
+      },
+      {
+        "reference": "Bharadhwaj, Homanga; Turpin, Dylan; Garg, Animesh; Anderson, Ashton. (2020). De-anonymization of authors through arXiv submissions during double-blind review. arXiv. https://arxiv.org/abs/2007.00177"
+      },
+      {
+        "reference": "Bird, Alexander. (2025). Thomas Kuhn. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/thomas-kuhn/"
+      },
+      {
+        "reference": "Bol, Thijs; de Vaan, Mathijs; van de Rijt, Arnout. (2018). The Matthew effect in science funding. Proceedings of the National Academy of Sciences, 115, 4887-4890. https://doi.org/10.1073/pnas.1719557115 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Bonney, Rick; Phillips, Tina B.; Ballard, Heidi L.; Enck, Jody W. (2015). Can citizen science enhance public understanding of science?. Public Understanding of Science, 25, 2-16. https://doi.org/10.1177/0963662515607406 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Bornmann, Lutz; Haunschild, Robin. (2016). The Leiden Manifesto for research metrics. EMBO Reports. http://pfigshare-u-files.s3.amazonaws.com/2150595/manifest_final.pdf"
+      },
+      {
+        "reference": "Bornmann, Lutz; Mutz, Rüdiger; Daniel, Hans-Dieter. (2010). A Reliability-Generalization Study of Journal Peer Reviews: A Multilevel Meta-Analysis of Inter-Rater Reliability and Its Determinants. PLoS ONE, 5, e14331. https://doi.org/10.1371/journal.pone.0014331"
+      },
+      {
+        "reference": "Cabanac, Guillaume; Labbé, Cyril; Magazinov, Alexander. (2021). Tortured phrases: A dubious writing style emerging in science. Evidence of critical issues affecting established journals. arXiv:2107.06751. https://arxiv.org/abs/2107.06751"
+      },
+      {
+        "reference": "Clauset, Aaron; Arbesman, Samuel; Larremore, Daniel B. (2015). Systematic inequality and hierarchy in faculty hiring networks. Science Advances, 1. https://doi.org/10.1126/sciadv.1400005"
+      },
+      {
+        "reference": "Coalition for Advancing Research Assessment. (2022). Agreement on Reforming Research Assessment. CoARA / Zenodo. https://doi.org/10.5281/zenodo.13480728 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Creel, Kathleen A. (2020). Transparency in Complex Computational Systems. Philosophy of Science, 87, 568-589. https://doi.org/10.1086/709729 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "DeepSeek-AI. (2025). DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning. arXiv. https://arxiv.org/abs/2501.12948"
+      },
+      {
+        "reference": "Dell'Acqua, Fabrizio; McFowland III, Edward; Mollick, Ethan R.; Lifshitz-Assaf, Hila; Kellogg, Katherine; Rajendran, Saran; Krayer, Lisa; Candelon, François et al. (2023). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Elsevier BV. https://doi.org/10.2139/ssrn.4573321 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "DORA. (2013). San Francisco Declaration on Research Assessment. Declaration on Research Assessment. https://sfdora.org/read/"
+      },
+      {
+        "reference": "Doshi, Anil R.; Hauser, Oliver P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10. https://doi.org/10.1126/sciadv.adn5290"
+      },
+      {
+        "reference": "Eireiner, Anna Verena. (2025). Make your own laboratory: A comparative perspective on the logistics and dynamics of DIY biology spaces and communities. PLOS One, 20, e0330307. https://doi.org/10.1371/journal.pone.0330307"
+      },
+      {
+        "reference": "European Commission Directorate-General for Research and Innovation; ERA Forum. (2025). Living guidelines on the responsible use of generative AI in research. European Commission. https://research-and-innovation.ec.europa.eu/strategy/support-policy-making/eu-policy-astride/ai-research-and-innovation/artificial-intelligence-ai-science_en"
+      },
+      {
+        "reference": "Faraday, Michael. (1832). V. Experimental researches in electricity. Philosophical Transactions of the Royal Society of London, 125-162. https://doi.org/10.1098/rstl.1832.0006 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Fricker, Miranda. (2017). Evolving concepts of epistemic injustice. Routledge Handbook of Epistemic Injustice (White Rose pre-publication). https://eprints.whiterose.ac.uk/id/eprint/110047/3/Evolving%20Concepts%20of%20EI_pre-publication.pdf"
+      },
+      {
+        "reference": "Haklay, Muki; Fraisl, Dilek; Greshake Tzovaras, Bastian; Hecker, Susanne; Gold, Margaret; Hager, Gerid; Ceccaroni, Luigi; Kieslinger, Barbara et al. (2021). Contours of citizen science: a vignette study. Royal Society Open Science, 8. https://doi.org/10.1098/rsos.202108"
+      },
+      {
+        "reference": "HALES, THOMAS; ADAMS, MARK; BAUER, GERTRUD; DANG, TAT DAT; HARRISON, JOHN; HOANG, LE TRUONG; KALISZYK, CEZARY; MAGRON, VICTOR et al. (2017). A FORMAL PROOF OF THE KEPLER CONJECTURE. Forum of Mathematics, Pi, 5. https://doi.org/10.1017/fmp.2017.1"
+      },
+      {
+        "reference": "Hansson, Sven Ove. (2025). Science and Pseudo-Science. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/pseudo-science/"
+      },
+      {
+        "reference": "Huber, Jürgen; Inoua, Sabiou; Kerschbamer, Rudolf; König-Kersting, Christian; Palan, Stefan; Smith, Vernon L. (2022). Nobel and novice: Author prominence affects peer review. Proceedings of the National Academy of Sciences, 119. https://doi.org/10.1073/pnas.2205779119"
+      },
+      {
+        "reference": "Jumper, John; Evans, Richard; Pritzel, Alexander; Green, Tim; Figurnov, Michael; Ronneberger, Olaf; Tunyasuvunakool, Kathryn; Bates, Russ et al. (2021). Highly accurate protein structure prediction with AlphaFold. Nature, 596, 583-589. https://doi.org/10.1038/s41586-021-03819-2"
+      },
+      {
+        "reference": "Kapoor, Sayash; Bommasani, Rishi; Klyman, Kevin; Longpre, Shayne; Narayanan, Arvind. (2024). On the Societal Impact of Open Foundation Models. arXiv. https://arxiv.org/abs/2403.07918"
+      },
+      {
+        "reference": "Kaufman, Scott Barry; Quilty, Lena C.; Grazioplene, Rachael G.; Hirsh, Jacob B.; Gray, Jeremy R.; Peterson, Jordan B.; DeYoung, Colin G. (2015). Openness to Experience and Intellect Differentially Predict Creative Achievement in the Arts and Sciences. Journal of Personality, 84, 248-258. https://doi.org/10.1111/jopy.12156 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kidd, Ian James; Carel, Havi. (2016). Epistemic Injustice and Illness. Journal of Applied Philosophy, 34, 172-190. https://doi.org/10.1111/japp.12172"
+      },
+      {
+        "reference": "Klebel, Thomas; Ross-Hellauer, Tony. (2023). The APC-barrier and its effect on stratification in open access publishing. Quantitative Science Studies, 4, 22-43. https://doi.org/10.1162/qss_a_00245 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kojaku, Sadamori; Livan, Giacomo; Masuda, Naoki. (2021). Detecting anomalous citation groups in journal networks. Scientific Reports, 11. https://doi.org/10.1038/s41598-021-93572-3"
+      },
+      {
+        "reference": "Kosmala, Margaret; Wiggins, Andrea; Swanson, Alexandra; Simmons, Brooke. (2016). Assessing data quality in citizen science. Frontiers in Ecology and the Environment, 14, 551-560. https://doi.org/10.1002/fee.1436 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Lane, Nick. (2015). The unseen world: reflections on Leeuwenhoek (1677) ‘Concerning little animals’. Philosophical Transactions of the Royal Society B: Biological Sciences, 370, 20140344. https://doi.org/10.1098/rstb.2014.0344"
+      },
+      {
+        "reference": "Lean FRO; Mathlib Initiative. (2026). Lean verification of the Riemann Hypothesis. Lean Community Blog. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      },
+      {
+        "reference": "Liang, Weixin; Zhang, Yaohui; Wu, Zhengxuan; Lepp, Haley; Ji, Wenlong; Zhao, Xuandong; Cao, Hancheng; Liu, Sheng et al. (2024a). Mapping the Increasing Use of LLMs in Scientific Papers. arXiv:2404.01268. https://arxiv.org/abs/2404.01268"
+      },
+      {
+        "reference": "Liang, Weixin; Izzo, Zachary; Zhang, Yao-Hui; Lepp, Haley; Cao, Hancheng; Zhao, Xuandong; Chen, Lingjiao; Ye, Haotian et al. (2024b). Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews. ICML 2024 (PMLR 235) / arXiv:2403.07183. https://arxiv.org/abs/2403.07183"
+      },
+      {
+        "reference": "Mair, Louise; Ruete, Alejandro. (2016). Explaining Spatial Variation in the Recording Effort of Citizen Science Data across Multiple Taxa. PLOS ONE, 11, e0147796. https://doi.org/10.1371/journal.pone.0147796"
+      },
+      {
+        "reference": "McClintock, Barbara. (1950). The origin and behavior of mutable loci in maize. Proceedings of the National Academy of Sciences, 36, 344-355. https://doi.org/10.1073/pnas.36.6.344 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Messeri, Lisa; Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. Nature, 627, 49-58. https://doi.org/10.1038/s41586-024-07146-0"
+      },
+      {
+        "reference": "Noy, Shakked; Zhang, Whitney. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science, 381, 187-192. https://doi.org/10.1126/science.adh2586 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Olejniczak, Anthony J.; Wilson, Molly J. (2020). Who’s writing open access (OA) articles? Characteristics of OA authors at Ph.D.-granting institutions in the United States. Quantitative Science Studies, 1, 1429-1450. https://doi.org/10.1162/qss_a_00091 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349. https://doi.org/10.1126/science.aac4716"
+      },
+      {
+        "reference": "Papadimos, Thomas J; Hsu, Justin; Pappada, Scott M. (2026). Insights From Michael Polanyi: Tacit Knowledge and Its Critical Importance in Medical Education. Cureus. https://doi.org/10.7759/cureus.102205"
+      },
+      {
+        "reference": "Pier, Elizabeth L.; Brauer, Markus; Filut, Amarette; Kaatz, Anna; Raclaw, Joshua; Nathan, Mitchell J.; Ford, Cecilia E.; Carnes, Molly. (2018). Low agreement among reviewers evaluating the same NIH grant applications. Proceedings of the National Academy of Sciences, 115, 2952-2957. https://doi.org/10.1073/pnas.1714379115 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Reiter-Palmon, Roni; Murugavel, Vignesh. (2018). The Effect of Problem Construction on Team Process and Creativity. Frontiers in Psychology, 9. https://doi.org/10.3389/fpsyg.2018.02098"
+      },
+      {
+        "reference": "Sandbrink, Jonas B. (2023). Artificial intelligence and biological misuse: Differentiating risks of language models and biological design tools. arXiv. https://arxiv.org/abs/2306.13952"
+      },
+      {
+        "reference": "Sauermann, Henry; Franzoni, Chiara. (2015). Crowd science user contribution patterns and their implications. Proceedings of the National Academy of Sciences, 112, 679-684. https://doi.org/10.1073/pnas.1408907112 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Seger, Elizabeth; Dreksler, Noemi; Moulange, Richard; Dardaman, Emily; Schuett, Jonas. (2023). Open-Sourcing Highly Capable Foundation Models: An evaluation of risks, benefits, and alternative methods for pursuing open-source objectives. arXiv / Centre for the Governance of AI. https://arxiv.org/abs/2311.09227"
+      },
+      {
+        "reference": "Sharma, Mrinank; Tong, Meg; Korbak, Tomasz; Duvenaud, David; Askell, Amanda; Bowman, Samuel R.; Cheng, Newton; Durmus, Esin et al. (2024). Towards Understanding Sycophancy in Language Models. ICLR 2024 / arXiv:2310.13548. https://arxiv.org/abs/2310.13548"
+      },
+      {
+        "reference": "Smith, Audrey C.; Merz, Leandra; Borden, Jesse B.; Gulick, Chris K.; Kshirsagar, Akhil R.; Bruna, Emilio M. (2021). Assessing the effect of article processing charges on the geographic diversity of authors using Elsevier’s “Mirror Journal” system. Quantitative Science Studies, 2, 1123-1143. https://doi.org/10.1162/qss_a_00157 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Sprenger, J. M.; Reiss, Julian. (2014). Scientific Objectivity. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/scientific-objectivity/"
+      },
+      {
+        "reference": "Sternberg, Robert. (2018). Speculations on the Role of Successful Intelligence in Solving Contemporary World Problems †. Journal of Intelligence, 6, 4. https://doi.org/10.3390/jintelligence6010004"
+      },
+      {
+        "reference": "Tao, Terence; Scholze, Peter; Deng, Yu; Deligne, Pierre; Donaldson, Simon; Villani, Cédric; Avila, Artur; Bhargava, Manjul et al. (2026). A Severe Misalignment of AI in Mathematics. Open Declaration (terrytao.wordpress.com / mathandai.org). https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/"
+      },
+      {
+        "reference": "Thornton, Stephen. (2026). Karl Popper. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/popper/"
+      },
+      {
+        "reference": "Tomkins, Andrew; Zhang, Min; Heavlin, William D. (2017). Reviewer bias in single- versus double-blind peer review. Proceedings of the National Academy of Sciences, 114, 12708-12713. https://doi.org/10.1073/pnas.1707323114"
+      },
+      {
+        "reference": "Trinh, Trieu H.; Wu, Yuhuai; Le, Quoc V.; He, He; Luong, Thang. (2024). Solving olympiad geometry without human demonstrations. Nature, 625, 476-482. https://doi.org/10.1038/s41586-023-06747-5"
+      },
+      {
+        "reference": "UNESCO. (2021). UNESCO Recommendation on Open Science. UNESCO. https://doi.org/10.54677/MNMH8546 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Wang, Hanchen; Fu, Tianfan; Du, Yuanqi; Gao, Wenhao; Huang, Kexin; Liu, Ziming; Chandak, Payal; Liu, Shengchao et al. (2023). Scientific discovery in the age of artificial intelligence. Nature, 620, 47-60. https://doi.org/10.1038/s41586-023-06221-2 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Wapman, K. Hunter; Zhang, Sam; Clauset, Aaron; Larremore, Daniel B. (2022). Quantifying hierarchy and dynamics in US faculty hiring and retention. Nature, 610, 120-127. https://doi.org/10.1038/s41586-022-05222-x"
+      },
+      {
+        "reference": "Way, Samuel F.; Morgan, Allison C.; Larremore, Daniel B.; Clauset, Aaron. (2019). Productivity, prominence, and the effects of academic environment. Proceedings of the National Academy of Sciences, 116, 10729-10733. https://doi.org/10.1073/pnas.1817431116 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Weinstein, Galina. (2012). Albert Einstein's close friends and colleagues from the Patent Office. arXiv. https://doi.org/10.48550/arXiv.1205.3904"
+      },
+      {
+        "reference": "Winsberg, Eric; Alvarado, Ramon. (2026). Computer Simulations in Science. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/simulations-science/"
+      }
+    ]
+  },
+  "custom_fields": {},
+  "pids": {
+    "doi": {
+      "identifier": "10.5281/zenodo.24777667",
+      "provider": "datacite",
+      "client": "datacite"
+    }
+  }
+}
