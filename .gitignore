@@ -1,10 +1,14 @@
-# Ignore all root-level files/folders by default so only explicit READMEs and articles upload to GitHub
+# Ignore all root-level files/folders by default so nothing under root (other than READMEs, .gitignore, and articles/) uploads to GitHub
 /*
 !.gitignore
 !README.md
 !README.*.md
-!ai-assisted-open-science/
-!geoint-new-framework-proposal/
+!articles/
+
+# Ignore everything directly under articles/ unless explicitly whitelisted below
+articles/*
+!articles/ai-assisted-open-science/
+!articles/geoint-new-framework-proposal/
 
 # Global non-publishable tooling, local agent/CLI state, caches, and third-party sources
 **/.codebase-memory/
@@ -22,18 +26,18 @@
 **/wks/
 **/.incubation/
 
-# geoint-new-framework-proposal: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
-geoint-new-framework-proposal/*
-!geoint-new-framework-proposal/article.*.md
-!geoint-new-framework-proposal/article.*.zip
-!geoint-new-framework-proposal/docs/
-!geoint-new-framework-proposal/research/
-!geoint-new-framework-proposal/scripts/
+# articles/geoint-new-framework-proposal: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
+articles/geoint-new-framework-proposal/*
+!articles/geoint-new-framework-proposal/article.*.md
+!articles/geoint-new-framework-proposal/article.*.zip
+!articles/geoint-new-framework-proposal/docs/
+!articles/geoint-new-framework-proposal/research/
+!articles/geoint-new-framework-proposal/scripts/
 
-# ai-assisted-open-science: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
-ai-assisted-open-science/*
-!ai-assisted-open-science/article.*.md
-!ai-assisted-open-science/article.*.zip
-!ai-assisted-open-science/docs/
-!ai-assisted-open-science/research/
-!ai-assisted-open-science/scripts/
+# articles/ai-assisted-open-science: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
+articles/ai-assisted-open-science/*
+!articles/ai-assisted-open-science/article.*.md
+!articles/ai-assisted-open-science/article.*.zip
+!articles/ai-assisted-open-science/docs/
+!articles/ai-assisted-open-science/research/
+!articles/ai-assisted-open-science/scripts/

@@ -37,7 +37,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
 <!-- ARTICLE-CARD:geoint-new-framework-proposal:START -->
 <div align="left">
 
-### [Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence](geoint-new-framework-proposal/article.en.md)
+### [Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence](articles/geoint-new-framework-proposal/article.en.md)
 
 <table>
   <thead>
@@ -52,10 +52,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="geoint-new-framework-proposal/article.en.md">Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence</a></strong><br/>
+        <strong><a href="articles/geoint-new-framework-proposal/article.en.md">Reframing Geointelligence: A Seven-Part Conceptual Architecture Separating Geographic, Spatial, Target, Geo-AI, Predictive, and Counter-Geospatial Intelligence</a></strong><br/>
         <sub>
-          <a href="geoint-new-framework-proposal/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
-          <a href="geoint-new-framework-proposal/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-Local_EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
+          <a href="articles/geoint-new-framework-proposal/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
+          <a href="articles/geoint-new-framework-proposal/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-Local_EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24618864"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-OSF-38B9EB?style=flat-square&logo=osf&logoColor=white" alt="arXiv PDF"/></a>
         </sub>
@@ -68,7 +68,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari](geoint-new-framework-proposal/article.tr.md)
+### [Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari](articles/geoint-new-framework-proposal/article.tr.md)
 
 <table>
   <thead>
@@ -83,10 +83,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="geoint-new-framework-proposal/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
+        <strong><a href="articles/geoint-new-framework-proposal/article.tr.md">Coğrafi İstihbaratı Yeniden Çerçevelemek: Coğrafi, Konumsal, Hedef, Coğrafi Yapay Zekâ, Tahminsel ve Karşı Coğrafi İstihbaratı Ayrıştıran Yedi Bileşenli Kavramsal Mimari</a></strong><br/>
         <sub>
-          <a href="geoint-new-framework-proposal/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
-          <a href="geoint-new-framework-proposal/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-Local_TR-0F766E?style=flat-square" alt="TR PDF"/></a>
+          <a href="articles/geoint-new-framework-proposal/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
+          <a href="articles/geoint-new-framework-proposal/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-Local_TR-0F766E?style=flat-square" alt="TR PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24618642"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-OSF-38B9EB?style=flat-square&logo=osf&logoColor=white" alt="arXiv PDF"/></a>
         </sub>
@@ -99,7 +99,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Neukonzeption der Geointelligence: Eine siebenteilige konzeptuelle Architektur zur Trennung von Geografischer, Räumlicher, Ziel-, GeoAI-, Prädiktiver und Counter-Geointelligence](geoint-new-framework-proposal/article.de.md)
+### [Neukonzeption der Geointelligence: Eine siebenteilige konzeptuelle Architektur zur Trennung von Geografischer, Räumlicher, Ziel-, GeoAI-, Prädiktiver und Counter-Geointelligence](articles/geoint-new-framework-proposal/article.de.md)
 
 <table>
   <thead>
@@ -114,10 +114,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="geoint-new-framework-proposal/article.de.md">Neukonzeption der Geointelligence: Eine siebenteilige konzeptuelle Architektur zur Trennung von Geografischer, Räumlicher, Ziel-, GeoAI-, Prädiktiver und Counter-Geointelligence</a></strong><br/>
+        <strong><a href="articles/geoint-new-framework-proposal/article.de.md">Neukonzeption der Geointelligence: Eine siebenteilige konzeptuelle Architektur zur Trennung von Geografischer, Räumlicher, Ziel-, GeoAI-, Prädiktiver und Counter-Geointelligence</a></strong><br/>
         <sub>
-          <a href="geoint-new-framework-proposal/article.de.md"><img src="https://img.shields.io/badge/Manuscript-DE_Markdown-334155?style=flat-square" alt="DE Markdown"/></a>
-          <a href="geoint-new-framework-proposal/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-Local_DE-334155?style=flat-square" alt="DE PDF"/></a>
+          <a href="articles/geoint-new-framework-proposal/article.de.md"><img src="https://img.shields.io/badge/Manuscript-DE_Markdown-334155?style=flat-square" alt="DE Markdown"/></a>
+          <a href="articles/geoint-new-framework-proposal/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-Local_DE-334155?style=flat-square" alt="DE PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24622777"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
         </sub>
       </td>
@@ -129,7 +129,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Repenser le géorenseignement : une architecture conceptuelle en sept volets distinguant renseignement géographique, spatial, de ciblage, GeoAI, prédictif et contre-renseignement géospatial](geoint-new-framework-proposal/article.fr.md)
+### [Repenser le géorenseignement : une architecture conceptuelle en sept volets distinguant renseignement géographique, spatial, de ciblage, GeoAI, prédictif et contre-renseignement géospatial](articles/geoint-new-framework-proposal/article.fr.md)
 
 <table>
   <thead>
@@ -144,10 +144,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="geoint-new-framework-proposal/article.fr.md">Repenser le géorenseignement : une architecture conceptuelle en sept volets distinguant renseignement géographique, spatial, de ciblage, GeoAI, prédictif et contre-renseignement géospatial</a></strong><br/>
+        <strong><a href="articles/geoint-new-framework-proposal/article.fr.md">Repenser le géorenseignement : une architecture conceptuelle en sept volets distinguant renseignement géographique, spatial, de ciblage, GeoAI, prédictif et contre-renseignement géospatial</a></strong><br/>
         <sub>
-          <a href="geoint-new-framework-proposal/article.fr.md"><img src="https://img.shields.io/badge/Manuscript-FR_Markdown-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
-          <a href="geoint-new-framework-proposal/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-Local_FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
+          <a href="articles/geoint-new-framework-proposal/article.fr.md"><img src="https://img.shields.io/badge/Manuscript-FR_Markdown-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
+          <a href="articles/geoint-new-framework-proposal/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-Local_FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24622833"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
         </sub>
       </td>
@@ -159,7 +159,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [重构地理空间情报：区分地理情报、空间情报、目标情报、GeoAI、预测性地理空间情报与反地理空间情报的七要素概念架构](geoint-new-framework-proposal/article.zh.md)
+### [重构地理空间情报：区分地理情报、空间情报、目标情报、GeoAI、预测性地理空间情报与反地理空间情报的七要素概念架构](articles/geoint-new-framework-proposal/article.zh.md)
 
 <table>
   <thead>
@@ -174,10 +174,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="geoint-new-framework-proposal/article.zh.md">重构地理空间情报：区分地理情报、空间情报、目标情报、GeoAI、预测性地理空间情报与反地理空间情报的七要素概念架构</a></strong><br/>
+        <strong><a href="articles/geoint-new-framework-proposal/article.zh.md">重构地理空间情报：区分地理情报、空间情报、目标情报、GeoAI、预测性地理空间情报与反地理空间情报的七要素概念架构</a></strong><br/>
         <sub>
-          <a href="geoint-new-framework-proposal/article.zh.md"><img src="https://img.shields.io/badge/Manuscript-ZH_Markdown-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
-          <a href="geoint-new-framework-proposal/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-Local_ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
+          <a href="articles/geoint-new-framework-proposal/article.zh.md"><img src="https://img.shields.io/badge/Manuscript-ZH_Markdown-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
+          <a href="articles/geoint-new-framework-proposal/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-Local_ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24622868"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
         </sub>
       </td>
@@ -193,7 +193,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
 <!-- ARTICLE-CARD:ai-assisted-open-science:START -->
 <div align="left">
 
-### [Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology](ai-assisted-open-science/article.en.md)
+### [Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology](articles/ai-assisted-open-science/article.en.md)
 
 <table>
   <thead>
@@ -208,10 +208,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="ai-assisted-open-science/article.en.md">Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology</a></strong><br/>
+        <strong><a href="articles/ai-assisted-open-science/article.en.md">Manifesto - Who You Are vs. What You Solve: Redefining Scientific Merit in the Age of Artificial Intelligence and Academic Sovereign Epistemology</a></strong><br/>
         <sub>
-          <a href="ai-assisted-open-science/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
-          <a href="ai-assisted-open-science/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-Local_EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
+          <a href="articles/ai-assisted-open-science/article.en.md"><img src="https://img.shields.io/badge/Manuscript-EN_Markdown-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
+          <a href="articles/ai-assisted-open-science/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-Local_EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24776959"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
         </sub>
@@ -224,7 +224,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Manifesto - Kim Olduğunuz mu, Ne Çözdüğünüz mü? Yapay Zekâ Çağında Bilimsel Liyakati ve Akademik Egemen Epistemolojiyi Yeniden Tanımlamak](ai-assisted-open-science/article.tr.md)
+### [Manifesto - Kim Olduğunuz mu, Ne Çözdüğünüz mü? Yapay Zekâ Çağında Bilimsel Liyakati ve Akademik Egemen Epistemolojiyi Yeniden Tanımlamak](articles/ai-assisted-open-science/article.tr.md)
 
 <table>
   <thead>
@@ -239,10 +239,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="ai-assisted-open-science/article.tr.md">Manifesto - Kim Olduğunuz mu, Ne Çözdüğünüz mü? Yapay Zekâ Çağında Bilimsel Liyakati ve Akademik Egemen Epistemolojiyi Yeniden Tanımlamak</a></strong><br/>
+        <strong><a href="articles/ai-assisted-open-science/article.tr.md">Manifesto - Kim Olduğunuz mu, Ne Çözdüğünüz mü? Yapay Zekâ Çağında Bilimsel Liyakati ve Akademik Egemen Epistemolojiyi Yeniden Tanımlamak</a></strong><br/>
         <sub>
-          <a href="ai-assisted-open-science/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
-          <a href="ai-assisted-open-science/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-Local_TR-0F766E?style=flat-square" alt="TR PDF"/></a>
+          <a href="articles/ai-assisted-open-science/article.tr.md"><img src="https://img.shields.io/badge/Manuscript-TR_Markdown-0F766E?style=flat-square" alt="TR Markdown"/></a>
+          <a href="articles/ai-assisted-open-science/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-Local_TR-0F766E?style=flat-square" alt="TR PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24777660"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
         </sub>
@@ -255,7 +255,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Manifesto - Wer man ist vs. was man löst: Wissenschaftliche Leistung im Zeitalter der Künstlichen Intelligenz und akademischen souveränen Epistemologie neu definieren](ai-assisted-open-science/article.de.md)
+### [Manifesto - Wer man ist vs. was man löst: Wissenschaftliche Leistung im Zeitalter der Künstlichen Intelligenz und akademischen souveränen Epistemologie neu definieren](articles/ai-assisted-open-science/article.de.md)
 
 <table>
   <thead>
@@ -270,10 +270,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="ai-assisted-open-science/article.de.md">Manifesto - Wer man ist vs. was man löst: Wissenschaftliche Leistung im Zeitalter der Künstlichen Intelligenz und akademischen souveränen Epistemologie neu definieren</a></strong><br/>
+        <strong><a href="articles/ai-assisted-open-science/article.de.md">Manifesto - Wer man ist vs. was man löst: Wissenschaftliche Leistung im Zeitalter der Künstlichen Intelligenz und akademischen souveränen Epistemologie neu definieren</a></strong><br/>
         <sub>
-          <a href="ai-assisted-open-science/article.de.md"><img src="https://img.shields.io/badge/Manuscript-DE_Markdown-334155?style=flat-square" alt="DE Markdown"/></a>
-          <a href="ai-assisted-open-science/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-Local_DE-334155?style=flat-square" alt="DE PDF"/></a>
+          <a href="articles/ai-assisted-open-science/article.de.md"><img src="https://img.shields.io/badge/Manuscript-DE_Markdown-334155?style=flat-square" alt="DE Markdown"/></a>
+          <a href="articles/ai-assisted-open-science/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-Local_DE-334155?style=flat-square" alt="DE PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24777664"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
         </sub>
       </td>
@@ -285,7 +285,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Manifesto - Qui vous êtes contre ce que vous résolvez : redéfinir le mérite scientifique à l'ère de l'intelligence artificielle et de l'épistémologie académique souveraine](ai-assisted-open-science/article.fr.md)
+### [Manifesto - Qui vous êtes contre ce que vous résolvez : redéfinir le mérite scientifique à l'ère de l'intelligence artificielle et de l'épistémologie académique souveraine](articles/ai-assisted-open-science/article.fr.md)
 
 <table>
   <thead>
@@ -300,10 +300,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="ai-assisted-open-science/article.fr.md">Manifesto - Qui vous êtes contre ce que vous résolvez : redéfinir le mérite scientifique à l'ère de l'intelligence artificielle et de l'épistémologie académique souveraine</a></strong><br/>
+        <strong><a href="articles/ai-assisted-open-science/article.fr.md">Manifesto - Qui vous êtes contre ce que vous résolvez : redéfinir le mérite scientifique à l'ère de l'intelligence artificielle et de l'épistémologie académique souveraine</a></strong><br/>
         <sub>
-          <a href="ai-assisted-open-science/article.fr.md"><img src="https://img.shields.io/badge/Manuscript-FR_Markdown-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
-          <a href="ai-assisted-open-science/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-Local_FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
+          <a href="articles/ai-assisted-open-science/article.fr.md"><img src="https://img.shields.io/badge/Manuscript-FR_Markdown-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
+          <a href="articles/ai-assisted-open-science/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-Local_FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24777667"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
         </sub>
       </td>
@@ -315,7 +315,7 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   </tbody>
 </table>
 
-### [Manifesto - 你是谁与你解决了什么：人工智能与学术自主认识论时代科学价值的重新定义](ai-assisted-open-science/article.zh.md)
+### [Manifesto - 你是谁与你解决了什么：人工智能与学术自主认识论时代科学价值的重新定义](articles/ai-assisted-open-science/article.zh.md)
 
 <table>
   <thead>
@@ -330,10 +330,10 @@ This repository is **open to researchers, thinkers, and practitioners** who wish
   <tbody>
     <tr>
       <td align="left">
-        <strong><a href="ai-assisted-open-science/article.zh.md">Manifesto - 你是谁与你解决了什么：人工智能与学术自主认识论时代科学价值的重新定义</a></strong><br/>
+        <strong><a href="articles/ai-assisted-open-science/article.zh.md">Manifesto - 你是谁与你解决了什么：人工智能与学术自主认识论时代科学价值的重新定义</a></strong><br/>
         <sub>
-          <a href="ai-assisted-open-science/article.zh.md"><img src="https://img.shields.io/badge/Manuscript-ZH_Markdown-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
-          <a href="ai-assisted-open-science/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-Local_ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
+          <a href="articles/ai-assisted-open-science/article.zh.md"><img src="https://img.shields.io/badge/Manuscript-ZH_Markdown-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
+          <a href="articles/ai-assisted-open-science/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-Local_ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
           <a href="https://doi.org/10.5281/zenodo.24777668"><img src="https://img.shields.io/badge/PDF-Zenodo-024DAD?style=flat-square" alt="Zenodo PDF"/></a>
         </sub>
       </td>
