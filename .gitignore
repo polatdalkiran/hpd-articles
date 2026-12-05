@@ -10,7 +10,7 @@ articles/*
 !articles/ai-assisted-open-science/
 !articles/geoint-new-framework-proposal/
 
-# Global non-publishable tooling, local agent/CLI state, caches, and third-party sources
+# Global non-publishable tooling, local agent/CLI state, scripts, caches, and third-party sources
 **/.codebase-memory/
 **/.venv/
 **/__pycache__/
@@ -24,20 +24,19 @@ articles/*
 **/CLAUDE.md
 **/resources/
 **/wks/
+**/scripts/
 **/.incubation/
 
-# articles/geoint-new-framework-proposal: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
+# articles/geoint-new-framework-proposal: only publish docs/, research/, and assembled article.*.md / article.*.zip (never scripts/)
 articles/geoint-new-framework-proposal/*
 !articles/geoint-new-framework-proposal/article.*.md
 !articles/geoint-new-framework-proposal/article.*.zip
 !articles/geoint-new-framework-proposal/docs/
 !articles/geoint-new-framework-proposal/research/
-!articles/geoint-new-framework-proposal/scripts/
 
-# articles/ai-assisted-open-science: only publish docs/, research/, scripts/, and assembled article.*.md / article.*.zip
+# articles/ai-assisted-open-science: only publish docs/, research/, and assembled article.*.md / article.*.zip (never scripts/)
 articles/ai-assisted-open-science/*
 !articles/ai-assisted-open-science/article.*.md
 !articles/ai-assisted-open-science/article.*.zip
 !articles/ai-assisted-open-science/docs/
 !articles/ai-assisted-open-science/research/
-!articles/ai-assisted-open-science/scripts/
