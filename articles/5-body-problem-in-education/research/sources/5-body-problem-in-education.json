@@ -1,0 +1,67 @@
+[
+ {
+  "id": "min-choi-2025-indischool-seoi-resistance",
+  "title": "Online Teacher Communities and Collective Teacher Resistance: The Role of Indischool After the Seoi Elementary School Incident in South Korea",
+  "authors": [
+   "Min, SungEun",
+   "Choi, Gayoung"
+  ],
+  "year": 2025,
+  "venue": "Preprints.org",
+  "url": "https://doi.org/10.20944/preprints202511.1841.v1",
+  "pdf_url": "https://www.preprints.org/frontend/manuscript/a0763620763123a6b465c1714251668e/download_pub",
+  "doi": "10.20944/preprints202511.1841.v1",
+  "countries": [
+   "KR"
+  ],
+  "type": "study",
+  "propositions": [
+   "T7",
+   "P1",
+   "K2"
+  ]
+ },
+ {
+  "id": "rittel-webber-1973-wicked-problems-oa",
+  "title": "Dilemmas in a general theory of planning",
+  "authors": [
+   "Rittel, Horst W. J.",
+   "Webber, Melvin M."
+  ],
+  "year": 1973,
+  "venue": "Policy Sciences (UC Berkeley eScholarship repository)",
+  "url": "https://escholarship.org/uc/item/3v07t1c9",
+  "pdf_url": "https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf",
+  "doi": "10.1007/bf01405730",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "X1",
+   "M3"
+  ]
+ },
+ {
+  "id": "manheim-garrabrant-2018-goodhart-variants",
+  "title": "Categorizing Variants of Goodhart's Law",
+  "authors": [
+   "Manheim, David",
+   "Garrabrant, Scott"
+  ],
+  "year": 2018,
+  "venue": "arXiv preprint arXiv:1803.04585",
+  "url": "https://arxiv.org/abs/1803.04585",
+  "pdf_url": "https://arxiv.org/pdf/1803.04585",
+  "doi": "10.48550/arxiv.1803.04585",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "M2",
+   "K1",
+   "K2"
+  ]
+ }
+]

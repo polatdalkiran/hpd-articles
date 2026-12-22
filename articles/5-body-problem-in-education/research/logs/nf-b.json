@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 34097,
+ "stop_reason": "end_turn",
+ "session_id": "08375c01-e034-4bc3-a83a-df6457c48dac",
+ "total_cost_usd": 0.1374221,
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 17628,
+  "cache_read_input_tokens": 138641,
+  "output_tokens": 5301,
+  "output_tokens_details": {
+   "thinking_tokens": 700
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17628,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 456,
+    "cache_read_input_tokens": 22857,
+    "cache_creation_input_tokens": 1288,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1288
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 18,
+   "outputTokens": 5301,
+   "cacheReadInputTokens": 138641,
+   "cacheCreationInputTokens": 17628,
+   "webSearchRequests": 0,
+   "costUSD": 0.1374221,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 700,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17628,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 22,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I checked all six flagged numbers in 05, 06 and 08 against the cited sources, and one needed correcting. I did not re-run `verify.py` after the edit.\n\n- **05-student.md (0.48):** The 17% negative share belongs to the full set, where Wisniewski reports d = 0.55. The 0.48 is the figure after extreme values were removed. I rewrote the sentence to give both and kept the citation. The \"435 studies\" figure is confirmed.\n- **06-parent.md (56.9):** Found in the Segye press report, where it is the top stressor, so the sentence and citation stay as they were.\n- **08-countries.md:**\n  - **2022:** The MEXT source gives the year as Reiwa 4 (令和4年度), and \"2022\" is our conversion. The 10:45 figure is confirmed. Kept.\n  - **15.9:** Found alongside the OECD 19.3% in the Segye report. Kept.\n  - **CH cell (1916, 2086, 2222):** Found in the LCH 2019 tables. 1,916 is the weighted mean reference time, and 2,086 and 2,222 are the lowest and highest annual totals by school level. Kept.\n\nNo table cell needed \"not found\". I did not re-verify table cells beyond the flagged ones.\n\nEvidence locations for each flag are in `research/reviews/factcheck-final-b.md`.",
+ "ttft_ms": 1387,
+ "type": "result",
+ "duration_ms": 41655,
+ "uuid": "18392a38-a95c-4722-a1b4-5f51b8e754f2",
+ "ttft_stream_ms": 1044,
+ "time_to_request_ms": 351,
+ "first_content_frame_ms": 1046,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

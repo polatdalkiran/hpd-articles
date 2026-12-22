@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 14757,
+ "stop_reason": "end_turn",
+ "session_id": "b33c0807-29e4-48f0-935e-b8c95f820553",
+ "total_cost_usd": 0.08260930000000002,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 14528,
+  "cache_read_input_tokens": 56573,
+  "output_tokens": 1882,
+  "output_tokens_details": {
+   "thinking_tokens": 285
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14528,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 296,
+    "cache_read_input_tokens": 18696,
+    "cache_creation_input_tokens": 565,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 565
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1882,
+   "cacheReadInputTokens": 56573,
+   "cacheCreationInputTokens": 14528,
+   "webSearchRequests": 0,
+   "costUSD": 0.08260930000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 285,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14528,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 12,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made light edits to sections 05, 07 and 08 and left 06 unchanged. The prose was already clean, so I changed little. `verify.py style en` reported 0 tics both before and after.\n\n- **05-student.md:** I tightened the opening of the first paragraph's last sentence (\"That evening pictures what the author's S1 and S3 describe…\").\n- **07-school-ministry.md:** I added a missing paragraph break before the M3 paragraph. I also reworded its opening sentence to \"is a question the evidence answers both ways\".\n- **08-countries.md:** I replaced \"Three patterns emerge, and each is a reading of the table by us.\" with \"We read three patterns in the table. They are our interpretation, not findings of the sources.\"\n- **06-parent.md:** No changes.\n\nI did not change any number, citation, table value, verdict or hedge. I did not run the `citations` or `numbers` checks.",
+ "ttft_ms": 1904,
+ "type": "result",
+ "duration_ms": 20089,
+ "uuid": "bb90d7ee-7455-4581-895e-203a4fc2f2b5",
+ "ttft_stream_ms": 1553,
+ "time_to_request_ms": 758,
+ "first_content_frame_ms": 1557,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

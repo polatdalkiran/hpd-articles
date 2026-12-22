@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 119440,
+ "stop_reason": "end_turn",
+ "session_id": "5c556000-2303-45b8-b6f7-9daa8e724215",
+ "total_cost_usd": 0.16960049000000002,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 40637,
+  "cache_read_input_tokens": 89349,
+  "output_tokens": 12859,
+  "output_tokens_details": {
+   "thinking_tokens": 4927
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40637,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 738,
+    "cache_read_input_tokens": 37072,
+    "cache_creation_input_tokens": 10158,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 10158
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 177986,
+   "outputTokens": 25562,
+   "cacheReadInputTokens": 89349,
+   "cacheCreationInputTokens": 40637,
+   "webSearchRequests": 13,
+   "costUSD": 0.16960049000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 7778,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 40637,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 21,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Wrote `research/sources/teacher-workload.json` with 22 entries. Searches run: 18 (10 WebSearch, 5 library.py search, 3 more WebSearch), within the 12-18 budget.\n\nCounts: 22 entries, 2 DOIs confirmed in results (Madigan & Kim 2021 and the 2026 review), 0 full-text checks, 0 pages opened.\n\nGaps and problems to fix before use:\n- Several titles and venues are my wording, not verified: the Springer wellbeing meta-analysis, the 2026 workload review venue, the Oxford Review venues, the MEXT entry, and the RAND data-note title.\n- Authors are empty for about 10 entries.\n- Not found: Nguyen et al. meta-analysis, Türkiye hours figures in TALIS, Turkish grading-time survey, Korean workload hours, Norway, Teacher Tapp, Pew workload section, and the Jerrim DOI.\n- The Teacher Workload Survey 2016 is listed under its 2017 brief.\n- Pre-2018 and critical sources were left out, though the protocol asks for counter-evidence.",
+ "ttft_ms": 2143,
+ "type": "result",
+ "duration_ms": 88429,
+ "uuid": "f4ee2e16-2e09-49a3-86b9-1a1b5ac94965",
+ "ttft_stream_ms": 1974,
+ "time_to_request_ms": 1338,
+ "first_content_frame_ms": 1975,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

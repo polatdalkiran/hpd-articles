@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 143875,
+ "stop_reason": "end_turn",
+ "session_id": "dcc53d12-702b-4523-b9a7-0b1bc086e7e5",
+ "total_cost_usd": 0.03404999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 81932,
+  "cache_read_input_tokens": 204859,
+  "output_tokens": 31228,
+  "output_tokens_details": {
+   "thinking_tokens": 24993
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 81932,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 295,
+    "cache_read_input_tokens": 76993,
+    "cache_creation_input_tokens": 7369,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 7369
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 31228,
+   "cacheReadInputTokens": 204859,
+   "cacheCreationInputTokens": 81932,
+   "webSearchRequests": 0,
+   "costUSD": 0.03404999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 24993,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 81932,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Coded all three batches. Each CSV has the header and one row per input line.\n\n- `research/social/coded/a16.csv`: 120 rows\n- `research/social/coded/a17.csv`: 120 rows\n- `research/social/coded/a18.csv`: 120 rows\n\nI coded by hand from the batch text and did not run the `social.py` coding step. I did not run a row-count check after writing, so the counts above come from the rows I wrote.",
+ "ttft_ms": 2510,
+ "type": "result",
+ "duration_ms": 150947,
+ "uuid": "dc06241a-8b9e-4d5f-b190-ad33de3bf8f8",
+ "ttft_stream_ms": 2473,
+ "time_to_request_ms": 1640,
+ "first_content_frame_ms": 2474,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

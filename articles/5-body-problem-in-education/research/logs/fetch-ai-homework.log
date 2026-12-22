@@ -1,0 +1,19 @@
+abstract-only  bastani-2025-ai-harm 
+abstract-only  lee-2024-cheating 
+abstract-only  kestin-2025-tutor 
+abstract-only  liang-2023-detectors 
+abstract-only  fan-2025-laziness 
+full-text      pew-2026-teens-ai-schoolwork 
+full-text      pew-2025-teens-chatgpt-schoolwork 
+metadata-only  rand-2026-student-ai-homework 
+metadata-only  common-sense-2025-teens-ai-companions 
+full-text      dec-2024-global-ai-student-survey 
+metadata-only  hepi-kortext-2026-student-genai-survey 
+metadata-only  oecd-2026-digital-education-outlook 
+full-text      google-2025-learnlm-uk-tutoring-trial 
+full-text      kosmyna-2025-your-brain-on-chatgpt 
+full-text      gerlich-2025-ai-tools-society 
+full-text      glass-kang-2022-homework-internet 
+full-text      lee-pope-2024-chatgpt-cheating 
+metadata-only  ofcom-2025-children-media-use 
+{'abstract-only': 45, 'metadata-only': 26, 'full-text': 36}

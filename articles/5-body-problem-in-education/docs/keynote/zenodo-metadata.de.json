@@ -1,0 +1,446 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "presentation"
+    },
+    "title": "Das Fünf-Körper-Problem der Schule: Wie Hausaufgaben- und Prüfungsanforderungen zwischen nationalen Bildungsbehörden, Schulen, Lehrkräften, Eltern und Lernenden wandern — Keynote-Präsentation & Vortragsnotizen",
+    "publication_date": "2026-12-22",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "family_name": "DALKIRAN",
+          "given_name": "H.Polat",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0003-6925-4893"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "NONE"
+          }
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      }
+    ],
+    "description": "<p><strong>Derivative Deliverable (stage-architect):</strong> Keynote-Präsentation &amp; Vortragsnotizen derived from the source scholarly article <em>Das Fünf-Körper-Problem der Schule: Wie Hausaufgaben- und Prüfungsanforderungen zwischen nationalen Bildungsbehörden, Schulen, Lehrkräften, Eltern und Lernenden wandern</em>.</p>\n<p><strong>Primary Source Article &amp; Zenodo Record:</strong> PENDING: Zenodo DOI URL | Repository: https://github.com/polatdalkiran/hpd-articles/</p>\n<p><strong>AI Assistance Disclosure:</strong> Prepared under explicit authorial direction using the repo-wide <code>stage-architect</code> specialist workflow; all claims, metrics, and citations remain grounded strictly in the English source article.</p>\n<p><strong>Zusammenfassung:</strong><br>Hausaufgaben oder Tests zu stellen dauert Minuten, jede Antwort sorgfältig zu prüfen dagegen Stunden. In der Fünf-Körper-Sicht des Autors wandert dieser ungleiche Prüfaufwand durch fünf verbundene Gruppen: für das nationale Bildungswesen zuständige Institutionen (Ministerien, Bundes- oder Landesbehörden und nationale Bildungsämter), Schulen, Lehrkräfte, Eltern sowie Schülerinnen und Schüler. Keine der 26 Propositionen des Autors beansprucht universelle Gültigkeit oder allgemeine Erfahrung; jede ist eine Schlussfolgerung aus eigenen Lebenszyklusbeobachtungen, ursprünglich verwurzelt in der Türkei, mit dem Ziel, länderübergreifende Entsprechungen zu prüfen und kulturell sowie regional verankerte Folgestudien anzustoßen. Diese rein diagnostische Studie testet die 26 Propositionen ohne Empfehlungen für Politik, Unterricht oder Software. Sie verbindet eine strukturierte Rapid-Scoping-Übersicht (275 Quellen, 320 wortgetreu geprüfte Evidenzzeilen), ein formales Modell zu Prüfzeitgrenzen und strategischem Unterrichtsverhalten, nationale Schulindikatoren sowie eine modellcodierte Stichprobe von 18 695 öffentlichen Beiträgen in acht Sprachen (2 328 codiert; 723 Beschwerden; 419 doppelt codiert). Die veröffentlichte Forschung stützt teilweise paarweise Verschiebungen von Anforderungen, darunter Korrekturzeiten von Lehrkräften (OECD TALIS 2024: Mittelwert 4,6 Stunden pro Woche gegenüber 13,9 Stunden pro Woche in der Szenariorechnung des Autors), Korrekturstress, die Vorliebe von Lernenden für sofortige Belohnungen gegenüber späteren Noten, Abkürzungen durch generative KI, Hausaufgabenkonflikte zu Hause und schulischen Prüfungsdruck. Ob alle fünf Gruppen sich zu einer instabilen Gesamtspirale verkoppeln, bleibt empirisch ungetestet, weil Wechselwirkungen über alle fünf Gruppen hinweg selten gemeinsam gemessen werden. Lesehinweis: Statt den langen Fließtext und die Formeln der Reihe nach durchzulesen, wird Leserinnen und Lesern empfohlen, mit Abschnitt 14 (Schlussfolgerung und zukünftige Forschungsagenda) zu beginnen, um die zentralen Befunde sowie vorgeschlagene Forschungsfelder, Kennzahlen, offene Probleme, Teilpropositionen und Erhebungssysteme für ungetestete Aussagen zu überblicken, und danach bei Bedarf die Abschnitte 2–13 heranzuziehen.</p>\n<hr><p><strong>Autorenhinweis &amp; Veröffentlichungserklärungen</strong></p><p><strong>Mitwirkende:</strong><br>H.P. Dalkıran – Alleiniger Autor (Konzeptarchitektur, Fünf-Körper-Rahmen, 26 Propositionen, Forschungsprotokoll, theoretische Synthese und vollständige wissenschaftliche Verantwortung) · KI-Forschungsassistenten (Antigravity / Claude; nicht-autorschaftliche Rechenwerkzeuge) – Literaturrecherche in mehreren Archiven, Dokumentindexierung, Skripte zur wortgetreuen Zitatprüfung, modellcodierte Einordnung des Social-Media-Korpus, reproduzierbare Grafikerstellung, allgemeinverständliche Sprachprüfung sowie redaktionelle und übersetzerische Unterstützung unter fortlaufender menschlicher Aufsicht<br><br><strong>Lizenz:</strong><br>Creative Commons Namensnennung 4.0 International (CC BY 4.0) – Frei zum Kopieren, Weitergeben und Bearbeiten in jedem Medium oder Format für beliebige Zwecke, sofern der Autor und das Originalwerk angemessen genannt werden (https://creativecommons.org/licenses/by/4.0/).<br><br><strong>Datenschutzrichtlinie:</strong><br>Open-Access-Preprint. Es wurden keine personenbezogenen Daten oder Probandendaten erhoben; analysierte öffentliche Social-Media-Beiträge wurden von Personenkennungen bereinigt, pro Konto begrenzt und werden nicht weiterverbreitet.<br><br><strong>KI-Hinweis:</strong><br>Open-Access-Preprint, noch nicht formell begutachtet. Erstellt mit transparenter technischer, analytischer und redaktioneller Unterstützung durch nicht-autorschaftliche KI-Werkzeuge unter fortlaufender menschlicher Aufsicht. Alle ursprünglichen Konzepte, formalen Definitionen, theoretischen Rahmen und analytischen Schlussfolgerungen stammen ausschließlich vom Autor. Da KI-Werkzeuge unbemerkte Fehler oder Auslassungen erzeugen können, bleiben sämtliche Aussagen, Zitate und empirischen Angaben in der alleinigen Verantwortung des Autors.<br><br><strong>Einladung zur Mitwirkung:</strong><br>Offener Aufruf zu wissenschaftlicher Kritik und Replikation: Forschende, unabhängige Wissenschaftlerinnen und Wissenschaftler, Methodikerinnen und Methodiker sowie Fachleute aus Bildungspolitik und Systemforschung sind eingeladen, den Evidenzpfad zu prüfen, theoretische Aussagen zu hinterfragen oder unabhängige Replikationen über das GitHub-Repository (https://github.com/polatdalkiran/hpd-articles/) oder per E-Mail an polatdalkiran@gmail.com durchzuführen.<br><br><strong>Förderung:</strong><br>Unabhängige, eigenfinanzierte Forschung; für Konzeption, Durchführung oder Veröffentlichung dieser Arbeit wurden keine externen Fördermittel, institutionellen Zuschüsse oder kommerziellen Gelder erhalten.<br><br><strong>Interessenkonflikte:</strong><br>Der Autor (H.P. Dalkıran) entwickelt UnTrap, eine Bildungssoftware für Metakognition und Hausaufgabenabläufe von Schülerinnen und Schülern. Dies wird hier als relevanter Interessenkonflikt in einer Studie über Korrektur- und Bewertungslast offengelegt; das streng diagnostische Forschungsdesign ohne Software-, Unterrichts- oder Politikempfehlungen mindert mögliche Befangenheit.<br><br><strong>Datenrepositorium:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education). Offene Forschungsartefakte, darunter Quellenlisten (research/sources/), wortgetreu geprüfte Evidenzprotokolle (research/evidence/), das Studienprotokoll (research/5-body-problem-in-education/protocol.md), kritische Begutachtungs- und Syntheseprotokolle (research/reviews/, research/brainstorm/), reproduzierbare Vektorgrafiken (docs/figures/*.svg) und Begleitdokumente (docs/), sind im öffentlichen Repository archiviert. Urheberrechtlich geschützte Volltexte Dritter (resources/library/) sowie rohe Social-Media-Beiträge werden nicht weiterverbreitet.<br><br><strong>Autorenprüfungsstatus:</strong><br>Das Fünf-Körper-Problem der Schule: Wie Hausaufgaben- und Prüfungsanforderungen zwischen nationalen Bildungsbehörden, Schulen, Lehrkräften, Eltern und Lernenden wandern (5-body-problem-in-education, 2.3.0-preprint). Dieses Preprint wurde durch wortgetreu geprüfte Evidenzprotokolle, Prüfungen des mathematischen Modells, gegenläufige Skepsisrunden, ein internes Review sowie eine abschließende tiefgehende redaktionelle Prüfung (human-reviewer) für allgemeinverständliche Sprache, ein vorangestelltes Glossar, direkte Primärquellen-Zitationen und Vorkehrungen gegen Halluzinationen finalisiert. Alle ursprünglichen Begriffsfestlegungen, der Fünf-Körper-Rahmen, die 26 Propositionen und die analytischen Schlussfolgerungen stammen ausschließlich vom Autor, der die abschließende Verantwortung für jede Quelle, jedes Zitat und jede Zahl trägt.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "languages": [
+      {
+        "id": "deu"
+      }
+    ],
+    "version": "2.3.0-preprint",
+    "publisher": "Zenodo",
+    "subjects": [
+      {
+        "subject": "Fünf-Körper-Problem"
+      },
+      {
+        "subject": "Hausaufgaben"
+      },
+      {
+        "subject": "Bewertungslast"
+      },
+      {
+        "subject": "Arbeitsbelastung von Lehrkräften"
+      },
+      {
+        "subject": "elterliche Beteiligung"
+      },
+      {
+        "subject": "schulische Rechenschaftspflicht"
+      },
+      {
+        "subject": "Inspektionsspiel"
+      },
+      {
+        "subject": "generative KI"
+      },
+      {
+        "subject": "komplexe Systeme"
+      },
+      {
+        "subject": "vergleichende Bildungsforschung"
+      },
+      {
+        "subject": "stage-architect"
+      },
+      {
+        "subject": "keynote"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/polatdalkiran/hpd-articles/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "references": [
+      {
+        "reference": "HPD Articles Repository: https://github.com/polatdalkiran/hpd-articles/"
+      }
+    ]
+  },
+  "custom_fields": {}
+}

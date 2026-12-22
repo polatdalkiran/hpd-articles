@@ -1,0 +1,123 @@
+{
+ "duration_api_ms": 54727,
+ "stop_reason": "end_turn",
+ "session_id": "d5f8bc88-6da2-4f9a-b920-df25d429ca2f",
+ "total_cost_usd": 0.2683252,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 41329,
+  "cache_read_input_tokens": 78732,
+  "output_tokens": 9512,
+  "output_tokens_details": {
+   "thinking_tokens": 2625
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 41329,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 526,
+    "cache_read_input_tokens": 38929,
+    "cache_creation_input_tokens": 8917,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 8917
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 9512,
+   "cacheReadInputTokens": 78732,
+   "cacheCreationInputTokens": 41329,
+   "webSearchRequests": 0,
+   "costUSD": 0.2683252,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2625,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 41329,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Edit",
+   "tool_use_id": "toolu_01Y6dmxxfc2ZHfwMUvtdepiL",
+   "tool_input": {
+    "file_path": "J:\\untrap\\articles\\what-is-the-problem\\resources\\library\\.polat-dalkiran\\egitimde_5_cisim_problemi_akademik_makale-v2.md",
+    "old_string": "Karşı-örnek olarak sıkça anılan **İskandinav ve Alpler modelleri** incelendiğinde mekanizmanın ortadan kalkmadığı, yalnızca ağırlık vektörünün yer değiştirdiği görülür:\n* **Norveç'te** ilköğretimde merkezi sınav terörü düşüktür ($w_{12}$ düşük); ancak OECD TALIS 2024 verileri, ağırlığın doğrudan $w_{23}$ ve $w_{35}$ eksenine kaydığını göstermektedir: Norveçli öğretmenlerin **$\\%52$'si aşırı ödev/sınav notlandırmadan** (OECD ortalaması $\\%40$'ın $12$ puan üzerinde), $\\%53$'ü idari yükten ve $\\%51$'i öğrencilerin psikososyal iyilik hâlinden sorumlu tutulmaktan yoğun stres duymakta; $30$ yaş altı öğretmenlerin $\\%27$'si beş yıl içinde mesleği bırakmayı planlamaktadır (OECD, 2025).\n* **İsviçre'de** yüksek ücret ve federal özerklik bulunmasına karşın sözleşme üstü $\\%8.6\\text{--}\\%16$ karşılıksız mesai (LCH, $N = 39{,}600$) ve $\\%22$ mesleki tükenmişlik prevalansı (*Swiss Medical Weekly*, 2022) mevcuttur.\n* **Finlandiya** (küresel literatürde en sık referans verilen karşı-örnek) geleneksel olarak düşük ödev yükü ve yüksek öğretmen özerkliğiyle ayrışsa da, son dönem OECD TALIS 2024 ve ulusal eğitim verileri, dijital dikkat dağınıklığı, heterojen sınıf içi destek ihtiyacı ve artan idari/psikososyal yük üzerinden öğretmen tükenmişliği ile mesleki cazibe kaybının burada da belirginleştiğini ortaya koymaktadır (OECD, 2025). Dolayısıyla karşı-örnekler 5 cisim modelini yanlışlamamakta; aksine, bir eksendeki baskı düşürüldüğünde sistemik yükün diğer eksenlerde nasıl yeniden belirdiğini göstermektedir.\n\nBeş kıtaya ve $3.5$ milyardan fazla nüfusa yayılan **21 ülkenin** karşılaştırmalı analizi, küresel krizin dört yapısal kümede toplandığını ortaya koymaktadır.",
+    "new_string": "Modelde ağırlık vektörü yazarın varsayımıdır; ülkeler için ölçülmüş bir değer sunulmamıştır. Karşı-örnek olarak sıkça anılan **İskandinav ve Alpler modelleri** için aşağıdaki gözlemler yalnızca kütüphane kaynaklarının desteklediği ölçüde verilmiştir:\n* **Norveç'te** ilköğretimde merkezi sınav baskısının düşük olduğu ($w_{12}$ düşük) yazarın varsayımıdır. Norveç'e ilişkin TALIS 2024 oranları kütüphanedeki kaynaklardan doğrulanamamıştır ve bu nedenle burada verilmemiştir. TALIS bu eksenleri ölçmez; ağırlığın $w_{23}$ ve $w_{35}$ eksenine kaydığı yönündeki okuma yazarın yorumudur.\n* **İsviçre'de** LCH Arbeitszeiterhebung 2019 kaynağında sözleşme üstü mesaiye ilişkin sayılar çıkarılmış metinde bulunamamıştır. Bir sistematik derleme (Al-Gobari vd., 2022), İsviçre'deki çalışan nüfusunda genel tükenmişlik yaygınlığını $\\%18$ ($95\\%$ GA $\\%12\\text{--}25$) olarak bildirmiştir; çalışma öğretmenlere özgü değildir.\n* **Finlandiya** için kütüphanede öğretmen tükenmişliğinde artış gösteren bir kaynak yoktur; mevcut tek kayıt (yalnızca üst veri düzeyinde) ortaokul öğretmenlerinin işlerinden memnun olduğunu bildiren bir bakanlık duyurusudur. Karşı-örnekler modelle çelişmez; ancak model her sonucu ağırlık kayması olarak yorumlayabildiği için bu uyum bir sınama sayılamaz.\n\nYazar 21 ülkeyi kendi ölçütleriyle dört kümeye ayırmıştır; küme yapısı veriden çıkarılmış bir bulgu değildir.",
+    "replace_all": false
+   }
+  },
+  {
+   "tool_name": "Edit",
+   "tool_use_id": "toolu_01161SbVjnT5b24qo1m4pgQV",
+   "tool_input": {
+    "file_path": "J:\\untrap\\articles\\what-is-the-problem\\resources\\library\\.polat-dalkiran\\egitimde_5_cisim_problemi_akademik_makale-v2.md",
+    "old_string": "* **Hindistan:** NCERT (2022) anketine göre öğrencilerin **$\\%81$'i** için temel kaygı kaynağı doğrudan sınavlar ve sınav sonuçlarıdır. NCRB ADSI (2022) kayıtları yalnızca 2022 yılında **$2{,}248$** sınav başarısızlığı intiharını (tüm intiharların $\\%7.6$'sı öğrenci) ve sınav hazırlık merkezi Kota'da 2023'te $29$ öğrenci intiharını belgelemektedir (PMC11268324).\n* **Singapur (Yüksek Performans ve YZ Paradoksu):** OECD TALIS 2024'te haftalık **$47.3$ saat** ile dünya 3.'sü (MOE verilerinde **$53$ saat**) olan öğretmenler, görev sürelerinin üçte birinden azını ders anlatımına ayırabilmektedir. Öğretmenlerin **$\\%75$'i** YZ araçlarını iş akışına entegre etmiş olmasına karşın yüksek stres ve iş-yaşam dengesi krizi Kasım 2025'te parlamento gündemine taşınmıştır (MOE Singapore, 2025). Hanehalkı özel ders harcaması $15$ yılda $680$ milyon SGD'den **$1.8$ milyar SGD'ye** sıçramış, en üst $\\%20$'lik gelir grubu en alt $\\%20$'den $4.5$ kat fazla savunmacı harcama yapmaktadır (SingStat, 2025).\n* **Çin:** Temmuz 2021 tarihli **\"Çifte Azaltma\" (*Shuangjian*) politikası** ödev ve dershaneleri kısıtlamasına karşın *Zhongkao* ve *Gaokao* eleme yapısını koruduğu için baskı şekil değiştirerek sürmüştür. Şanghay TALIS 2024 verilerinde öğretmenler haftada $46.9$ saat çalışmakta; ebeveynlerin $\\%27.3$'ü kaygılarının azalmadığını belirtmekte ve veli katılımı ile eğitim kaygısı arasında $r = 0.886$ ($p < 0.01$) pozitif korelasyon gözlenmektedir (Tandfonline, 2024).\n* **Güney Kore ($w_{43}$ Çarpışmasının Zirvesi):** OECD TALIS 2024'te öğretmenlerin bir numaralı stres kaynağı **$\\%57$ ($\\%56.9$)** ile \"veli şikâyet ve kaygılarını ele almak\" olarak ölçülmüştür (idari yük $\\%50$, sınıf disiplini $\\%49$). Mesleğin toplumda değerli görüldüğüne inanan oran 2018'den 2024'e $32$ puan düşerek $\\%35$'e, maaş memnuniyeti $20$ puan düşerek $\\%29$'a gerilemiştir (OECD, 2025). Ocak 2018 – Haziran 2023 arasında yaklaşık $100$ kamu öğretmeninin intiharı ve Temmuz 2023 Seoi İlkokulu olayı (2022'de velilerin açtığı çocuk istismarı şikâyeti $1{,}702$) sonrası yapılan yasal düzenlemeye rağmen, $11{,}359$ kişilik ankette öğretmenlerin $\\%78$'i çalışma koşullarının iyileşmediğini bildirmiştir (CNA, 2024).\n* **Japonya (*Karoshi* Sınırında Mesai):** Haftada **$55.1$ saat** ile tüm OECD sistemleri arasında en yüksek çalışma süresine sahiptir (MHLW, 2024; OECD, 2025). Öğretmenler haftada $5.2$ saat saf idari iş yapmakta, $\\%63$'ü aşırı idari yükten stres duymakta, $\\%27$'si yüksek stres ve $\\%14$'ü mesleğinin ruh sağlığına \"çok fazla\" zarar verdiğini beyan etmektedir (Nippon.com, 2026).\n* **Mısır (Fiziksel Kapasite Çöküşü):** Devlet liselerinde sınıfların **$\\%80$'i $40$ ve üzeri öğrenci** barındırmakta ve ülke genelinde $250{,}000$ derslik açığı bulunmaktadır (Journal of Educational Review, 2025). Parametrik modelde $\\rho_{\\text{efektif}} > \\%137$ düzeyine çıkan bu ortamda devlet liseleri son iki yılda fiilen boşalmakta; lise son (*Thanaweya Amma*) öğrencilerinin $\\%62$'si, 9. sınıf öncesindekilerin $\\%73$'ü özel ders almaktadır (ELMPS, 2021). Mısır özel ders pazarının 2024'te $0.78$ milyar USD'den 2033'te $1.75$ milyar USD'ye ulaşması öngörülmektedir (Fast Company Middle East, 2026).\n* **İran:** Merkezi üniversite giriş sınavı (*Konkoor*) baskısı altında ülkedeki tüm intiharların **$\\%5$'i** doğrudan sınav başarısızlığına bağlanmakta; $16.5$ milyon öğrencinin **$\\%43$'ünde** depresyon belirtileri raporlanmaktadır (PMC11268324). Okul içi psikolojik destek sisteminin (NAMAD) işlevsizliği ve özel terapi ücretlerinin $60\\text{--}90\\text{ USD}$ bandına çıkması aileleri korumasız bırakmaktadır.\n* **Pakistan:** $26$ milyon okul dışı çocuğun bulunduğu sistemde (ASER Pakistan, 2024), özel ders (*tuition*) en yoksul çeyrekte $\\%6$, üst çeyreklerde $\\%11\\text{--}\\%14$ düzeyindedir. Pencap eyaleti verileri, düşük ücretli kamu öğretmenlerinin ek gelir için okul sonrası özel derse yönelerek sınıf içi özeni zayıflattığını, ailelerin ise mali yük altında ev içi baskıyı artırdığını göstermektedir (Gomal Univ. Journal of Research, 2023).",
+    "new_string": "* **Hindistan:** Hindistan için NCERT verisi kütüphanede bulunmadığından öğrenci sınav kaygısı oranı doğrulanamamıştır. Sınav başarısızlığı intiharlarına ilişkin sayılar da kütüphane kaynaklarıyla doğrulanamamıştır; bu nedenle verilmemiş ve sınavla nedensel bir bağ kurulmamıştır.\n* **Singapur (Yüksek Performans ve YZ Paradoksu):** Singapur öğretmenlerinin çalışma saatlerine ve YZ kullanımına ilişkin sayılar kütüphane kaynaklarında yoktur. Singapur'da orta sınıf yoğun ebeveynliğini inceleyen bir çalışma bulunmaktadır (`sg-2021-middle-class-intensive-parenting`); hanehalkı özel ders harcaması rakamları doğrulanamamıştır.\n* **Çin:** Temmuz 2021 tarihli **\"Çifte Azaltma\" (*Shuangjian*) politikası** ödev ve özel ders baskısını azaltmayı hedeflemiştir; baskının *Zhongkao* ve *Gaokao* eleme yapısı nedeniyle başka biçimde sürdüğü kütüphane kaynaklarıyla gösterilmemiştir. Şanghay için $46.9$ saatlik haftalık çalışma değeri doğrulanamamıştır; aynı değer Alberta için de verilmiş olduğundan kaynak karışıklığı olasıdır. $296$ veliyle yapılan bir çalışma (Zhang, 2024, özet), velinin katılımının eğitim kaygısındaki azalmaya aracılık ettiğini bildirmiştir; yüksek katılım ile yüksek kaygı arasındaki korelasyon ($r = 0.886$) ve velilerin $\\%27.3$'ünün kaygısının azalmadığı bulgusu kaynaklarda bulunamamıştır.\n* **Güney Kore:** TALIS 2024'e göre Koreli ortaokul öğretmenlerinde en sık belirtilen stres kaynağı veli şikâyetleridir ($\\%56.9$); oran Portekiz'den ($\\%60.6$) sonra ikinci en yüksektir. İdari yük $\\%46.9$, sınıf düzeni $\\%48.8$ olarak bildirilmiştir (Segye/KEDI, 2025). Mesleğin toplumca tanındığını düşünen öğretmen oranı $\\%35.2$'dir; 2018'e göre $32$ puan düşmüştür, ancak OECD ortalamasının ($\\%21.7$) üzerindedir (Segye/KEDI, 2025). Maaş memnuniyetine ilişkin sayı doğrulanamamıştır. Seoi İlkokulu'nda 2023'te bir öğretmenin ölümü sonrası koruma düzenlemeleri güçlendirilmiştir; öğretmenler yine de dayanaksız istismar ihbarlarının sürdüğünü söylemektedir (Korea Times, 2026). KFTA 2025 anketinde öğretmenlerin $\\%79.3$'ü, 2023 sonrası yasa değişikliklerine rağmen eğitim faaliyetlerinin korunmasında olumlu bir değişim hissetmediğini bildirmiştir (KFTA, 2025). Kore'de veli şikâyeti stresi üst sıradadır; genel iş stresinde (\"çok fazla stres\" $\\%15.9$) ise OECD ortalamasının ($\\%19.3$) altındadır.\n* **Japonya:** TALIS 2024'te Japon ortaokul öğretmenleri haftada **$55.1$ saat** çalışmıştır (2018: $59.1$); bu, katılımcı sistemler arasında en uzun süredir, ancak 2018'den $4$ saat kısalmıştır (MEXT, 2025). İdari iş süresi kaynaklara göre $4.3\\text{--}4.9$ saattir (NIER, 2025). NIER'e göre idari iş yükünden \"oldukça/çok\" stres duyan öğretmen oranı ortaokulda $\\%62.8$, ilkokulda $\\%66.0$'dır. Yüksek stres ve ruh sağlığına ilişkin diğer oranlar doğrulanamamıştır.\n* **Mısır:** Mısır için kütüphanede kaynak yoktur; sınıf mevcudu, derslik açığı, özel ders oranları ve pazar tahmini doğrulanamamıştır. Modeldeki $\\rho_{\\text{efektif}} > \\%137$ değeri yazarın parametrik varsayımıdır (senaryo); devlet liselerinin boşaldığı gösterilmemiştir.\n* **İran:** İran için kütüphanede kaynak yoktur; sayılar doğrulanamamıştır ve sınav ile intihar arasında nedensel bağ kurulamaz.\n* **Pakistan:** Okul dışı çocuk sayısı ve özel ders oranları doğrulanamamıştır. Pencap'ta $50$ veliyle yapılan bir görüşme çalışması (Kamran, 2023, özet), özel dersin kamu eğitiminin yetersizliği ve akran baskısıyla açıklandığını, velilerin mali yükü önemli bulduğunu bildirmiştir; öğretmenlerin özel derse kaydığı bu özetten çıkmaz.",
+    "replace_all": false
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made no edits to the v2 file and did not write `research/reviews/v2-fix-2.md`. The project's write guard (`.claude/hooks/guard.py`) refused both Edit calls on `resources/library/.polat-dalkiran/egitimde_5_cisim_problemi_akademik_makale-v2.md` with \"agents write only under research/ and docs/\". I did not try to get around the block.\n\nThe v2 file is unchanged and no log exists. I did not write a change log because nothing was changed and the log would be false.\n\nI have read the validation report and the file's lines 286–399. The replacement Turkish text for sections 3.1–3.2 (the Norveç–Pakistan bullets) is ready. Sections 3.3–3.5, Tables 2 and 3, and §4.1–4.2 are mapped to their report rows.\n\nTo proceed, you could do one of these:\n- Allow edits to that path, for example by adding a guard exception, and I'll apply every row and write `v2-fix-2.md`.\n- Name a copy under `docs/` or `research/` for me to edit instead.\n- Have me write the full corrected section text to `research/reviews/` for you to paste into the file.",
+ "ttft_ms": 1321,
+ "type": "result",
+ "duration_ms": 55801,
+ "uuid": "d32c8fdc-d21f-49ba-9299-ab0043293c13",
+ "ttft_stream_ms": 954,
+ "time_to_request_ms": 380,
+ "first_content_frame_ms": 954,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.744Z"
+}

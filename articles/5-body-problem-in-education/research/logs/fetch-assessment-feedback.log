@@ -1,0 +1,21 @@
+abstract-only  kluger-1996-feedback 
+full-text      wisniewski-2020-feedback 
+abstract-only  brookhart-2016-grading 
+abstract-only  sudkamp-2012-judgment 
+full-text      cowan-2001-working-memory 
+abstract-only  danziger-2011-judges 
+full-text      glockner-2016-hungry-judge 
+abstract-only  sievertsen-2016-time-of-day 
+abstract-only  lavy-2018-biases 
+full-text      eef-2016-marked-improvement-written-marking 
+abstract-only  fyfe-2021-manyclasses-1-feedback-timing 
+abstract-only  kulik-1988-timing-feedback-verbal-learning 
+abstract-only  butler-roediger-2008-feedback-multiple-choice 
+full-text      brimi-2011-reliability-grading-high-school-english 
+full-text      rhead-2016-ofqual-marking-consistency-metrics 
+full-text      ofqual-2014-review-quality-of-marking 
+full-text      tisi-2013-nfer-review-marking-reliability 
+metadata-only  pei-2023-canvas-sequential-grading-bias 
+full-text      lavy-2008-gender-stereotypes-grading-israel 
+full-text      lavy-sand-2018-origins-gender-human-capital-gaps 
+{'abstract-only': 57, 'metadata-only': 37, 'full-text': 76}

@@ -1,0 +1,25 @@
+abstract-only  campbell-1979-planned-change 
+abstract-only  au-2007-high-stakes 
+abstract-only  jacob-2003-rotten-apples 
+abstract-only  neal-2010-left-behind 
+metadata-only  burgess-2013-league-tables 
+abstract-only  breakspear-2012-pisa 
+abstract-only  jerrim-2022-accountability-stress 
+metadata-only  ryan-2017-tba-stress 
+metadata-only  hanushek-2012-growth 
+abstract-only  komatsu-2017-new-policy-law 
+full-text      dee-jacob-2011-nclb-student-achievement 
+full-text      hanushek-woessmann-2015-knowledge-capital 
+abstract-only  morris-2018-pisa-for-development-governance 
+abstract-only  adamson-2017-pisa-policymaking-political-pantomime 
+abstract-only  grey-2018-pisa-multiple-truths-mediatised-governance 
+full-text      ofsted-2024-ruth-perry-prevention-response 
+full-text      berkshire-coroner-2023-ruth-perry-pfd 
+metadata-only  beyond-ofsted-inquiry-2023-report 
+metadata-only  fda-2025-hmi-overworked-survey 
+full-text      ofsted-2026-independent-wellbeing-impact-assessment 
+metadata-only  oecd-2018-how-decentralised-education-systems 
+metadata-only  meb-2025-lgs-public-statement 
+full-text      sozcu-2025-private-school-grade-inflation-claims 
+full-text      worldbank-2020-human-capital-index-update 
+{'abstract-only': 56, 'metadata-only': 37, 'full-text': 72}

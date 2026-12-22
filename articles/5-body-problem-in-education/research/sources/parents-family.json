@@ -1,0 +1,419 @@
+[
+ {
+  "id": "patall-2008-parent-homework",
+  "title": "Parent Involvement in Homework: A Research Synthesis",
+  "doi": "10.3102/0034654308325185",
+  "url": "https://doi.org/10.3102/0034654308325185",
+  "year": 2008,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "hill-2009-involvement",
+  "title": "Parental involvement in middle school: A meta-analytic assessment of the strategies that promote achievement",
+  "doi": "10.1037/a0015362",
+  "url": "https://doi.org/10.1037/a0015362",
+  "year": 2009,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "barger-2019-involvement",
+  "title": "The relation between parents' involvement in children's schooling and children's adjustment: A meta-analysis",
+  "doi": "10.1037/bul0000201",
+  "url": "https://doi.org/10.1037/bul0000201",
+  "year": 2019,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "pomerantz-2007-how-whom-why",
+  "title": "The How, Whom, and Why of Parents' Involvement in Children's Academic Lives: More Is Not Always Better",
+  "doi": "10.3102/003465430305567",
+  "url": "https://doi.org/10.3102/003465430305567",
+  "year": 2007,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "maloney-2015-math-anxiety",
+  "title": "Intergenerational Effects of Parents' Math Anxiety on Children's Math Achievement and Anxiety",
+  "doi": "10.1177/0956797615592630",
+  "url": "https://doi.org/10.1177/0956797615592630",
+  "year": 2015,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "pressman-2015-family-stress",
+  "title": "Homework and Family Stress: With Consideration of Parents' Self Confidence, Educational Level, and Cultural Background",
+  "doi": "10.1080/01926187.2015.1061407",
+  "url": "https://doi.org/10.1080/01926187.2015.1061407",
+  "year": 2015,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "solomon-2002-tension",
+  "title": "Helping with Homework? Homework as a Site of Tension for Parents and Teenagers",
+  "doi": "10.1080/01411920220158",
+  "url": "https://doi.org/10.1080/01411920220158",
+  "year": 2002,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "dumont-2014-reciprocal",
+  "title": "Quality of parental homework involvement: Predictors and reciprocal relations with academic functioning in the reading domain",
+  "doi": "10.1037/a0034100",
+  "url": "https://doi.org/10.1037/a0034100",
+  "year": 2014,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "dizon-ross-2019-beliefs",
+  "title": "Parents' Beliefs about Their Children's Academic Ability: Implications for Educational Investments",
+  "doi": "10.1257/aer.20171172",
+  "url": "https://doi.org/10.1257/aer.20171172",
+  "year": 2019,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "steare-2023-pressure",
+  "title": "The association between academic pressure and adolescent mental health problems: A systematic review",
+  "doi": "10.1016/j.jad.2023.07.028",
+  "url": "https://doi.org/10.1016/j.jad.2023.07.028",
+  "year": 2023,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "roskam-2021-parental-burnout",
+  "title": "Parental Burnout Around the Globe: a 42-Country Study",
+  "doi": "10.1007/s42761-020-00028-4",
+  "url": "https://doi.org/10.1007/s42761-020-00028-4",
+  "year": 2021,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "parental-homework-involvement-math-2023-frontiers",
+  "title": "Parental homework involvement and students' mathematics achievement: a meta-analysis",
+  "authors": [],
+  "year": 2023,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2023.1218534",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1218534/pdf",
+  "doi": "10.3389/fpsyg.2023.1218534",
+  "countries": [],
+  "type": "meta",
+  "propositions": [
+   "P4"
+  ]
+ },
+ {
+  "id": "dumont-2014-parental-homework-involvement-motivation",
+  "title": "Parental involvement in homework: Relations with parent and student achievement-related motivational beliefs and achievement",
+  "authors": [],
+  "year": 2014,
+  "venue": "British Journal of Educational Psychology",
+  "url": "https://doi.org/10.1111/bjep.12039",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjep.12039",
+  "doi": "10.1111/bjep.12039",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P4",
+   "P1"
+  ]
+ },
+ {
+  "id": "parental-autonomy-support-homework-effort-2019-frontiers",
+  "title": "Effects of Parental Autonomy Support and Teacher Support on Middle School Students' Homework Effort: Homework Autonomous Motivation as Mediator",
+  "authors": [],
+  "year": 2019,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2019.00612",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.00612/pdf",
+  "doi": "10.3389/fpsyg.2019.00612",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P4"
+  ]
+ },
+ {
+  "id": "controlling-supportive-homework-help-math-anxiety-2021-educsci",
+  "title": "Controlling-Supportive Homework Help Partially Explains the Relation between Parents' Math Anxiety and Children's Math Achievement",
+  "authors": [],
+  "year": 2021,
+  "venue": "Education Sciences (MDPI)",
+  "url": "https://doi.org/10.3390/educsci11100620",
+  "pdf_url": "https://www.mdpi.com/2227-7102/11/10/620/pdf?version=1633916731",
+  "doi": "10.3390/educsci11100620",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P3",
+   "P4"
+  ]
+ },
+ {
+  "id": "intergenerational-math-anxiety-homework-assistance-2018-illinois",
+  "title": "The Intergenerational Transmission of Math Anxiety: The Role of the Quality of Parents' Math Homework Assistance",
+  "authors": [],
+  "year": 2018,
+  "venue": "University of Illinois (IDEALS repository)",
+  "url": "https://www.ideals.illinois.edu/items/105941",
+  "pdf_url": "https://www.ideals.illinois.edu/items/105941/bitstreams/335115/data.pdf",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P3",
+   "P4"
+  ]
+ },
+ {
+  "id": "parents-math-anxiety-homework-help-2026-devsci",
+  "title": "Relations Between Parents' Math Anxiety and Children's Math Learning: The Role of Homework Help",
+  "authors": [],
+  "year": 2026,
+  "venue": "Developmental Science",
+  "url": "https://doi.org/10.1111/desc.70261",
+  "pdf_url": "https://osf.io/7q4vr/download",
+  "doi": "10.1111/desc.70261",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P3",
+   "P4"
+  ]
+ },
+ {
+  "id": "much-ado-about-nothing-parental-homework-help-2022",
+  "title": "Parental Help With Homework in Elementary School: Much Ado About Nothing?",
+  "authors": [],
+  "year": 2022,
+  "venue": "Journal of Research in Childhood Education (Taylor & Francis)",
+  "url": "https://doi.org/10.1080/02568543.2022.2027830",
+  "pdf_url": "https://scholarsphere.psu.edu/resources/557b78a6-b59e-465e-b5a5-7c2f8f5f1b21/downloads/26336",
+  "doi": "10.1080/02568543.2022.2027830",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P4",
+   "P5"
+  ]
+ },
+ {
+  "id": "unequal-homework-social-class-parental-self-efficacy-2024",
+  "title": "Unequal homework: The hidden forces of social class contexts and parental self-efficacy in shaping educational outcomes",
+  "authors": [],
+  "year": 2024,
+  "venue": "Journal of Social Issues",
+  "url": "https://doi.org/10.1111/josi.12656",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/josi.12656",
+  "doi": "10.1111/josi.12656",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P3",
+   "P6"
+  ]
+ },
+ {
+  "id": "homework-well-being-primary-pupils-2023-educsci",
+  "title": "Homework's Implications for the Well-Being of Primary School Pupils—Perceptions of Children, Parents, and Teachers",
+  "authors": [],
+  "year": 2023,
+  "venue": "Education Sciences (MDPI)",
+  "url": "https://doi.org/10.3390/educsci13100996",
+  "pdf_url": "https://www.mdpi.com/2227-7102/13/10/996/pdf?version=1695912992",
+  "doi": "10.3390/educsci13100996",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P5",
+   "T5"
+  ]
+ },
+ {
+  "id": "parental-burnout-factors-systematic-review-2024-bmc",
+  "title": "A systematic review of parental burnout and related factors among parents",
+  "authors": [],
+  "year": 2024,
+  "venue": "BMC Public Health",
+  "url": "https://doi.org/10.1186/s12889-024-17829-y",
+  "pdf_url": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-024-17829-y",
+  "doi": "10.1186/s12889-024-17829-y",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "P5",
+   "P6"
+  ]
+ },
+ {
+  "id": "gallup-learning-heroes-b-flation-2023",
+  "title": "B-flation: How Good Grades Can Sideline Parents",
+  "authors": [
+   "Gallup",
+   "Learning Heroes"
+  ],
+  "year": 2023,
+  "venue": "Gallup / Learning Heroes",
+  "url": "https://bealearninghero.org/?p=18354",
+  "pdf_url": "https://gallup.com/file/analytics/514025/B-flation_Gallup_Learning%20Heroes_Report.pdf",
+  "countries": [
+   "US"
+  ],
+  "type": "report",
+  "propositions": [
+   "P1"
+  ]
+ },
+ {
+  "id": "varkey-global-parents-survey-2018-news",
+  "title": "Indian parents are most likely to help their child with their education",
+  "authors": [
+   "World Economic Forum"
+  ],
+  "year": 2018,
+  "venue": "World Economic Forum (report on Varkey Foundation Global Parents Survey)",
+  "url": "https://www.weforum.org/stories/2018/05/indian-parents-are-most-likely-to-help-their-child-with-their-education/",
+  "countries": [
+   "INT"
+  ],
+  "type": "news",
+  "propositions": [
+   "P3",
+   "P2"
+  ]
+ },
+ {
+  "id": "academic-pressure-adolescent-depression-england-2026-lancet-child",
+  "title": "The association between academic pressure and adolescent depressive symptoms and self-harm: a longitudinal, prospective study in England",
+  "authors": [],
+  "year": 2026,
+  "venue": "The Lancet Child & Adolescent Health",
+  "url": "https://doi.org/10.1016/s2352-4642(25)00342-6",
+  "doi": "10.1016/s2352-4642(25)00342-6",
+  "countries": [
+   "GB"
+  ],
+  "type": "study",
+  "propositions": [
+   "P5",
+   "S5"
+  ]
+ },
+ {
+  "id": "bray-2018-confronting-shadow-education",
+  "title": "Bray, M.: Confronting the shadow education system. What government policies for what private tutoring?",
+  "authors": [
+   "Bray, Mark"
+  ],
+  "year": 2018,
+  "venue": "Journal (Czech Republic; DOI 10.14712/23363177.2018.117)",
+  "url": "https://doi.org/10.14712/23363177.2018.117",
+  "doi": "10.14712/23363177.2018.117",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "P2"
+  ]
+ },
+ {
+  "id": "bray-hajar-2023-shadow-education-middle-east",
+  "title": "Shadow Education in the Middle East Private Supplementary Tutoring and its Policy Implications",
+  "authors": [
+   "Bray, Mark",
+   "Hajar, Anas"
+  ],
+  "year": 2023,
+  "venue": "International Journal of Research in Education (Budrich)",
+  "url": "https://doi.org/10.3224/ijree.v10i2.06",
+  "pdf_url": "https://budrich-journals.de/index.php/IJREE/article/download/42796/36660",
+  "doi": "10.3224/ijree.v10i2.06",
+  "countries": [],
+  "type": "study",
+  "propositions": [
+   "P2"
+  ]
+ },
+ {
+  "id": "veli-odev-katilimi-4-5-sinif-dergipark",
+  "title": "Dördüncü ve beşinci sınıf velilerinin ev ödevlerine ilişkin görüşleri",
+  "authors": [],
+  "year": null,
+  "venue": "DergiPark (Turkish journal; metadata not yet verified)",
+  "url": "https://dergipark.org.tr/en/download/article-file/296397",
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/296397",
+  "countries": [
+   "TR"
+  ],
+  "type": "study",
+  "propositions": [
+   "P4",
+   "P3"
+  ]
+ },
+ {
+  "id": "cn-parents-homework-tutoring-conflict-2024-gmw",
+  "title": "亲子作业成家长“内卷战场” 教育部门纠偏:量要合理",
+  "authors": [
+   "Guangming Daily"
+  ],
+  "year": 2024,
+  "venue": "Guangming Daily (gmw.cn)",
+  "url": "https://m.gmw.cn/2024-06/11/content_1303759701.htm",
+  "countries": [
+   "CN"
+  ],
+  "type": "news",
+  "propositions": [
+   "P4",
+   "P6",
+   "K2"
+  ]
+ }
+]

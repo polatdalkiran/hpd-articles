@@ -1,0 +1,36 @@
+abstract-only  cn-2022-double-reduction-stress-followup 
+full-text      cn-2022-double-reduction-teacher-parent-relations 
+full-text      cn-2024-double-reduction-parent-homework-attitudes 
+abstract-only  cn-2024-digital-parenting-burdens-online-homework 
+full-text      cn-2023-double-reduction-parent-anxiety-qualitative 
+abstract-only  cn-2025-sleep-duration-subject-performance 
+full-text      cn-2022-double-reduction-compulsory-education 
+J:\untrap\articles\what-is-the-problem\.claude\scripts\library.py:166: XMLParsedAsHTMLWarning: It looks like you're parsing an XML document using an HTML parser. If this really is an HTML document (maybe it's XHTML?), you can ignore or filter this warning. If it's XML, you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the lxml package installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+  soup = BeautifulSoup(data, "lxml")
+full-text      cn-2023-double-reduction-junior-english-homework 
+full-text      cn-2026-rural-parents-english-homework 
+full-text      cn-2025-negative-list-basic-education 
+metadata-only  cn-2025-shanghai-homework-management-notice 
+full-text      kr-2023-teachers-union-parent-complaint-survey 
+full-text      kr-2025-kfta-teacher-protection-survey 
+full-text      kr-2026-private-education-expenditure-2024-release 
+full-text      kr-2026-youth-suicide-top-cause-korea-times 
+full-text      jp-2023-working-time-survey-news 
+full-text      jp-2024-mental-illness-leave-mext 
+full-text      jp-2024-school-refusal-survey-mext 
+full-text      tr-2023-homework-practices-literature-review 
+full-text      tr-2024-egitim-sen-leave-profession-survey 
+metadata-only  tr-2026-meb-2026-2027-work-and-procedures-circular 
+metadata-only  tr-2024-meb-turkiye-yuzyili-maarif-modeli-circular 
+metadata-only  tr-2025-egitim-sen-durum-raporu 
+metadata-only  int-2024-oecd-finite-time-to-learn-and-play 
+abstract-only  sg-2021-guiding-young-child-parents-educational-work 
+full-text      sg-2021-middle-class-intensive-parenting 
+metadata-only  state-council-2021-double-reduction 
+full-text      mee-2021-double-reduction 
+metadata-only  npr-2023-korea-teachers 
+full-text      koreatimes-2026-protection-paradox 
+metadata-only  oecd-2023-pisa-turkiye 
+metadata-only  akutsu-2017-homework-family 
+metadata-only  meb-2026-is-ve-islemler 
+{'abstract-only': 72, 'metadata-only': 49, 'full-text': 88}

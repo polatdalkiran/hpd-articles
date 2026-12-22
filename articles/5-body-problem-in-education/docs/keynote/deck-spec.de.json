@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "Das Fünf-Körper-Problem der Schule: Wie Hausaufgaben- und Prüfungsanforderungen zwischen nationalen Bildungsbehörden, Schulen, Lehrkräften, Eltern und Lernenden wandern",
+    "author": "H.P. Dalkıran",
+    "date": "22.12.2026",
+    "version": "2.3.0-preprint",
+    "source_article": "article.de.md",
+    "source_doi": "PENDING: DOI",
+    "footer": "H.P. Dalkıran  |  v2.3.0-preprint (22.12.2026)  |  DOI: PENDING: DOI"
+  },
+  "theme": {
+    "bg_dark": "#0F172A",
+    "bg_light": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "ink_dark": "#0F172A",
+    "ink_muted": "#475569",
+    "ink_light": "#F8FAFC",
+    "accent": "#2563EB",
+    "accent_warm": "#D97706",
+    "divider": "#CBD5E1",
+    "font_title": "DejaVu Sans",
+    "font_body": "DejaVu Sans"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "KEYNOTE-PRÄSENTATION  •  v2.3.0-PREPRINT",
+      "title": "Das Fünf-Körper-Problem der Schule",
+      "subtitle": "Wie Hausaufgaben- und Prüfungsanforderungen zwischen nationalen Bildungsbehörden, Schulen, Lehrkräften, Eltern und Lernenden wandern",
+      "byline": "H.P. Dalkıran  •  22.12.2026  •  DOI: PENDING: DOI",
+      "speaker_notes": "[00:00–00:50 | Warm, ruhig | MITTE DER BÜHNE, 2s PAUSE]\nVORTRAG: Stellen Sie sich fünf Stapel Übungshefte an einem Dienstagabend auf dem Schreibtisch einer Lehrkraft vor. Zehn Fragen zu stellen dauerte drei Minuten. Sie genau zu prüfen dauert Stunden. Heute folgen wir dieser ungleichen Zeitlast durch fünf Gruppen: nationale Bildungsbehörden, Schulen, Lehrkräfte, Eltern und Lernende.\n\nDOZENTENHINWEIS: Fragen Sie vorab, welche einzelne Gruppe wohl die größte versteckte Zeitlast täglicher Hausaufgaben trägt. Notieren Sie die Stimmen für Folie 16."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "GELTUNGSBEREICH & LESEHINWEIS",
+      "title": "Wie man dieses Preprint liest",
+      "left": {
+        "heading": "Umfang & Diagnosehaltung",
+        "bullets": [
+          "Beobachtungen mit Ursprung Türkei",
+          "Keine Aussage gilt universell",
+          "Rein diagnostisch: null Rezepte"
+        ]
+      },
+      "right": {
+        "heading": "Empfohlener Lesepfad",
+        "bullets": [
+          "Zuerst Abschnitt 14 lesen",
+          "Abschnitte 2–13 bei Bedarf",
+          "Einladung zu lokalen Studien"
+        ]
+      },
+      "speaker_notes": "[00:50–01:55 | Offen, Gesprächston]\nVORTRAG: Ehrlicher Rahmen zuerst. Keine meiner 26 Propositionen beansprucht universelle Wahrheit. Jede entstand aus eigenen Lebenszyklusbeobachtungen in der Türkei, geprüft an globaler Evidenz, um regional verankerte Folgestudien anzustoßen. Wir geben null Empfehlungen für Politik, Unterricht oder Software. Beginnen Sie beim Lesen mit Abschnitt 14, dann bei Bedarf Abschnitte 2–13.\n\nDOZENTENHINWEIS: Trennen Sie klar zwischen hypothesengenerierendem Konzeptrahmen und universellem empirischem Anspruch."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "AKT I – DIE VERSTECKTE LAST",
+      "title": "Minuten zum Stellen. Stunden zum Prüfen.",
+      "stat_value": "4,6 h",
+      "stat_label": "OECD TALIS 2024 Korrekturmittel/Woche (41,0 h Woche)",
+      "bullets": [
+        "100-Schüler-Szenario: 13,9 h/Woche (3×)",
+        "4,6 h lässt 3,3 s je Aufgabe",
+        "Jemand fängt die Lücke auf"
+      ],
+      "speaker_notes": "[01:55–03:15 | KLICK -> 4,6 h, 3s PAUSE]\nVORTRAG: Über 27 OECD-Systeme in TALIS 2024 korrigieren Lehrkräfte der Sekundarstufe I im Schnitt 4,6 Stunden pro Woche innerhalb einer 41-Stunden-Woche. Rechnet man 5 Klassen × 20 Lernende × 10 Fragen/Tag × 10 Sekunden, erhält man 13,9 Stunden pro Woche, mehr als das Dreifache. In 4,6 Stunden bleiben für 1 000 tägliche Antworten nur 3,3 Sekunden je Aufgabe.\n\nDOZENTENHINWEIS: Live nachrechnen: 5 × 20 × 50 × 10 s = 50 000 s (13,89 h). Fragen Sie: Werden real weniger Aufgaben gestellt oder kürzer geprüft?"
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "DER RAHMEN  •  ABBILDUNG 1",
+      "title": "Fünf gekoppelte Körper, kein Schuldiger",
+      "bullets": [
+        "K1 Behörden · K2 Schulen · K3 Lehrkräfte",
+        "K4 Eltern · K5 Lernende",
+        "4 Schleifen (R1–R4), 2 schwache Bremsen",
+        "Hypothesen, keine gemessenen Effekte"
+      ],
+      "image_path": "docs/keynote/assets/fig1-five-body-de.png",
+      "visual_cue": "Abbildung 1: Fünf-Körper-Architektur mit verstärkenden Schleifen R1–R4 und abgeschwächten Bremsen D1–D2.",
+      "speaker_notes": "[03:15–04:45 | Systemblick | Links nach rechts zeigen]\nVORTRAG: Wenn ein System schmerzt, sucht man schnell einen Schuldigen. Der Fünf-Körper-Rahmen widersteht diesem Reflex. Körper 1 sind nationale Bildungsbehörden, 2 Schulen, 3 Lehrkräfte, 4 Eltern, 5 Lernende. Vier vermutete Schleifen (R1–R4) verstärken Druck; Gehalt (D1) und Verbote (D2) wirken wie schwache Bremsen. Alle Pfeile sind Hypothesen, keine gemessenen Effekte.\n\nDOZENTENHINWEIS: Grenze der Metapher betonen: keine wörtliche Physik, ungleiche Macht, verschiedene Zeittakte (Tage, Monate, Jahre)."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MODELLMECHANIK  •  ABBILDUNG 2",
+      "title": "Wenn Prüfen die Kapazitätsfalle trifft",
+      "bullets": [
+        "5 000 Wochenaufgaben à 10 s = 13,9 h",
+        "Bei 4,6-h-Limit nur q̄ = 0,33 machbar",
+        "Dünne Prüfung fördert Abkürzungen",
+        "Szenariorechnung, kein Messwert"
+      ],
+      "image_path": "docs/keynote/assets/fig2-feasibility-de.png",
+      "visual_cue": "Abbildung 2: Machbarkeit der Prüfzeit und Kapazitätsschwelle über Prüfzeit τ.",
+      "speaker_notes": "[04:45–06:10 | Analytisch, ruhig]\nVORTRAG: Teil A zeigt tägliche Testfragen, Teil B kürzere Schreibaufgaben. Bei 10 Sekunden pro Testfrage beansprucht Prüfen 52,1 % eines Acht-Stunden-Tags, weit über der 4,6-Stunden-Grenze. Machbar bleibt rund ein Drittel. Sobald nötige Abschreckung die Kapazität übersteigt, kippt das Inspektionsspiel in eine Kapazitätsfalle: Abkürzen und flüchtiges Prüfen werden jeweils zur rationalen Reaktion.\n\nDOZENTENHINWEIS: Zwei Nash-Regime aus Tabelle 1 erläutern (q* ≤ q̄ vs. q̄ < q*). Keine Parameter sind empirisch angepasst."
+    },
+    {
+      "layout": "section",
+      "kicker": "AKT II – EVIDENZPRÜFUNG",
+      "title": "Was die Forschung tatsächlich zeigt",
+      "subtitle": "275 Quellen (115 Volltexte, 95 nur Abstract)  •  320 geprüfte Zitate  •  18 695 Beiträge",
+      "speaker_notes": "[06:10–06:45 | Frischer Auftakt | Schritt vor]\nVORTRAG: Schöne Modelle sind billig. Jetzt prüfen wir alle 26 Propositionen an realer Forschung: eine Rapid-Scoping-Übersicht mit 275 Quellen (115 Volltexte, 95 nur Abstract, 65 unzitierte Metadaten), 320 maschinell geprüften Zitaten, Länderindikatoren und 18 695 öffentlichen Beiträgen in acht Sprachen.\n\nDOZENTENHINWEIS: Evidenzgrade A–D kurz erklären und betonen, dass Metadaten-Quellen niemals zitiert werden."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "KÖRPER 3 – LEHRERSCHREIBTISCH",
+      "title": "Korrekturen: Annahme vs. Daten",
+      "left": {
+        "heading": "Ausgangsannahme",
+        "bullets": [
+          "Korrektur Problem Nr. 1 (T1)",
+          "13,9 h/Woche typisch (T2)",
+          "Verdrängt Nacharbeit (T3)"
+        ]
+      },
+      "right": {
+        "heading": "Umfragebefunde",
+        "bullets": [
+          "TALIS: Admin 51,7% > 40,3%",
+          "England: Admin 71% > 38%",
+          "USA: 84% zu wenig Zeit"
+        ]
+      },
+      "speaker_notes": "[06:45–08:15 | Datenüberraschung]\nVORTRAG: Erste Überraschung: Die Daten widersprechen meinem Anfangsgefühl. Korrekturstress ist real (40,3 % in TALIS 2024), liegt aber hinter Verwaltung (51,7 %) und Elternanliegen (41,6 %). England Welle 4 wiederholt das Bild: Verwaltung 71 %, Korrekturen 38 %. Japan arbeitet 55,1 Stunden bei überdurchschnittlicher Zufriedenheit. Erschöpfung sagt Kündigungsabsichten dennoch stark voraus (r+ = 0,41).\n\nDOZENTENHINWEIS: Erklären, warum T1 und T2 umstritten statt widerlegt sind. Englands Korrekturrückgang 2016–2019 (8,0 h → 6,3 h) erwähnen."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "KÖRPER 5 – LERNENDE",
+      "title": "Anstrengung, Verzögerung & KI",
+      "left": {
+        "heading": "Mühe & Feedback",
+        "bullets": [
+          "Denkmühe unangenehm, formbar",
+          "Feedback: d=0,55; 17% negativ",
+          "Verzögerung: 0,002 (null)"
+        ]
+      },
+      "right": {
+        "heading": "Schub durch KI",
+        "bullets": [
+          "ChatGPT: 13%→26% US-Jugend",
+          "59%: Mitschüler schummeln",
+          "Offen: +48% Übung, −17% Test"
+        ]
+      },
+      "speaker_notes": "[08:15–09:40 | Klar, lebendig]\nVORTRAG: Geistige Anstrengung fühlt sich über 170 Studien oft unangenehm an, doch Autonomie verändert die Bereitschaft. Feedback hilft im Schnitt (d = 0,55), senkt Leistung aber in 17 % der Fälle; Verzögerung im Studium lag im Mittel bei 0,002. Dann kam KI: US-Jugendnutzung verdoppelte sich auf 26 % (2024), 59 % vermuten Schummeln (2025). Im Mathe-Feldversuch brachte ein ungeschützter Chatbot +48 % beim Üben und −17 % im Test ohne KI.\n\nDOZENTENHINWEIS: KI auf Tabelle 1 beziehen: c_a sinkt, d sinkt; Fehlalarme bei Nicht-Muttersprachlern (Liang et al., 2023)."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "KÖRPER 4, 2 & 1",
+      "title": "Küchentisch & Zielvorgaben",
+      "left": {
+        "heading": "Eltern (K4)",
+        "bullets": [
+          "1/3 UK-Eltern: Streit",
+          "Kontrolle r=−0,153 (umgekehrt)",
+          "Südkorea: 56,9% Beschwerden"
+        ]
+      },
+      "right": {
+        "heading": "Schulen & Behörden",
+        "bullets": [
+          "71% US-Bezirke verengten",
+          "NCLB: Mathe Kl.4 +0,22 SD",
+          "KR Nachhilfe: 80%, 29,2T KRW"
+        ]
+      },
+      "speaker_notes": "[09:40–11:10 | Spannung aufbauen]\nVORTRAG: Wird Prüfen in der Schule dünn, landet Aufsicht am Küchentisch. Ein Drittel der UK-Eltern nennt Streit, obwohl 70 % Hausaufgaben nützlich finden. Negative Werte bei kontrollierender Hilfe (r = −0,153) spiegeln umgekehrte Kausalität. Frust schwappt zurück: 56,9 % in Südkorea nennen Elternbeschwerden als Stressquelle. Oben verengten 71 % der US-Bezirke Fächer unter NCLB bei +0,22 SD in Mathe Klasse 4. Selbst Verbote wie Frankreich 1956 oder Chinas Doppelte Reduzierung stoßen auf Familiennachfrage.\n\nDOZENTENHINWEIS: Dumont et al. (2014) und Bodovski et al. (2022) für umgekehrte Kausalität und Fixeffekte nutzen."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "PRIMÄRKORPUS  •  ABBILDUNG 3",
+      "title": "723 Beschwerden über 5 Gruppen",
+      "bullets": [
+        "18 695 Beiträge in 8 Sprachen",
+        "2 328 KI-codiert (419 doppelt)",
+        "κ = 0,68 Thema · κ = 0,76 Haltung",
+        "Stichprobe, keine Prävalenz"
+      ],
+      "image_path": "docs/keynote/assets/fig3-complaints-by-body-de.png",
+      "visual_cue": "Abbildung 3: Beschwerdethemen nach Akteursgruppe (n = 723 codierte Beschwerden, nominale 95-%-Wilson-Intervalle).",
+      "speaker_notes": "[11:10–12:25 | Klare Methodenvorsicht]\nVORTRAG: Getrennt von publizierten Studien steht unser eigener Korpus: 18 695 Beiträge in acht Sprachen (Bluesky, Hacker News, Stack Exchange). Zwei KI-Modelle codierten 2 328 Beiträge ohne menschlichen Codierer (κ = 0,68 Thema, 0,76 Haltung). Unter 723 Beschwerden: Lehrkräfte 28,9 %, Lernende 23,2 %, Eltern 17,6 %, Behörden 16,7 %, Schule 16,3 %. Nur englische Suchen nannten Korrekturarbeit, also Stichprobe statt Bevölkerung.\n\nDOZENTENHINWEIS: Primärkorpus (Grad D) strikt von Sekundärstudien trennen; Risiken reiner LLM-Codierung (Dai et al., 2023) nennen."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "BESCHWERDETYPEN  •  ABBILDUNG 4",
+      "title": "12 brauchbare Typen (κ ≥ 0,60)",
+      "bullets": [
+        "Schulleitung führt: 15,1% (k=109)",
+        "Korrektur & Lohn je 7,2%",
+        "KI & Abschreiben: 6,5% (k=47)",
+        "10 schwache Codes zurückgestellt"
+      ],
+      "image_path": "docs/keynote/assets/fig4-complaints-by-type-de.png",
+      "visual_cue": "Abbildung 4: 12 Beschwerdetypen mit κ ≥ 0,60 und k ≥ 15 Beiträgen samt 95-%-Wilson-Intervallen.",
+      "speaker_notes": "[12:25–13:30 | Transparenz zeigen]\nVORTRAG: Nur 12 Codes erreichten κ ≥ 0,60 und mindestens 15 Beiträge; 10 schwache oder seltene Codes haben wir zurückgestellt. Schulleitung, Disziplin und Ressourcen führen mit 15,1 %. Korrekturlast und Bezahlung/Ansehen liegen gleichauf bei 7,2 %. KI und Abschreiben erreichen 6,5 %.\n\nDOZENTENHINWEIS: Erklären, warum Zurückhalten schwacher Codes entscheidend ist und κ = 1,00 auf wenigen positiven Fällen beruht."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MEHRSPRACHIGER BLICK  •  ABBILDUNG 5",
+      "title": "Akteursmix je Sprache (Bluesky)",
+      "bullets": [
+        "Lehrkraft: FR 43,1%, EN 41,8%, DE 35,6%",
+        "Lernende: ZH 39,1%, KO 29,1%",
+        "Schule JA 27,5% · TR Lehrk. 25,5%",
+        "Sprachen ≠ Länder; 0–13 Paare"
+      ],
+      "image_path": "docs/keynote/assets/fig5-complaints-by-language-de.png",
+      "visual_cue": "Abbildung 5: Bluesky-Heatmap der Beschwerdethemen über 8 Sprachen (n = 618 Beschwerden).",
+      "speaker_notes": "[13:30–14:35 | Globaler Vergleich]\nVORTRAG: Nur auf Bluesky führen Lehrkraft-Themen auf Französisch (43,1 %), Englisch (41,8 %), Deutsch (35,6 %) und Türkisch (25,5 %, dicht vor Eltern 24,5 %). Schüler-Themen führen auf Chinesisch (39,1 %) und Koreanisch (29,1 %). Schule führt auf Japanisch (27,5 %). Beliebige zwei Akteure erscheinen zusammen nur in 0 bis 13 Beiträgen je Paar.\n\nDOZENTENHINWEIS: Sprachen niemals mit Ländern gleichsetzen (traditionelles Chinesisch, internationales Englisch)."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "AKT III – BILANZ",
+      "title": "Urteile über alle 26 Propositionen",
+      "stat_value": "0 / 26",
+      "stat_label": "Vollständig gestützt (0 widerlegt)",
+      "bullets": [
+        "11 teilweise gestützt (Paarlinks)",
+        "6 umstritten: T1, T2, S2, S5, P2, M3",
+        "9 offen: T3, T4, S4, S6, P1, P6, K1, M1, X1"
+      ],
+      "speaker_notes": "[14:35–15:50 | 3s PAUSE bei 0 / 26 | Nüchtern]\nVORTRAG: Null meiner 26 Propositionen treffen voll zu, und null sind widerlegt. Elf sind teilweise gestützt, sechs umstritten und neun völlig nicht getestet. Ob alle fünf Akteure sich zu einer instabilen Spirale verkoppeln (r(J) > 1), hat noch niemand gemessen.\n\nDOZENTENHINWEIS: Fragen: Ist 0/26 ein Scheitern oder eine ehrliche Karte blinder Flecken der Bildungsforschung?"
+    },
+    {
+      "layout": "two_column",
+      "kicker": "ABSCHNITT 14 – FORSCHUNGSAGENDA",
+      "title": "9 Lücken, 5 Prioritäten",
+      "left": {
+        "heading": "Felder & Kennzahlen",
+        "bullets": [
+          "Mehrkörpersystem: J, r(J)",
+          "Prüfkosten-Ökonomie: τ",
+          "Nacharbeit- & Abrufindex",
+          "Prüfquote q̂ & Reibungsindex"
+        ]
+      },
+      "right": {
+        "heading": "5-Akteurs-Studien",
+        "bullets": [
+          "T3,T4,S4,S6,P1,P6,K1,M1,X1",
+          "Verknüpfte Längsschnitte",
+          "Menschlich geprüfte Codes",
+          "Kulturübergreifende Tests"
+        ]
+      },
+      "speaker_notes": "[15:50–17:15 | Konstruktiver Aufruf]\nVORTRAG: Deshalb sollte man Abschnitt 14 zuerst lesen. Er macht aus den neun Lücken ein Forschungsprogramm ohne Politik- oder Softwarerezepte: fünf Felder, neue Kennzahlen wie τ und q̂, fünf offene Kausalrätsel, falsifizierbare Teilpropositionen und synchronisierte Fünf-Akteurs-Längsschnittumfragen in denselben Schulen.\n\nDOZENTENHINWEIS: Gruppenübung (10 min): Jede Gruppe skizziert ein datenschutzsicheres Design für eine ID aus Tabelle 9."
+    },
+    {
+      "layout": "quote",
+      "kicker": "GRENZEN & INTEGRITÄT",
+      "title": "Ehrliche Grenzen",
+      "quote": "Die Arbeit wird gestellt. Zu prüfen, ob ein Kind sie wirklich erledigt und verstanden hat, kostet reale Zeit. Derzeit trägt niemand diese Kosten allein.",
+      "attribution": "H.P. Dalkıran  •  Rapid-Scoping-Übersicht · KI-Werkzeuge nicht-autorschaftlich · UnTrap offengelegt",
+      "speaker_notes": "[17:15–18:10 | Ruhig, klar]\nVORTRAG: Abschließend volle Offenheit: Rapid-Scoping-Übersicht (kein PRISMA), USA/England dominieren, Nachhilfe und EdTech nur äußere Schocks. KI-Werkzeuge sind keine Autoren. Und ich lege die Entwicklung von UnTrap als Interessenkonflikt offen; genau deshalb bleibt dieser Beitrag rein diagnostisch.\n\nDOZENTENHINWEIS: Zur Kritik an den drei Alternativerklärungen aus Abschnitt 12 einladen."
+    },
+    {
+      "layout": "closing",
+      "title": "Erst Abschnitt 14 lesen. Dann prüfen.",
+      "subtitle": "Open-Access-Preprint (CC BY 4.0)  •  Kritisieren, prüfen oder im eigenen Schulsystem replizieren",
+      "bullets": [
+        "v2.3.0-preprint (22.12.2026)  •  DOI: PENDING: DOI",
+        "Archiv: github.com/polatdalkiran/hpd-articles/",
+        "Kontakt: polatdalkiran@gmail.com  •  ORCID 0009-0003-6925-4893"
+      ],
+      "speaker_notes": "[18:10–19:00 | Ruhig, direkter Blick]\nVORTRAG: Schauen wir auf die Tafel von Folie eins. Keine einzelne Gruppe trägt die Prüfkosten allein; sie wandern. Beginnen Sie mit Abschnitt 14 und prüfen Sie in Ihren eigenen Schulen und Kulturen, ob diese Verbindungen sich beruhigen oder aufschaukeln. Vielen Dank.\n\nDOZENTENHINWEIS: Abstimmung wiederholen und Fragerunde strikt bei Diagnose und Messdesign halten."
+    }
+  ]
+}

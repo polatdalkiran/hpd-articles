@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 21415,
+ "stop_reason": "end_turn",
+ "session_id": "25a90a0a-c6a9-442e-b91a-3793220b931b",
+ "total_cost_usd": 0.1047153,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 18198,
+  "cache_read_input_tokens": 62833,
+  "output_tokens": 2562,
+  "output_tokens_details": {
+   "thinking_tokens": 226
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18198,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 397,
+    "cache_read_input_tokens": 21489,
+    "cache_creation_input_tokens": 1442,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1442
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 2562,
+   "cacheReadInputTokens": 62833,
+   "cacheCreationInputTokens": 18198,
+   "webSearchRequests": 0,
+   "costUSD": 0.1047153,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 226,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 18198,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 15,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I line-edited sections 09–15 and made only two small edits. These files were already close to the voice rules, and the style check reported 0 tics before and after.\n\n- **`09-complaints.md`:** The opening paragraph referred to \"the first\" and \"the second\" before naming either. I reordered it so the two ways of counting come first, followed by the sample-size note.\n- **`13-limitations-ethics.md`:** I cut a clumsy sentence that said the gaps are not treated as findings anywhere else. I also tightened the caution about press and union figures. Nothing was lost.\n- **No changes:** `10`, `11`, `12`, `14` and `15` are unchanged. In `10`, I tried rewording a parenthetical about the TALIS marking-stress share and reverted it, because my rewrite changed its meaning.\n\nNo numbers, citations, verdicts or hedges changed. I did not run the citations or numbers checks, only `style`.\n\n**Flag for the author:** The parenthetical in section 10 calls the Japan 36.6% figure \"the same figure as the TALIS marking-stress share\". Table 5 gives TALIS marking stress as 40.3%, so the two don't match. I left it for you to check against the sources.",
+ "ttft_ms": 1990,
+ "type": "result",
+ "duration_ms": 26658,
+ "uuid": "dc302c60-dcf5-430b-90a6-a9071e79b68d",
+ "ttft_stream_ms": 1667,
+ "time_to_request_ms": 761,
+ "first_content_frame_ms": 1668,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

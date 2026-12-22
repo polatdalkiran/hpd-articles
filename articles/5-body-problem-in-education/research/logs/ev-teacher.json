@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 206195,
+ "stop_reason": "end_turn",
+ "session_id": "775a7488-8da8-4bac-9bba-30ba0cdbfddf",
+ "total_cost_usd": 0.9193313999999998,
+ "usage": {
+  "input_tokens": 62,
+  "cache_creation_input_tokens": 108808,
+  "cache_read_input_tokens": 1751954,
+  "output_tokens": 30878,
+  "output_tokens_details": {
+   "thinking_tokens": 9199
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 108808,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 452,
+    "cache_read_input_tokens": 106334,
+    "cache_creation_input_tokens": 2474,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2474
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 62,
+   "outputTokens": 30878,
+   "cacheReadInputTokens": 1751954,
+   "cacheCreationInputTokens": 108808,
+   "webSearchRequests": 0,
+   "costUSD": 0.9193313999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 9199,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 108808,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Read",
+   "tool_use_id": "toolu_01YZG9Dq2axZ7wcRDDCWL2qo",
+   "tool_input": {
+    "file_path": "C:\\Users\\Kyrpy\\.claude\\projects\\J--untrap-articles-what-is-the-problem\\b77c4bf3-292e-43c1-b140-e202b7e287e5\\tool-results\\toolu_01Lz3GzmiHs7JYrhKzdzf6JD.txt"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 75,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Files written:\n- `research/evidence/ev-teacher.jsonl`: 43 rows, all 43 pass `verify.py`.\n- `research/evidence/ev-teacher.md`: verdicts on T1–T7, kept under the 700-word cap.\n\n**13.9 h scenario:** contradicted as a typical figure.\n\n| Country, year | Observed marking time |\n|---|---|\n| GB 2019 | 6.0–6.3 h |\n| GB 2016 | 8.0 h secondary |\n| GB 2019, \"far too much\" group | 8.8 h |\n| JP 2022 | about 2–3 h a week (my arithmetic from MEXT daily minutes) |\n| FR TALIS 2024 | about 10% of working time |\n\nThe 10 s per item has no source in the library.\n\n**Verdicts:** T1, T5, T6 and T7 are partly supported. T2 is a scenario, not an observation. T3 and T4 have no direct evidence. More marking or feedback improving learning is contested.\n\n**Gaps:**\n- TALIS 2024 marking hours are missing for the international average, KR, NO, CH, US and TR. The OECD executive summary and the TR note are metadata-only.\n- No Türkiye teacher marking or pay data was retrieved.\n- The Korea figures come from a press report.\n- No work-family effect sizes were found.",
+ "ttft_ms": 3085,
+ "type": "result",
+ "duration_ms": 284194,
+ "uuid": "701de40d-129d-45b9-b9cf-6ee892dc5cf5",
+ "ttft_stream_ms": 2770,
+ "time_to_request_ms": 2183,
+ "first_content_frame_ms": 2771,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

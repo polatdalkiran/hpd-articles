@@ -1,0 +1,59 @@
+### fact-c: done models=claude-sonnet-5-5 denied=0 $0.790
+I checked every cited sentence and table cell in sections 09 to 15 against the stored source text, and made eight corrections in files 10 and 11. Each one is logged in `research/reviews/factcheck-c.md`.
+
+- **Corrections:**
+  - **File 10:** the Pew overwhelmed wording, the DfE "not or were unsure" comparison group, the coroner's "more than minimally", the Steare 48-of-52 wording, and the Korean income bands.
+  - **File 11:** the Google tutoring figure (the interval includes zero), the NCLB maths effect, and the China interview sentence.
+- **Tallies:** the abstract and the verdict table agree: 11 partly supported, 4 contested, 2 contradicted, 9 untested, 26 in total. There is no mismatch.
+- **Social and disclosures:** all social numbers match `analysis.json`, and the disclosures match `provenance.md`.
+- **`numbers en`:** I resolved the flags in my files as being in the cited source. The flagged figures sit in table rows or are unit conversions the check can't see. They are listed in the log. Thirteen paragraphs, including files 02 to 08, remain flagged.
+- **Gaps:**
+  - The Pew n=2,531 comes from library metadata only.
+  - The TALIS chart layout is garbled, so the OECD column was identified by pattern.
+  - K1 is "Untested" with grade D, which depends on the scale wording in Section 2.
+  - Not every abstract-only source in Table 8 was reopened.
+
+### fact-a: done models=claude-sonnet-5-5 denied=1 $1.255
+I checked sections 00–04 and made 21 corrections. The log is `research/reviews/factcheck-a.md`. `verify.py citations en` passes and `style en` finds no tics.
+
+**The known error:** section 02 and the Figure 3 caption in section 09 already say Stack Exchange "was not restricted to that period", with no "undated". The word survived in three places in `docs/outline.md`, which I corrected.
+
+**Main errors fixed:**
+- Marking in England's 2025 survey was said to rank last of six tasks. It ranks sixth of ten.
+- The French 10% marking share was called the highest among tasks. The source says the highest among countries.
+- A Cooper end year (2003) and Pew's "2023" were not in the stored source text. I removed the first and qualified the second.
+- Tisi, Brimi, Madigan and the Japan-satisfaction claim had overstated populations or strength.
+- The abstract's 40.3% and 51.7% were missing their OECD lower-secondary population.
+
+**`numbers` flags:** the 02 and 03 flags (1,493, 903, 100, 0.33) are our own counts and arithmetic, and they match `analysis.json` and `model.json`. The 4,345 in 04 appears in the Turkish source as "4 bin 345", which the tool can't match.
+
+**Gaps:** I didn't review the flags in sections 05, 06 and 08–10. The "autumn 2023" Pew date comes from the library's metadata note, not the stored page text.
+
+### fact-b: done models=claude-sonnet-5-5 denied=0 $1.936
+I checked every cited sentence and table cell in sections 05–08 against the stored passages and made about 45 corrections. `verify.py citations en` now passes. `numbers en` still flags the numbers in my four files, but each one is in the cited source.
+
+- **Wrong numbers:**
+  - Feedback d is 0.55, not 0.48. 0.48 was the lower bound of the interval.
+  - The Japanese marking figure is 4.2 h/week, not 4.3.
+  - The Swiss "parents' cooperation 3.9" is not in the source. I replaced it with the parents-domain score of 4.1.
+- **Misattributions:**
+  - The Chinese interview study had four fathers and two mothers, not six mothers. The "after the working day" claim is not in the source, so I removed it.
+  - The Sözcü article is dated 2023, not 2025.
+  - NASUWT surveyed UK-wide, not Great Britain.
+- **Overstated strength:** I corrected the Dizon-Ross wording and removed "small effects" for Rosário. I added missing populations and the press-release status of Glass and Kang.
+- **Missing citation:** I added one for Korea's 15.9%.
+
+**Remaining flags:** The checker misses escaped decimals (`56\.9`), Reiwa-year dating (2022) and Swiss apostrophes (`1‘916`).
+
+**Gaps:**
+- Kurzban and Inzlicht were not re-opened.
+- Pew's 2023 fieldwork year is only in library metadata.
+- Many sources are abstract-only, so the claims stay within what the abstracts say.
+
+Files are in `research/reviews/`:
+- `factcheck-b.md`
+
+I edited `docs/sections/en/` files 05, 06, 07 and 08 in place.
+
+phase list-price cost $3.98; unfinished 0
+exit=0

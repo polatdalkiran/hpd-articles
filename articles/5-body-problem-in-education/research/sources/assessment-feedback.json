@@ -1,0 +1,318 @@
+[
+ {
+  "id": "kluger-1996-feedback",
+  "title": "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory",
+  "doi": "10.1037/0033-2909.119.2.254",
+  "url": "https://doi.org/10.1037/0033-2909.119.2.254",
+  "year": 1996,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "wisniewski-2020-feedback",
+  "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
+  "doi": "10.3389/fpsyg.2019.03087",
+  "url": "https://doi.org/10.3389/fpsyg.2019.03087",
+  "year": 2020,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "brookhart-2016-grading",
+  "title": "A Century of Grading Research: Meaning and Value in the Most Common Educational Measure",
+  "doi": "10.3102/0034654316672069",
+  "url": "https://doi.org/10.3102/0034654316672069",
+  "year": 2016,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "sudkamp-2012-judgment",
+  "title": "Accuracy of teachers' judgments of students' academic achievement: A meta-analysis",
+  "doi": "10.1037/a0027627",
+  "url": "https://doi.org/10.1037/a0027627",
+  "year": 2012,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "cowan-2001-working-memory",
+  "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+  "doi": "10.1017/S0140525X01003922",
+  "url": "https://doi.org/10.1017/S0140525X01003922",
+  "year": 2001,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "danziger-2011-judges",
+  "title": "Extraneous factors in judicial decisions",
+  "doi": "10.1073/pnas.1018033108",
+  "url": "https://doi.org/10.1073/pnas.1018033108",
+  "year": 2011,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "glockner-2016-hungry-judge",
+  "title": "The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated",
+  "doi": "10.1017/S1930297500004812",
+  "url": "https://doi.org/10.1017/S1930297500004812",
+  "year": 2016,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "sievertsen-2016-time-of-day",
+  "title": "Cognitive fatigue influences students' performance on standardized tests",
+  "doi": "10.1073/pnas.1516947113",
+  "url": "https://doi.org/10.1073/pnas.1516947113",
+  "year": 2016,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "lavy-2018-biases",
+  "title": "On the origins of gender gaps in human capital: Short- and long-term consequences of teachers' biases",
+  "doi": "10.1016/j.jpubeco.2018.09.007",
+  "url": "https://doi.org/10.1016/j.jpubeco.2018.09.007",
+  "year": 2018,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "eef-2016-marked-improvement-written-marking",
+  "title": "A marked improvement? A review of the evidence on written marking",
+  "authors": [
+   "Education Endowment Foundation"
+  ],
+  "year": 2016,
+  "venue": "Education Endowment Foundation",
+  "url": "https://educationendowmentfoundation.org.uk/news/little-evidence-to-show-which-types-of-marking-improve-pupil-progress",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1",
+   "T6",
+   "S2"
+  ]
+ },
+ {
+  "id": "fyfe-2021-manyclasses-1-feedback-timing",
+  "title": "ManyClasses 1: Assessing the generalizable effect of immediate versus delayed feedback across many college classes",
+  "authors": [
+   "Fyfe, E. R."
+  ],
+  "year": 2021,
+  "venue": "Advances in Methods and Practices in Psychological Science",
+  "url": "https://www.psychologicalscience.org/journals/ampps/25152459211027575/",
+  "doi": "10.1177/25152459211027575",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "S2",
+   "S5"
+  ]
+ },
+ {
+  "id": "kulik-1988-timing-feedback-verbal-learning",
+  "title": "Timing of feedback and verbal learning",
+  "authors": [
+   "Kulik, J. A.",
+   "Kulik, C.-L. C."
+  ],
+  "year": 1988,
+  "venue": "Review of Educational Research",
+  "url": "https://doi.org/10.3102/00346543058001079",
+  "doi": "10.3102/00346543058001079",
+  "countries": [
+   "US"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S2",
+   "S5"
+  ]
+ },
+ {
+  "id": "butler-roediger-2008-feedback-multiple-choice",
+  "title": "Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing",
+  "authors": [
+   "Butler, A. C.",
+   "Roediger, H. L."
+  ],
+  "year": 2008,
+  "venue": "Memory & Cognition",
+  "url": "https://link.springer.com/content/pdf/10.3758/MC.36.3.604.pdf",
+  "doi": "10.3758/mc.36.3.604",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "S2"
+  ]
+ },
+ {
+  "id": "brimi-2011-reliability-grading-high-school-english",
+  "title": "Reliability of the Grading of High-School Work in English",
+  "authors": [
+   "Brimi"
+  ],
+  "year": 2011,
+  "venue": "Practical Assessment, Research & Evaluation",
+  "url": "https://openpublishing.library.umass.edu/pare/article/id/1436",
+  "pdf_url": "https://openpublishing.library.umass.edu/pare/article/1436/galley/1387/view",
+  "doi": "10.7275/j531-fz38",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "rhead-2016-ofqual-marking-consistency-metrics",
+  "title": "Marking consistency metrics - November 2016",
+  "authors": [
+   "Rhead, S.",
+   "Black, B."
+  ],
+  "year": 2016,
+  "venue": "Ofqual",
+  "url": "https://www.gov.uk/government/publications/marking-consistency-metrics",
+  "pdf_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/681625/Marking_consistency_metrics_-_November_2016.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "ofqual-2014-review-quality-of-marking",
+  "title": "Review of quality of marking in exams in A levels, GCSEs and other academic qualifications: final report",
+  "authors": [
+   "Ofqual"
+  ],
+  "year": 2014,
+  "venue": "Ofqual",
+  "url": "https://assets.publishing.service.gov.uk/media/5a82e77aed915d74e6238374/2014-02-14-review-of-quality-of-marking-in-exams-in-a-levels-gcses-and-other-academic-qualifications-final-report.pdf",
+  "pdf_url": "https://assets.publishing.service.gov.uk/media/5a82e77aed915d74e6238374/2014-02-14-review-of-quality-of-marking-in-exams-in-a-levels-gcses-and-other-academic-qualifications-final-report.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "tisi-2013-nfer-review-marking-reliability",
+  "title": "A review of literature on marking reliability",
+  "authors": [
+   "Tisi, J."
+  ],
+  "year": 2013,
+  "venue": "NFER for Ofqual",
+  "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/605688/0613_JoTisi_et_al-nfer-a-review-of-literature-on-marking-reliability.pdf",
+  "pdf_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/605688/0613_JoTisi_et_al-nfer-a-review-of-literature-on-marking-reliability.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "pei-2023-canvas-sequential-grading-bias",
+  "title": "70 Million Canvas Grading Records Reveal Widespread Sequential Bias and System-Induced Surname Initial Disparity",
+  "authors": [
+   "Pei, J.",
+   "Wang, Z.",
+   "Li, J."
+  ],
+  "year": 2023,
+  "venue": "SSRN",
+  "url": "https://papers.ssrn.com/abstract=4603146",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "T6",
+   "T4"
+  ]
+ },
+ {
+  "id": "lavy-2008-gender-stereotypes-grading-israel",
+  "title": "Do gender stereotypes reduce girls' or boys' human capital outcomes? Evidence from a natural experiment",
+  "authors": [
+   "Lavy, V."
+  ],
+  "year": 2008,
+  "venue": "Journal of Public Economics",
+  "url": "https://www.nber.org/papers/w10678",
+  "pdf_url": "https://text.www2.warwick.ac.uk/fac/soc/economics/staff/vlavy/lavy_j.public.e_10.2008_gender_steriotypes.pdf",
+  "countries": [
+   "IL"
+  ],
+  "type": "study",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "lavy-sand-2018-origins-gender-human-capital-gaps",
+  "title": "On the Origins of Gender Human Capital Gaps: Short and Long Term Consequences of Teachers' Stereotypical Biases",
+  "authors": [
+   "Lavy, V.",
+   "Sand, E."
+  ],
+  "year": 2018,
+  "venue": "Journal of Public Economics",
+  "url": "https://www.nber.org/papers/w20909",
+  "pdf_url": "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2015/twerp_1085_lavy.pdf",
+  "countries": [
+   "IL"
+  ],
+  "type": "study",
+  "propositions": [
+   "T6"
+  ]
+ }
+]

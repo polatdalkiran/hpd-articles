@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 83210,
+ "stop_reason": "end_turn",
+ "session_id": "659d0680-e56e-4262-8ae2-52c4f7743fc0",
+ "total_cost_usd": 0.40477680000000005,
+ "usage": {
+  "input_tokens": 24,
+  "cache_creation_input_tokens": 61722,
+  "cache_read_input_tokens": 403108,
+  "output_tokens": 11753,
+  "output_tokens_details": {
+   "thinking_tokens": 3855
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 61722,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 490,
+    "cache_read_input_tokens": 58945,
+    "cache_creation_input_tokens": 2777,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2777
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 24,
+   "outputTokens": 11753,
+   "cacheReadInputTokens": 403108,
+   "cacheCreationInputTokens": 61722,
+   "webSearchRequests": 0,
+   "costUSD": 0.40477680000000005,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3855,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 61722,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 27,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `research/brainstorm/skeptic.md`. It is about 1,000 words by my estimate; I couldn't get an exact count with the allowed tools.\n\n- **Propositions:** all 26 (T1–X1) each have one strongest objection and a survivable rewording.\n- **Rival explanations:** three. They are a resourcing and status crisis, bottom-up family demand for credentials, and selection and salience in the data.\n- **Countries that break the pattern:** JP, KR, CN, GB, FI, CH and TR. US, NO, FR and SG are listed as data gaps.\n\n**Gaps:**\n- `verify.py claims` only returns rows when given a proposition ID. I queried T1, T2, T3, T6, T7, P2, K1, M2 and X1. The other propositions rest on the evidence memos.\n- The Turkish, Chinese and Japanese rows are not language-checked.\n- Several sources are abstract-only. S4 and S6 have no evidence at all.\n- `ev-east.md` says the TALIS grading cells were garbled, but the `ev-talis` rows now supply them (OECD average 4.6 h of marking a week). I flagged this inconsistency in the file.",
+ "ttft_ms": 2176,
+ "type": "result",
+ "duration_ms": 108257,
+ "uuid": "c8f046fb-6fbd-4a8d-8774-615260629ade",
+ "ttft_stream_ms": 1928,
+ "time_to_request_ms": 1229,
+ "first_content_frame_ms": 1928,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

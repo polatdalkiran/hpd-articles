@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "El problema de los cinco cuerpos en la escolarización: cómo viajan las exigencias de tareas y evaluación entre las autoridades educativas nacionales, las escuelas, el profesorado, las familias y el alumnado",
+    "author": "H.P. Dalkıran",
+    "date": "22.12.2026",
+    "version": "2.3.0-preprint",
+    "source_article": "article.es.md",
+    "source_doi": "PENDING: DOI",
+    "footer": "H.P. Dalkıran  |  v2.3.0-preprint (22.12.2026)  |  DOI: PENDING: DOI"
+  },
+  "theme": {
+    "bg_dark": "#0F172A",
+    "bg_light": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "ink_dark": "#0F172A",
+    "ink_muted": "#475569",
+    "ink_light": "#F8FAFC",
+    "accent": "#2563EB",
+    "accent_warm": "#D97706",
+    "divider": "#CBD5E1",
+    "font_title": "DejaVu Sans",
+    "font_body": "DejaVu Sans"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "PRESENTACIÓN PRINCIPAL  •  v2.3.0-PREPRINT",
+      "title": "El problema de los cinco cuerpos en la escolarización",
+      "subtitle": "Cómo viajan las exigencias de tareas y evaluación entre las autoridades educativas nacionales, las escuelas, el profesorado, las familias y el alumnado",
+      "byline": "H.P. Dalkıran  •  22.12.2026  •  DOI: PENDING: DOI",
+      "speaker_notes": "[00:00–00:50 | Tono cálido y pausado | CENTRO DEL ESCENARIO, PAUSA 2s]\nTEXTO HABLADO: Imaginen cinco pilas de cuadernos sobre el escritorio de un docente un martes por la noche. Asignar diez preguntas tomó tres minutos. Revisarlas con cuidado toma horas. Hoy seguimos adónde viaja realmente ese costo desigual entre cinco grupos: autoridades educativas nacionales, escuelas, profesorado, familias y alumnado.\n\nNOTA DOCENTE: Pida al grupo que adivine, antes de avanzar, qué único actor absorbe el mayor costo oculto de tiempo por las tareas diarias. Anote los votos en la pizarra para revisarlos en la diapositiva 16."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "ALCANCE Y GUÍA DE LECTURA",
+      "title": "Cómo leer esta preimpresión",
+      "left": {
+        "heading": "Alcance y diagnóstico",
+        "bullets": [
+          "Observaciones arraigadas en Turquía",
+          "Ninguna proposición es universal",
+          "Solo diagnóstico: cero recetas"
+        ]
+      },
+      "right": {
+        "heading": "Guía de lectura",
+        "bullets": [
+          "Empezar en Sección 14",
+          "Ver Secciones 2–13 luego",
+          "Invita a estudios locales"
+        ]
+      },
+      "speaker_notes": "[00:50–01:55 | Franqueza y conversación directa]\nTEXTO HABLADO: Primero, las reglas claras. Ninguna de mis 26 proposiciones se afirma como verdad universal ni probada. Cada una nació como inferencia de observaciones de mi propio ciclo de vida en Turquía, contrastada con evidencia global para invitar a estudios arraigados en cada región. Y no recomendamos medidas de política, enseñanza ni software. Si abren el artículo, salten primero las fórmulas: empiecen en la Sección 14 y luego consulten las Secciones 2 a 13.\n\nNOTA DOCENTE: Distinga entre un marco conceptual que genera hipótesis (declarando posición del autor) y una afirmación empírica universal. Señale por qué un enfoque estrictamente diagnóstico reduce el sesgo de defensa."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "ACTO I: EL COSTO OCULTO",
+      "title": "Minutos para asignar. Horas para verificar.",
+      "stat_value": "4.6 h",
+      "stat_label": "Media semanal de corrección TALIS 2024 OCDE (semana total 41.0 h)",
+      "bullets": [
+        "Escenario 100 alumnos: 13.9 h/sem (3× media)",
+        "4.6 h dejan solo 3.3 s por ítem",
+        "Alguien absorbe la brecha"
+      ],
+      "speaker_notes": "[01:55–03:15 | Revelación rítmica | CLIC -> MOSTRAR 4.6 h, PAUSA 3s]\nTEXTO HABLADO: Aquí está la cifra que cambia el ángulo. En 27 sistemas de la OCDE en TALIS 2024, el profesorado de secundaria básica dedica 4.6 horas semanales a corregir dentro de una jornada de 41 horas. Ahora hagamos la cuenta base: 5 grupos, 20 estudiantes, 10 preguntas al día, 10 segundos cada una. Son 13.9 horas semanales, el triple de la media OCDE. Dentro de 4.6 horas, esos 1,000 ítems diarios reciben 3.3 segundos cada uno. Alguien absorbe la diferencia.\n\nNOTA DOCENTE: Pida calcular N × n × τ en vivo: 5 × 20 × 50 ítems × 10 s = 50,000 s (13.89 h). Pregunte: '¿La cifra de 4.6 h significa menos tareas, revisión más ligera o ambas?'"
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "EL MARCO  •  FIGURA 1",
+      "title": "Cinco cuerpos acoplados, sin un único villano",
+      "bullets": [
+        "C1 Autoridades · C2 Escuelas · C3 Profesorado",
+        "C4 Familias · C5 Alumnado",
+        "4 bucles reforzadores (R1–R4), 2 frenos débiles",
+        "Hipótesis causales, no efectos medidos"
+      ],
+      "image_path": "docs/keynote/assets/fig1-five-body-es.png",
+      "visual_cue": "Figura 1: Arquitectura de cinco cuerpos con bucles reforzadores R1–R4 y bucles de equilibrio debilitados D1–D2.",
+      "speaker_notes": "[03:15–04:45 | Arquitectura del sistema | Señale de izquierda a derecha en el diagrama]\nTEXTO HABLADO: Cuando un sistema duele, solemos buscar un culpable: estudiantes distraídos, malos docentes, padres exigentes o ministerios rígidos. El enfoque de cinco cuerpos evita culpar a uno solo. Cuerpo 1: autoridades educativas nacionales; Cuerpo 2: escuelas; Cuerpo 3: profesorado; Cuerpo 4: familias; Cuerpo 5: alumnado. Cuatro bucles hipotéticos (R1 a R4) amplifican la tensión, mientras que subir salarios (D1) y limitar tareas (D2) actúan como frenos débiles. Cada flecha es una hipótesis pendiente de medición.\n\nNOTA DOCENTE: Subraye el límite de la metáfora de la Sección 3: no es física orbital literal. Las fuerzas son desiguales y los relojes difieren: tareas en días, exámenes en meses, políticas en años."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MECÁNICA DEL MODELO  •  FIGURA 2",
+      "title": "Cuando la revisión cae en la trampa de capacidad",
+      "bullets": [
+        "5,000 ítems semanales a 10 s = 13.9 h",
+        "Con tope de 4.6 h, q̄ factible = 0.33",
+        "Revisión ligera invita atajos (teoría de juegos)",
+        "Cálculo de escenario, no tiempo observado"
+      ],
+      "image_path": "docs/keynote/assets/fig2-feasibility-es.png",
+      "visual_cue": "Figura 2: Viabilidad del tiempo de corrección y umbral de trampa de capacidad según el tiempo τ.",
+      "speaker_notes": "[04:45–06:10 | Construcción analítica clara]\nTEXTO HABLADO: Miren el Panel A frente al Panel B. Con 10 ítems diarios a 10 segundos cada uno, corregir consume el 52.1% de una jornada de ocho clases, muy por encima del techo verde de 4.6 horas. La revisión factible cae a un tercio. En nuestro juego de inspección, cuando la disuasión necesaria supera la capacidad, los atajos y la revisión superficial se atrapan en un equilibrio racional. Nadie entra ahí por malicia; cada parte reacciona al límite de la otra.\n\nNOTA DOCENTE: Repase los dos regímenes de Nash en la Tabla 1: equilibrio mixto (q* ≤ q̄) frente a trampa de capacidad (q̄ < q*, donde s = 1). Recuerde que ningún parámetro de pago está ajustado con datos reales."
+    },
+    {
+      "layout": "section",
+      "kicker": "ACTO II: PRUEBA DE EVIDENCIA",
+      "title": "Qué muestra realmente la investigación publicada",
+      "subtitle": "275 fuentes (115 texto completo, 95 solo resumen)  •  320 citas verificadas  •  18,695 publicaciones",
+      "speaker_notes": "[06:10–06:45 | Cambio de ritmo | Dé un paso al frente]\nTEXTO HABLADO: Los modelos elegantes salen baratos. Ahora viene la parte difícil: intentar romper nuestra propia historia. Realizamos una revisión rápida de alcance estructurada: 275 fuentes guardadas (115 de texto completo, 95 solo resumen y 65 solo metadatos nunca citadas), con 320 citas textuales verificadas mecánicamente, además de encuestas nacionales y 18,695 publicaciones públicas en ocho idiomas.\n\nNOTA DOCENTE: Explique brevemente los grados de evidencia A a D y por qué los registros con solo metadatos nunca se citan, mientras que las fuentes con solo resumen se acotan a resúmenes verificados."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "CUERPO 3: ESCRITORIO DOCENTE",
+      "title": "Corrección: supuesto frente a datos",
+      "left": {
+        "heading": "Supuesto inicial",
+        "bullets": [
+          "Corregir es el problema n.º 1 (T1)",
+          "13.9 h/sem como carga típica (T2)",
+          "Desplaza reenseñanza directa (T3)"
+        ]
+      },
+      "right": {
+        "heading": "Evidencia de encuestas",
+        "bullets": [
+          "TALIS: admin. 51.7% > 40.3%",
+          "Inglaterra: admin. 71% > 38%",
+          "EE. UU.: 84% sin tiempo suficiente"
+        ]
+      },
+      "speaker_notes": "[06:45–08:15 | Sorpresa empírica]\nTEXTO HABLADO: Primera sorpresa: los datos corrigieron mi propia intuición inicial. Corregir sí estresa (40.3% en TALIS 2024), pero la administración la supera con 51.7% y las inquietudes familiares alcanzan 41.6%. La oleada 4 en Inglaterra repite el orden: administración 71%, corrección 38%. Entretanto, Japón rompe la regla lineal: 55.1 horas semanales (la más larga de TALIS), pero satisfacción laboral sobre la media OCDE. Aun así, el agotamiento predice con fuerza la intención de salir (r+ = .41).\n\nNOTA DOCENTE: Comente por qué T1 y T2 quedaron como Cuestionadas y no Contradichas. Señale la baja inglesa de corrección 2016–2019 (8.0 h a 6.3 h en secundaria) como prueba de que las horas sí pueden cambiar."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "CUERPO 5: ALUMNADO",
+      "title": "Esfuerzo, demora e IA",
+      "left": {
+        "heading": "Esfuerzo y retroalimentación",
+        "bullets": [
+          "Esfuerzo desagradable, pero moldeable",
+          "Retroalimentación: d=0.55; 17% negativa",
+          "Efecto de demora: 0.002 (nulo)"
+        ]
+      },
+      "right": {
+        "heading": "Giro de la IA generativa",
+        "bullets": [
+          "ChatGPT: 13%→26% adolescentes EE. UU.",
+          "59%: cree que pares hacen trampa",
+          "Sin freno: +48% práctica, −17% examen"
+        ]
+      },
+      "speaker_notes": "[08:15–09:40 | Ritmo ágil y claro]\nTEXTO HABLADO: Del lado estudiantil, el esfuerzo mental resulta desagradable en 170 estudios, aunque apoyar la autonomía cambia la disposición. La retroalimentación ayuda en promedio (d = 0.55), pero el 17% de efectos resulta negativo, y demorar días la respuesta en universidad promedió 0.002. Luego entran los chatbots. En EE. UU., el uso adolescente de ChatGPT para tareas se duplicó al 26% en 2024; en otoño de 2025, el 59% creía que sus pares hacen trampa con IA. En un experimento de matemáticas, la IA sin salvaguardas subió la práctica 48% y bajó el examen sin ayuda 17%.\n\nNOTA DOCENTE: Pida ubicar la IA en las variables de la Tabla 1: menor costo del atajo (c_a ↓) y menor probabilidad de detección (d ↓). Mencione los falsos positivos en escritores no nativos de inglés (Liang et al., 2023)."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "CUERPOS 4, 2 Y 1",
+      "title": "Mesas de cocina y metas",
+      "left": {
+        "heading": "Familias (C4)",
+        "bullets": [
+          "1/3 padres Reino Unido: discusiones",
+          "Control r=−0.153 (inversa)",
+          "Corea: 56.9% quejas parentales"
+        ]
+      },
+      "right": {
+        "heading": "Escuelas y autoridades",
+        "bullets": [
+          "71% distritos EE. UU. recortaron áreas",
+          "NCLB: mat. 4.º grado +0.22 DE",
+          "Corea tutorías: 80%, 29.2B KRW"
+        ]
+      },
+      "speaker_notes": "[09:40–11:10 | Construir el cierre del bucle]\nTEXTO HABLADO: Cuando la revisión escolar se adelgaza, cae sobre la mesa de la cocina. Un tercio de padres británicos reporta discusiones por tareas, aunque el 70% las considera útiles. Las correlaciones negativas con la ayuda controladora (r = −0.153) reflejan causalidad inversa: los estudiantes con dificultades atraen mayor control. Luego la frustración regresa: 56.9% de docentes coreanos en cobertura de prensa de TALIS 2024 citan quejas parentales. Arriba, las metas de alto impacto estrechan materias no evaluadas en 71% de distritos estadounidenses, junto a +0.22 DE en matemáticas de 4.º grado. Incluso la Doble Reducción en China o la prohibición francesa de 1956 chocan con la demanda familiar.\n\nNOTA DOCENTE: Use Dumont et al. (2014) y Bodovski et al. (2022) para explicar causalidad inversa y efectos fijos frente a correlaciones transversales ingenuas."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "CORPUS SOCIAL PRIMARIO  •  FIGURA 3",
+      "title": "723 quejas codificadas en los 5 cuerpos",
+      "bullets": [
+        "18,695 publicaciones en 8 idiomas",
+        "2,328 codificadas por IA (419 dobles)",
+        "κ = 0.68 tema · κ = 0.76 postura",
+        "Solo discurso, no prevalencia"
+      ],
+      "image_path": "docs/keynote/assets/fig3-complaints-by-body-es.png",
+      "visual_cue": "Figura 3: Temas de queja por actor en el corpus primario (n = 723 quejas codificadas, IC nominales de Wilson al 95%).",
+      "speaker_notes": "[11:10–12:25 | Cautela metodológica explícita]\nTEXTO HABLADO: Separamos los estudios publicados sobre redes sociales de nuestro propio corpus: 18,695 publicaciones en ocho idiomas de Bluesky más Hacker News y Stack Exchange en inglés. Dos modelos de IA codificaron 2,328 mensajes, sin codificadores humanos, con κ = 0.68 en tema y 0.76 en postura. En 723 quejas codificadas, los temas docentes alcanzan 28.9%, alumnado 23.2%, familias 17.6%, autoridades nacionales 16.7% y escuelas 16.3%. Advertencia clave: solo las búsquedas en inglés nombraron corrección, así que son proporciones de la muestra, nunca prevalencia pública.\n\nNOTA DOCENTE: Contraste esta evidencia grado D con los estudios secundarios (Reddit r/Teachers, #teacherquittok, Sina Weibo, Indischool). Comente los riesgos de codificación con LLM (Dai et al., 2023)."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "TAXONOMÍA DE QUEJAS  •  FIGURA 4",
+      "title": "12 tipos de queja utilizables (κ ≥ 0.60)",
+      "bullets": [
+        "Gestión escolar lidera: 15.1% (k=109)",
+        "Corrección y salario empatan: 7.2%",
+        "IA y copia estudiantil: 6.5% (k=47)",
+        "10 códigos débiles o escasos retirados"
+      ],
+      "image_path": "docs/keynote/assets/fig4-complaints-by-type-es.png",
+      "visual_cue": "Figura 4: 12 tipos de queja que cumplen κ ≥ 0.60 y k ≥ 15 publicaciones con IC de Wilson al 95%.",
+      "speaker_notes": "[12:25–13:30 | Transparencia de reporte]\nTEXTO HABLADO: Al mirar etiquetas concretas, solo 12 códigos alcanzaron κ ≥ 0.60 y al menos 15 publicaciones; retiramos 10 códigos poco fiables o escasos. Gestión escolar, disciplina y recursos lideran con 15.1%. Carga de corrección y salario o prestigio empatan en 7.2% cada uno. IA y copia estudiantil llegan a 6.5%. Retirar códigos débiles evita presentar ruido como hallazgo sólido.\n\nNOTA DOCENTE: Destaque la buena práctica de transparencia: por qué retirar 10 códigos poco fiables importa tanto como publicar los 12 utilizables, y por qué κ = 1.00 en sobrecarga estudiantil refleja muy pocos positivos."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "VISTA MULTILINGÜE  •  FIGURA 5",
+      "title": "El peso por actor cambia según el idioma (Bluesky)",
+      "bullets": [
+        "Docente lidera: FR 43.1%, EN 41.8%, DE 35.6%",
+        "Estudiante lidera: ZH 39.1%, KO 29.1%",
+        "Escuela lidera JA 27.5% · TR Docente 25.5%",
+        "Idiomas ≠ países; pares escasos"
+      ],
+      "image_path": "docs/keynote/assets/fig5-complaints-by-language-es.png",
+      "visual_cue": "Figura 5: Mapa de calor solo de Bluesky con temas de queja por actor en 8 idiomas (n = 618 quejas).",
+      "speaker_notes": "[13:30–14:35 | Comparación multilingüe]\nTEXTO HABLADO: Aislar Bluesky quita el sesgo de foros tecnológicos en inglés. Los temas docentes encabezan francés (43.1%), inglés (41.8%), alemán (35.6%) y turco (25.5%, muy cerca de familias con 24.5%). Los temas estudiantiles lideran chino (39.1%) y coreano (29.1%). Los escolares encabezan japonés (27.5%). Y aquí el dato clave para nuestra pregunta: dentro de un solo mensaje, dos actores coinciden juntos solo en 0 a 13 publicaciones por par. Casi nadie narra todo el bucle en 300 caracteres.\n\nNOTA DOCENTE: Advierta contra equiparar idioma con país (p. ej., chino tradicional o inglés multipaís). Pregunte por qué las publicaciones individuales omiten la retroalimentación de todo el sistema."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "ACTO III: RESULTADO GLOBAL",
+      "title": "Veredictos sobre las 26 proposiciones",
+      "stat_value": "0 / 26",
+      "stat_label": "Respaldadas por completo tal como están (0 contradichas)",
+      "bullets": [
+        "11 parcialmente respaldadas (pares)",
+        "6 cuestionadas: T1, T2, S2, S5, P2, M3",
+        "9 sin probar: T3, T4, S4, S6, P1, P6, K1, M1, X1"
+      ],
+      "speaker_notes": "[14:35–15:50 | PAUSA 3s en 0 / 26 | Entrega sobria y clara]\nTEXTO HABLADO: Cero de 26. Ninguna de mis proposiciones se sostiene por completo tal como fue escrita, y ninguna resulta contradicha de plano. Once están parcialmente respaldadas, seis cuestionadas y nueve siguen sin probarse. Los vínculos bilaterales dejan huellas claras. Lo que nadie ha medido aún es la proposición X1: si los cinco actores se acoplan en una espiral inestable con radio espectral r(J) mayor que 1.\n\nNOTA DOCENTE: Pregunte: '¿0/26 es un fracaso del artículo o un mapa diagnóstico de los puntos ciegos de la investigación educativa?' Contraste parcialmente respaldada frente a sin probar y contradicha."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "SECCIÓN 14: AGENDA DE INVESTIGACIÓN",
+      "title": "9 vacíos, 5 prioridades",
+      "left": {
+        "heading": "Campos y métricas",
+        "bullets": [
+          "Sistemas: J, r(J)",
+          "Verificación: τ",
+          "Reenseñanza y recuerdo",
+          "Auditoría q̂ y fricción"
+        ]
+      },
+      "right": {
+        "heading": "Encuestas multiactor",
+        "bullets": [
+          "T3,T4,S4,S6,P1,P6,K1,M1,X1",
+          "Cohortes enlazadas",
+          "Codificación humana",
+          "Pruebas interculturales"
+        ]
+      },
+      "speaker_notes": "[15:50–17:15 | Llamado científico constructivo]\nTEXTO HABLADO: Por eso la Sección 14 importa tanto. Convierte las nueve proposiciones sin probar en una agenda de investigación concreta: cero recetas políticas, pura ciencia y medición. Cinco prioridades: nuevos campos interdisciplinarios, métricas estandarizadas como el tiempo directo τ y la probabilidad percibida q̂, cinco problemas causales abiertos, subproposiciones falsables entre culturas y encuestas longitudinales sincronizadas con los cinco actores en las mismas escuelas.\n\nNOTA DOCENTE: Ejercicio grupal (10 min): asigne a cada equipo un ID sin probar de la Tabla 9 (T3, S4, P1, K1, M1 o X1) y pida diseñar un protocolo de datos con resguardo de privacidad para un trimestre escolar."
+    },
+    {
+      "layout": "quote",
+      "kicker": "LIMITACIONES E INTEGRIDAD",
+      "title": "Límites honestos",
+      "quote": "El trabajo se asigna. Averiguar si el estudiante realmente lo hizo y lo comprendió conlleva un costo real en tiempo humano, y nadie asume ese costo.",
+      "attribution": "H.P. Dalkıran  •  Revisión rápida de alcance · IA no autora · Conflicto declarado: UnTrap",
+      "speaker_notes": "[17:15–18:10 | Bajar el ritmo | Franqueza total]\nTEXTO HABLADO: Cierro con total franqueza. Esta es una revisión rápida de alcance (no PRISMA), sesgada hacia fuentes en inglés de EE. UU. e Inglaterra. La educación en la sombra y las empresas de tecnología educativa entran solo como choques externos. Las herramientas de IA asistieron bajo supervisión humana y no son autoras. Y declaro un conflicto de intereses material: desarrollo UnTrap, una app de flujos de tareas. Por eso mismo este artículo es solo diagnóstico y no recomienda software, políticas ni pedagogía. Lo que queda en pie es una frase simple.\n\nNOTA DOCENTE: Invite a debatir las tres explicaciones alternativas de la Sección 12: falta de financiación y prestigio, competencia familiar por credenciales y sesgo de cobertura de encuestas."
+    },
+    {
+      "layout": "closing",
+      "title": "Lea primero la Sección 14. Luego pruebe los vínculos.",
+      "subtitle": "Preimpresión abierta (CC BY 4.0)  •  Audite, critique o replique en su sistema escolar",
+      "bullets": [
+        "v2.3.0-preprint (22.12.2026)  •  DOI: PENDING: DOI",
+        "Archivo: github.com/polatdalkiran/hpd-articles/",
+        "Contacto: polatdalkiran@gmail.com  •  ORCID 0009-0003-6925-4893"
+      ],
+      "speaker_notes": "[18:10–19:00 | Ritmo calmado, contacto visual directo]\nTEXTO HABLADO: Volvamos a los votos de la pizarra del inicio. ¿Qué único grupo eligieron? Tras ver la evidencia, la respuesta queda clara: ninguno asume solo la cuenta de la revisión, la carga viaja. Si investiga, enseña, acompaña en casa o estudia, empiece por la Sección 14 y ayude a probar si estos cinco cuerpos se estabilizan o escalan en su propia cultura. Gracias.\n\nNOTA DOCENTE: Revise de nuevo los votos iniciales en la pizarra y pregunte cómo cambió la visión del grupo. Cierre con preguntas centradas en diagnóstico y diseño de investigación."
+    }
+  ]
+}

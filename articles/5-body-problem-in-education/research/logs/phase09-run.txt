@@ -1,0 +1,12 @@
+### review-final: done models=claude-opus-5-5 denied=0 $0.704
+I've written the referee report to `research/reviews/referee.md`. It recommends major revision, with 11 major and 17 minor issues, each with its exact fix.
+
+- **Numbers:** the number checker still flags 13 paragraphs. Two look like real errors. The Japanese overtime figure (36.6%) matches the marking-stress share and isn't in its cited source. The marking-time recalculation in section 4 uses 4.5 hours where everything else uses the OECD mean of 4.6.
+- **Contradictions between sections:** section 4 says marking ranked sixth of ten tasks in England's 2025 survey, while section 9 says sixth of six. Sections 6 and 11 describe the Chinese mothers' tutoring differently.
+- **Verdicts:** "contradicted" overstates T1. T2 is the author's scenario, so a survey average can't contradict it. Six grades rest on only partly relevant evidence.
+- **Abstract:** it overstates the 7.2% marking share, because only the English search queries mentioned marking.
+
+**Open issues still unresolved:** the income bands behind 676,000 and 205,000 won are now named but not verified (3), the ranking wording (4), the Figure 4 and Table 6 mismatch (8), and the placeholders, including any competing interest from an EdTech product (9). Reference authors (6) weren't checked against the source files. I didn't consult any outside sources.
+
+phase list-price cost $0.70; unfinished 0
+exit=0

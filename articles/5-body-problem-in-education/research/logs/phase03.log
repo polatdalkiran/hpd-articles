@@ -1,0 +1,141 @@
+### ev-social: success models=claude-sonnet-5-5 denied=0 $0.376
+I wrote 21 evidence rows, one short of your 20–35 target at the low end of the range, and `verify.py` passed all 21 of 21. The memo is also written. Library coverage of grouped percentages was thin, so I stopped there rather than pad the count.
+
+Files are in `research/evidence/`:
+- `ev-social.jsonl`
+- `ev-social.md`
+
+**Teacher complaints** are the best-evidenced group. Marking is not the main driver: 38% of English teachers and middle leaders say they spend too much time on it, and NASUWT reports marking hours as stable. That contradicts T1 as stated.
+
+**LLM coding reliability:** the two stored studies report kappa 0.87 falling to 0.54, and 80% agreement. Neither tests education complaints.
+
+**Gaps:**
+- No grouped-percentage surveys for students or parents.
+- K1, K2 and M1–M3 have no complaint data.
+- S1, S3, S5, P2, P4 and P6 have no evidence.
+- KR, JP, TR, NO and CH are missing.
+- I did not code any social posts into complaint groups.
+- Respondent counts for NASUWT, SNES and Pew were not read.
+
+### ev-policy: success models=claude-sonnet-5-5 denied=1 $0.526
+I wrote 28 verified evidence rows, short of the 30–50 target. All 28 rows passed the verify script. Many key sources are metadata-only and can't be cited.
+
+**Files:** `research/evidence/ev-policy.jsonl` and `research/evidence/ev-policy.md` (verdicts on K1, K2, M1, M2, M3 and X1).
+
+**Verdicts:**
+- **Partly supported:** K2, M2 (political half only) and X1.
+- **Contested:** M3.
+- **No evidence:** K1 (one Turkish newspaper item), M1, M2's investor half and the centralised-versus-decentralised comparison.
+- **Foreign investment:** I found no direct evidence for the claim.
+- **Counter-evidence:** Dee and Jacob (US) find NCLB raised 4th-grade maths by 0.22 SD, and Jerrim finds only a modest accountability–stress correlation.
+
+**Gaps:**
+- Burgess 2013, Hanushek 2012, Ryan 2017, OECD 2018, the MEB LGS statement and the PISA/TALIS Turkey notes have no readable text.
+- The Campbell abstract has no quotable statement of the law.
+- Nothing is stored for FR, CN, KR, JP, NO or CH.
+- No row measures homework.
+
+### ev-west: success models=claude-sonnet-5-5 denied=1 $0.756
+The evidence file and the memo for `ev-west` are written, and all 40 rows pass `verify.py` (40/40). That is below your 35–55 target? No, it's inside it, but only just.
+
+**Files**
+- `research/evidence/ev-west.jsonl`
+- `research/evidence/ev-west.md`
+
+The memo ends with the country × indicator comparison table. Its verdicts cover T1–T3, T5, T7, P2/P5/P6, S1, S7, K1/K2, M2/M3. It names Finland, German-speaking Switzerland, England and Norway as the countries that break the author's pattern. England and Switzerland break it only partly.
+
+**Coverage**
+- **By country:** GB 15, US 4, CH 9, DE 2, FR 3, FI 3, NO 1, INT 2.
+- **Memo length:** I did not count the memo's words, so I can't confirm it is under 700 words.
+
+**Gaps**
+- **Norway:** I found no figures, only an abstract-only policy review.
+- **US:** no attrition rates, and the only vacancy-type figure is Pew's 70% "understaffed".
+- **Homework time:** I found no hours-per-week figures in any country.
+- **T2:** nothing in these sources measures the author's marking-minutes scenario.
+- **Student pressure:** the HBSC figure is regional, with no country split.
+- **Weak rows:** the Swiss "27%" is inferred from a target sentence, and the French slide gives no sample size.
+- **Skipped:** Pro Juventute (CH, student stress), where I couldn't pull a clean quote.
+- **Not checked:** the library entries I didn't open, so the memo covers only what I read.
+
+### ev-family: success models=claude-sonnet-5-5 denied=2 $0.908
+I wrote `research/evidence/ev-family.jsonl` and `ev-family.md`. All 46 evidence rows pass `verify.py` (46/46); I fixed one row that failed on a too-short quote. The verdict file is under 700 words.
+
+**Verdicts**
+- **P1:** no direct evidence.
+- **P2:** partly supported, but only in China. France has banned written homework since 1956.
+- **P3:** partly supported.
+- **P4:** partly supported. Effect sizes are small, and reverse causation is documented.
+- **P5:** weak support.
+- **P6:** no direct evidence, contested.
+
+**Gaps**
+- Metadata-only sources were not used.
+- I found no Korean, Japanese, Norwegian or Swiss parent-homework evidence.
+- I found no representative share of parents unable to help.
+- I found no explicit ministry text assigning daily checking to parents.
+- Shadow-education figures are missing.
+- Several rows are tagged INT because the sources do not name a country.
+
+The row count is 46, within the 30–50 you asked for.
+
+### ev-east: success models=claude-sonnet-5-5 denied=1 $0.859
+Files written:
+- `research/evidence/ev-east.jsonl`
+- `research/evidence/ev-east.md`
+
+The verifier reports 44/44 rows verified.
+
+Rows by country: JP 10, KR 13, CN 6, TR 12, SG 1, plus 2 official-statistics rows. The Chinese clause on parents checking or marking homework is quoted in the original. All five bodies are covered except ministry, which is thin.
+
+The memo ends with the country-by-indicator table and a list of six cases that break the author's pattern. I estimate it at about 700 words. I could not count it with the allowed tools, so it may run slightly over.
+
+Gaps:
+- Most Turkish, Korean and Japanese evidence is union polls or news (grades C and D).
+- No Chinese teacher hours or tutoring spend, no Turkish official statistics, and no marking-time data for KR or TR.
+- The Japanese TALIS grading-hours table was garbled, so I did not use it.
+- Singapore has one qualitative row.
+- Several library sources are abstract-only or metadata-only and could not be quoted.
+
+### ev-teacher: success models=claude-sonnet-5-5 denied=1 $0.919
+Files written:
+- `research/evidence/ev-teacher.jsonl`: 43 rows, all 43 pass `verify.py`.
+- `research/evidence/ev-teacher.md`: verdicts on T1–T7, kept under the 700-word cap.
+
+**13.9 h scenario:** contradicted as a typical figure.
+
+| Country, year | Observed marking time |
+|---|---|
+| GB 2019 | 6.0–6.3 h |
+| GB 2016 | 8.0 h secondary |
+| GB 2019, "far too much" group | 8.8 h |
+| JP 2022 | about 2–3 h a week (my arithmetic from MEXT daily minutes) |
+| FR TALIS 2024 | about 10% of working time |
+
+The 10 s per item has no source in the library.
+
+**Verdicts:** T1, T5, T6 and T7 are partly supported. T2 is a scenario, not an observation. T3 and T4 have no direct evidence. More marking or feedback improving learning is contested.
+
+**Gaps:**
+- TALIS 2024 marking hours are missing for the international average, KR, NO, CH, US and TR. The OECD executive summary and the TR note are metadata-only.
+- No Türkiye teacher marking or pay data was retrieved.
+- The Korea figures come from a press report.
+- No work-family effect sizes were found.
+
+### ev-learning: success models=claude-sonnet-5-5 denied=2 $1.031
+Both ev-learning files are written, and `verify.py` passes all 54 rows.
+
+- **Files:** `research/evidence/ev-learning.jsonl` (54 rows) and `research/evidence/ev-learning.md` (verdicts on S1–S7). I did not run a word count on the `.md`; it was written to the 700-word limit but may be slightly over.
+- **Verdicts:**
+  - S2: the timing claim is contradicted. A 38-class experiment found no immediate-versus-delayed effect (0.002).
+  - S5: contested as phrased. Dopamine evidence points to effort and willingness to wait, not a simple preference for immediate reward.
+  - S4 and S6: no evidence. No study measures the "teacher cannot check it all" calculation. Social-loafing research is only an analogue.
+  - S1, S3 and S7: partly supported.
+- **Gaps:**
+  - No AI-use data outside the US; the GB, RAND and OECD sources are metadata-only and the DEC survey is gated.
+  - No CN, KR, JP, FR, NO, CH or TR data on any S item.
+  - Fan 2017, Núñez 2015 and the Grund critique are unusable.
+  - Detector error rates were not extracted.
+  - The Bastani study's country is not stated in the abstract.
+
+phase list-price cost $5.38

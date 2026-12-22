@@ -1,0 +1,25 @@
+month 1/24 corpus=923
+month 2/24 corpus=1789
+month 3/24 corpus=2544
+month 4/24 corpus=3243
+month 5/24 corpus=4060
+month 6/24 corpus=4877
+month 7/24 corpus=5672
+month 8/24 corpus=6383
+month 9/24 corpus=7080
+month 10/24 corpus=7804
+month 11/24 corpus=8515
+month 12/24 corpus=9267
+month 13/24 corpus=10028
+month 14/24 corpus=10750
+month 15/24 corpus=11410
+month 16/24 corpus=12075
+month 17/24 corpus=12798
+month 18/24 corpus=13560
+month 19/24 corpus=14340
+month 20/24 corpus=15129
+month 21/24 corpus=15928
+month 22/24 corpus=16699
+month 23/24 corpus=17465
+month 24/24 corpus=18093
+total 18695 status codes {'200': 1233}

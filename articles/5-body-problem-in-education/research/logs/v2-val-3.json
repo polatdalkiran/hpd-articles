@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 133622,
+ "stop_reason": "end_turn",
+ "session_id": "f52956b8-ebad-4fc2-aa2d-f12d4ff83579",
+ "total_cost_usd": 0.5280383000000001,
+ "usage": {
+  "input_tokens": 32,
+  "cache_creation_input_tokens": 67851,
+  "cache_read_input_tokens": 604403,
+  "output_tokens": 19613,
+  "output_tokens_details": {
+   "thinking_tokens": 3160
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 67851,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 499,
+    "cache_read_input_tokens": 63780,
+    "cache_creation_input_tokens": 10588,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 10588
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 32,
+   "outputTokens": 19613,
+   "cacheReadInputTokens": 604403,
+   "cacheCreationInputTokens": 67851,
+   "webSearchRequests": 0,
+   "costUSD": 0.5280383000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3160,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 67851,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_014nrmjcAFNvNFrFmAZftyvt",
+   "tool_input": {
+    "command": "ls resources/library research/sources research/reviews"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 34,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote the report to `research/reviews/v2-validation-3.md`. The v2 draft was not edited. I did not run `verify.py`.\n\nI did not check every reference, and the counts in the report were not recounted:\n- **Counts:** 35 claim rows and 78 references. The claim verdicts are CONFIRMED 3, SCENARIO 5, PARTLY 7, NOT FOUND 9, CONTRADICTED 2 and MISLEADING 9. About 26 references were found and 52 were not.\n- **Weakest claims:**\n  - The r = 0.886 claim has no support. The only matching library source, Zhang et al. 2024 (abstract only), says parental involvement reduced anxiety.\n  - The Swiss figures conflict with the Swiss meta-analysis, which gives 18% overall burnout and 4% clinical burnout for Swiss workers in general.\n  - The Singapore, India, Iran, Brazil, Germany and UK figures, and the 3.5 billion population, have no source.\n  - Korea's 57% is confirmed, but the paired \"OECD 42%\" is a different Korean figure.\n- **Wording:** \"Doğrulamaktadır\" and \"kanıtlamaktadır\" turn descriptive cases and model output into proof. Each non-confirmed row has a Turkish replacement.\n- **References:** I did not check them against the sources the claims depend on. Several are malformed, including PMC11491404, EI-IE, FCPE and the Swiss article number.",
+ "ttft_ms": 1807,
+ "type": "result",
+ "duration_ms": 144312,
+ "uuid": "aeb01443-a2c9-4ac0-b369-e7aa576b2b33",
+ "ttft_stream_ms": 1179,
+ "time_to_request_ms": 494,
+ "first_content_frame_ms": 1179,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.744Z"
+}

@@ -1,0 +1,34 @@
+### style-1: done models=claude-sonnet-5-5 denied=0 $0.086
+I line-edited sections 00 to 04 in place. The prose was already close to the Voice rules, so I made only three small edits and left the other files alone.
+
+- **`02-methods.md`:** "The flow is as follows" now reads "The counts run as follows".
+- **`03-coupling-model.md`:** the "hinge" sentence now reads "The next three sections lean on this step."
+- **`04-teacher.md`:** "This is the result that matters most here" became a plainer sentence that points to the next part. The wording of the same-sentence tail also changed slightly.
+
+I did not touch any number, `[@id]`, table, equation, figure path, verdict or hedge. I ran `verify.py style en` before and after, and it reported 0 tics both times. I did not run the citations or numbers checks.
+
+One thing for you to look at: `04-teacher.md` says T2 is "untested" and then "also" labels it contested. That is a verdict question, so I left it.
+
+### style-2: done models=claude-sonnet-5-5 denied=0 $0.083
+I made light edits to sections 05, 07 and 08 and left 06 unchanged. The prose was already clean, so I changed little. `verify.py style en` reported 0 tics both before and after.
+
+- **05-student.md:** I tightened the opening of the first paragraph's last sentence ("That evening pictures what the author's S1 and S3 describe…").
+- **07-school-ministry.md:** I added a missing paragraph break before the M3 paragraph. I also reworded its opening sentence to "is a question the evidence answers both ways".
+- **08-countries.md:** I replaced "Three patterns emerge, and each is a reading of the table by us." with "We read three patterns in the table. They are our interpretation, not findings of the sources."
+- **06-parent.md:** No changes.
+
+I did not change any number, citation, table value, verdict or hedge. I did not run the `citations` or `numbers` checks.
+
+### style-3: done models=claude-sonnet-5-5 denied=0 $0.105
+I line-edited sections 09–15 and made only two small edits. These files were already close to the voice rules, and the style check reported 0 tics before and after.
+
+- **`09-complaints.md`:** The opening paragraph referred to "the first" and "the second" before naming either. I reordered it so the two ways of counting come first, followed by the sample-size note.
+- **`13-limitations-ethics.md`:** I cut a clumsy sentence that said the gaps are not treated as findings anywhere else. I also tightened the caution about press and union figures. Nothing was lost.
+- **No changes:** `10`, `11`, `12`, `14` and `15` are unchanged. In `10`, I tried rewording a parenthetical about the TALIS marking-stress share and reverted it, because my rewrite changed its meaning.
+
+No numbers, citations, verdicts or hedges changed. I did not run the citations or numbers checks, only `style`.
+
+**Flag for the author:** The parenthetical in section 10 calls the Japan 36.6% figure "the same figure as the TALIS marking-stress share". Table 5 gives TALIS marking stress as 40.3%, so the two don't match. I left it for you to check against the sources.
+
+phase list-price cost $0.27; unfinished 0
+exit=0

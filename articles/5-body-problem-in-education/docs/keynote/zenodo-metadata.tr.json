@@ -1,0 +1,446 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "presentation"
+    },
+    "title": "Eğitim Endüstrisinde Beş Cisim Problemi: Ödev ve Ölçme-Değerlendirme Talepleri Ülkelerin Millî Eğitiminden Sorumlu Kurumları, Okul, Öğretmen, Veli ve Öğrenci Arasında Nasıl Taşınır? — Keynote Sunum Dosyası ve Konuşmacı Notları",
+    "publication_date": "2026-12-22",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "family_name": "DALKIRAN",
+          "given_name": "H.Polat",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0003-6925-4893"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "NONE"
+          }
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      }
+    ],
+    "description": "<p><strong>Derivative Deliverable (stage-architect):</strong> Keynote Sunum Dosyası ve Konuşmacı Notları derived from the source scholarly article <em>Eğitim Endüstrisinde Beş Cisim Problemi: Ödev ve Ölçme-Değerlendirme Talepleri Ülkelerin Millî Eğitiminden Sorumlu Kurumları, Okul, Öğretmen, Veli ve Öğrenci Arasında Nasıl Taşınır?</em>.</p>\n<p><strong>Primary Source Article &amp; Zenodo Record:</strong> PENDING: Zenodo DOI URL | Repository: https://github.com/polatdalkiran/hpd-articles/</p>\n<p><strong>AI Assistance Disclosure:</strong> Prepared under explicit authorial direction using the repo-wide <code>stage-architect</code> specialist workflow; all claims, metrics, and citations remain grounded strictly in the English source article.</p>\n<p><strong>Özet:</strong><br>Ödev veya sınav vermek dakikalar sürerken her yanıtı dikkatle incelemek saatler alır. Yazarın beş cisim yaklaşımında bu dengesiz doğrulama maliyeti ülkelerin millî eğitiminden sorumlu kurumları (bakanlıklar, federal ya da eyalet daireleri ve ulusal eğitim otoriteleri), Okul, Öğretmen, Veli ve Öğrenci arasında dolaşır. Yazarın 26 önermesinin hiçbiri evrensel olarak deneyimlenmiş ya da kanıtlanmış değildir; her biri yalnızca yazarın kendi yaşam döngüsündeki gözlemlerden, başlangıçta Türkiye özelinde çıkarılmıştır ve diğer ülkelerdeki yansımaları inceleyip kültürel ile bölgesel yeni çalışmaları tetiklemeyi hedefler. Yalnızca tanı koymayı amaçlayan bu çalışma, politika, öğretim veya yazılım çözümü önermeksizin o 26 önermeyi sınar. Çalışma, yapılandırılmış hızlı kapsam incelemesini (275 kaynak, 320 birebir doğrulanmış kanıt kaydı), kontrol süresi sınırları ile stratejik sınıf davranışına yönelik biçimsel bir modeli, ulusal okul göstergelerini ve sekiz dilde 18.695 kamuya açık gönderiden oluşan model kodlamalı bir örneklemi (2.328 kodlanmış; 723 şikâyet; 419 çift kodlanmış) bir araya getirir. Yayımlanmış kanıtlar öğretmen notlama saatleri (OECD TALIS 2024 ortalaması haftada 4,6 saat; yazarın aritmetik senaryosunda 13,9 saat), notlama stresi, öğrencilerin geciken notlar yerine anlık ödüllere ve üretken yapay zekâ kestirmelerine yönelmesi, evdeki ödev tartışmaları ve okul sınav baskısı gibi ikili aktörler arası yük aktarımlarını kısmen destekler. Buna karşılık tüm beş grubun birlikte kararsız bir sistem sarmalı oluşturup oluşturmadığı, gruplar arası etkileşimler nadiren birlikte ölçüldüğü için ampirik olarak sınanmamış kalmaktadır. Okuma yöntemi: okuyucuların uzun metin ve formülleri sırayla okumak yerine önce Bölüm 14&#x27;e (Sonuç ve Gelecek Araştırmalar Gündemi) göz atmaları, ardından orta bölümleri (Bölüm 2–13) incelemeleri önerilir.</p>\n<hr><p><strong>Yazar Beyanı ve Yayın Bildirimleri</strong></p><p><strong>Katkıda Bulunanlar:</strong><br>H.P. Dalkıran — Tek Yazar (kavramsal mimari, beş cisim problemi çerçevesi, 26 önerme, araştırma protokolü, kuramsal sentez ve tam bilimsel sorumluluk) · Yapay Zekâ Araştırma Asistanları (Antigravity / Claude; yazar olmayan hesaplamalı araçlar) — sürekli insan yazar gözetimi altında çoklu arşiv literatür taraması, belge dizinleme, birebir alıntı doğrulama betikleri, model kodlamalı sosyal derlem sınıflandırması, tekrarlanabilir şekil üretimi, sade dil insan-inceleme devralması ve editoryal taslak desteği<br><br><strong>Lisans:</strong><br>Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0) — Yazara ve özgün çalışmaya uygun atıf verilmesi koşuluyla her ortam veya biçimde kopyalanması, paylaşılması ve uyarlanması serbesttir (https://creativecommons.org/licenses/by/4.0/).<br><br><strong>Gizlilik Politikası:</strong><br>Açık erişimli bilimsel önbaskı. Kişisel veya insan denek verisi toplanmamıştır; analiz edilen kamuya açık sosyal medya derlemi gönderileri kişisel tanımlayıcılardan arındırılmış, hesap başına sınırlandırılmış ve yeniden dağıtılmamaktadır.<br><br><strong>Yapay Zekâ Bildirimi:</strong><br>Henüz resmi hakem değerlendirmesinden geçmemiş açık erişimli önbaskıdır. Sürekli insan gözetimi altında, yazar statüsü taşımayan yapay zekâ araçlarının şeffaf teknik, analitik ve editoryal desteğiyle hazırlanmıştır. Tüm özgün kavramlar, biçimsel tanımlar, kuramsal çerçeveler ve analitik sonuçlar bütünüyle yazara aittir. Yapay zekâ araçları hata veya eksiklik üretebileceğinden tüm iddialar, atıflar ve ampirik verilerin nihai sorumluluğu yalnızca yazardadır.<br><br><strong>Katkı Daveti:</strong><br>Bilimsel eleştiri ve tekrarlama için açık çağrı: eğitim politikaları ve karmaşık sistemler alanındaki araştırmacılar, bağımsız akademisyenler, yöntem bilimciler ve alan uygulayıcıları kanıt izini denetlemeye, kuramsal iddiaları sınamaya veya GitHub deposu (https://github.com/polatdalkiran/hpd-articles/) ya da polatdalkiran@gmail.com üzerinden bağımsız ampirik tekrar çalışmaları yürütmeye davetlidir.<br><br><strong>Finansman:</strong><br>Bağımsız, öz kaynaklarla yürütülen araştırma; bu çalışmanın tasarımı, yürütülmesi veya yayımı için dış hibe, kurumsal destek veya ticari finansman alınmamıştır.<br><br><strong>Çıkar Çatışması:</strong><br>Yazar (H.P. Dalkıran), öğrencilerin üstbiliş ve ödev iş akışlarına odaklanan UnTrap adlı eğitim yazılımı uygulamasını geliştirmektedir; ödev kontrolü ve ölçme-değerlendirme yükünü inceleyen bu çalışmada bu durum somut bir çıkar çatışması olarak beyan edilmektedir. Herhangi bir yazılım, pedagojik veya politika çözümü önermeyen katı yalnızca-tanı (diagnosis-only) araştırma tasarımı yanlılık riskini azaltmaktadır.<br><br><strong>Veri Deposu:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education). Kaynak manifestleri (research/sources/), birebir alıntı doğrulamalı kanıt kayıtları (research/evidence/), araştırma protokolü (research/5-body-problem-in-education/protocol.md), hasmane inceleme ve sentez kayıtları (research/reviews/, research/brainstorm/), tekrarlanabilir vektör şekiller (docs/figures/*.svg) ve eşlikçi belgeler (docs/) herkese açık depoda arşivlenmektedir. resources/library/ altındaki üçüncü taraf telifli tam metin belgeler ve ham sosyal medya gönderileri yeniden dağıtılmamaktadır.<br><br><strong>Yazar İnceleme Durumu:</strong><br>Eğitim Endüstrisinde Beş Cisim Problemi: Ödev ve Ölçme-Değerlendirme Talepleri Ülkelerin Millî Eğitiminden Sorumlu Kurumları, Okul, Öğretmen, Veli ve Öğrenci Arasında Nasıl Taşınır? (5-body-problem-in-education, 2.3.0-onbaski) — Birebir alıntı doğrulamalı kanıt kayıtları, matematiksel model denetimleri, hasmane şüphecilik, iç hakem incelemesi ve sade halk dili, giriş öncesi tanımlar sözlüğü, doğrudan birincil kaynak atıfları ile halüsinasyon önleyici tedbirleri kapsayan derin muhakemeli human-reviewer devralma denetimi aşamalarından geçirilerek son haline getirilmiştir. Tüm özgün kavram tanımları, beş cisim çerçevesi, 26 önerme ve analitik sonuçlar yalnızca yazara aittir; her alıntı, atıf ve ampirik verinin nihai doğrulama sorumluluğu yazardadır.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "languages": [
+      {
+        "id": "tur"
+      }
+    ],
+    "version": "2.3.0-onbaski",
+    "publisher": "Zenodo",
+    "subjects": [
+      {
+        "subject": "beş cisim problemi"
+      },
+      {
+        "subject": "ev ödevi"
+      },
+      {
+        "subject": "ölçme-değerlendirme yükü"
+      },
+      {
+        "subject": "öğretmen iş yükü"
+      },
+      {
+        "subject": "veli katılımı"
+      },
+      {
+        "subject": "okul hesap verebilirliği"
+      },
+      {
+        "subject": "denetim oyunu"
+      },
+      {
+        "subject": "üretken yapay zekâ"
+      },
+      {
+        "subject": "karmaşık sistemler"
+      },
+      {
+        "subject": "karşılaştırmalı eğitim"
+      },
+      {
+        "subject": "stage-architect"
+      },
+      {
+        "subject": "keynote"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/polatdalkiran/hpd-articles/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "references": [
+      {
+        "reference": "HPD Articles Repository: https://github.com/polatdalkiran/hpd-articles/"
+      }
+    ]
+  },
+  "custom_fields": {}
+}

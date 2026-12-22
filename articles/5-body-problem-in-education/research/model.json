@@ -1,0 +1,214 @@
+{
+ "assumptions": {
+  "classes": 5,
+  "pupils": 20,
+  "lesson_minutes": 40,
+  "lessons": 8
+ },
+ "cases": [
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 5,
+   "items_per_day": 400,
+   "minutes": 33.3,
+   "share_8_lessons_pct": 10.4,
+   "share_5_lessons_pct": 16.7,
+   "hours_per_week": 2.8,
+   "hours_per_year_180_days": 100
+  },
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 10,
+   "items_per_day": 400,
+   "minutes": 66.7,
+   "share_8_lessons_pct": 20.8,
+   "share_5_lessons_pct": 33.3,
+   "hours_per_week": 5.6,
+   "hours_per_year_180_days": 200
+  },
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 20,
+   "items_per_day": 400,
+   "minutes": 133.3,
+   "share_8_lessons_pct": 41.7,
+   "share_5_lessons_pct": 66.7,
+   "hours_per_week": 11.1,
+   "hours_per_year_180_days": 400
+  },
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 30,
+   "items_per_day": 400,
+   "minutes": 200.0,
+   "share_8_lessons_pct": 62.5,
+   "share_5_lessons_pct": 100.0,
+   "hours_per_week": 16.7,
+   "hours_per_year_180_days": 600
+  },
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 60,
+   "items_per_day": 400,
+   "minutes": 400.0,
+   "share_8_lessons_pct": 125.0,
+   "share_5_lessons_pct": 200.0,
+   "hours_per_week": 33.3,
+   "hours_per_year_180_days": 1200
+  },
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 120,
+   "items_per_day": 400,
+   "minutes": 800.0,
+   "share_8_lessons_pct": 250.0,
+   "share_5_lessons_pct": 400.0,
+   "hours_per_week": 66.7,
+   "hours_per_year_180_days": 2400
+  },
+  {
+   "kind": "written",
+   "items": 4,
+   "seconds_per_item": 180,
+   "items_per_day": 400,
+   "minutes": 1200.0,
+   "share_8_lessons_pct": 375.0,
+   "share_5_lessons_pct": 600.0,
+   "hours_per_week": 100.0,
+   "hours_per_year_180_days": 3600
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 5,
+   "items_per_day": 1000,
+   "minutes": 83.3,
+   "share_8_lessons_pct": 26.0,
+   "share_5_lessons_pct": 41.7,
+   "hours_per_week": 6.9,
+   "hours_per_year_180_days": 250
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 10,
+   "items_per_day": 1000,
+   "minutes": 166.7,
+   "share_8_lessons_pct": 52.1,
+   "share_5_lessons_pct": 83.3,
+   "hours_per_week": 13.9,
+   "hours_per_year_180_days": 500
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 20,
+   "items_per_day": 1000,
+   "minutes": 333.3,
+   "share_8_lessons_pct": 104.2,
+   "share_5_lessons_pct": 166.7,
+   "hours_per_week": 27.8,
+   "hours_per_year_180_days": 1000
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 30,
+   "items_per_day": 1000,
+   "minutes": 500.0,
+   "share_8_lessons_pct": 156.2,
+   "share_5_lessons_pct": 250.0,
+   "hours_per_week": 41.7,
+   "hours_per_year_180_days": 1500
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 60,
+   "items_per_day": 1000,
+   "minutes": 1000.0,
+   "share_8_lessons_pct": 312.5,
+   "share_5_lessons_pct": 500.0,
+   "hours_per_week": 83.3,
+   "hours_per_year_180_days": 3000
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 120,
+   "items_per_day": 1000,
+   "minutes": 2000.0,
+   "share_8_lessons_pct": 625.0,
+   "share_5_lessons_pct": 1000.0,
+   "hours_per_week": 166.7,
+   "hours_per_year_180_days": 6000
+  },
+  {
+   "kind": "test",
+   "items": 10,
+   "seconds_per_item": 180,
+   "items_per_day": 1000,
+   "minutes": 3000.0,
+   "share_8_lessons_pct": 937.5,
+   "share_5_lessons_pct": 1500.0,
+   "hours_per_week": 250.0,
+   "hours_per_year_180_days": 9000
+  }
+ ],
+ "budgets": [
+  {
+   "marking_hours_per_week": 2,
+   "seconds_per_pupil_per_day": 14.4,
+   "seconds_per_test_item": 1.44,
+   "seconds_per_written_item": 3.6
+  },
+  {
+   "marking_hours_per_week": 3,
+   "seconds_per_pupil_per_day": 21.6,
+   "seconds_per_test_item": 2.16,
+   "seconds_per_written_item": 5.4
+  },
+  {
+   "marking_hours_per_week": 4,
+   "seconds_per_pupil_per_day": 28.8,
+   "seconds_per_test_item": 2.88,
+   "seconds_per_written_item": 7.2
+  },
+  {
+   "marking_hours_per_week": 4.5,
+   "seconds_per_pupil_per_day": 32.4,
+   "seconds_per_test_item": 3.24,
+   "seconds_per_written_item": 8.1
+  },
+  {
+   "marking_hours_per_week": 5,
+   "seconds_per_pupil_per_day": 36.0,
+   "seconds_per_test_item": 3.6,
+   "seconds_per_written_item": 9.0
+  },
+  {
+   "marking_hours_per_week": 6,
+   "seconds_per_pupil_per_day": 43.2,
+   "seconds_per_test_item": 4.32,
+   "seconds_per_written_item": 10.8
+  },
+  {
+   "marking_hours_per_week": 8,
+   "seconds_per_pupil_per_day": 57.6,
+   "seconds_per_test_item": 5.76,
+   "seconds_per_written_item": 14.4
+  },
+  {
+   "marking_hours_per_week": 10,
+   "seconds_per_pupil_per_day": 72.0,
+   "seconds_per_test_item": 7.2,
+   "seconds_per_written_item": 18.0
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+[
+ {
+  "id": "madigan-2021-burnout-outcomes",
+  "title": "Does teacher burnout affect students? A systematic review of its association with academic achievement and student-reported outcomes",
+  "doi": "10.1016/j.ijer.2020.101714",
+  "url": "https://doi.org/10.1016/j.ijer.2020.101714",
+  "year": 2021,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "nguyen-2020-attrition",
+  "title": "The correlates of teacher attrition and retention: An updated meta-analysis of the literature",
+  "doi": "10.1016/j.edurev.2020.100355",
+  "url": "https://doi.org/10.1016/j.edurev.2020.100355",
+  "year": 2020,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "jerrim-2021-workload-wellbeing",
+  "title": "When is high workload bad for teacher wellbeing? Accounting for the non-linear contribution of specific teaching tasks",
+  "doi": "10.1016/j.tate.2021.103395",
+  "url": "https://doi.org/10.1016/j.tate.2021.103395",
+  "year": 2021,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "madigan-2021-intentions-quit",
+  "title": "Towards an understanding of teacher attrition: A meta-analysis of burnout, job satisfaction, and teachers' intentions to quit",
+  "doi": "10.1016/j.tate.2021.103425",
+  "url": "https://doi.org/10.1016/j.tate.2021.103425",
+  "year": 2021,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "oecd-2025-talis-2024-executive-summary",
+  "title": "Results from TALIS 2024: Executive summary",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2025,
+  "venue": "OECD Publishing",
+  "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/executive-summary_87201a9d.html",
+  "countries": [
+   "INT"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1",
+   "T7"
+  ]
+ },
+ {
+  "id": "oecd-2025-talis-2024-turkiye-country-note",
+  "title": "Results from TALIS 2024: Country note, Türkiye",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2025,
+  "venue": "OECD Publishing",
+  "url": "https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/turkiye_754c2c1a-en.html",
+  "countries": [
+   "TR"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1",
+   "T2"
+  ]
+ },
+ {
+  "id": "dfe-2024-working-lives-teachers-leaders-wave2-main",
+  "title": "Working lives of teachers and leaders - wave 2 - main research report",
+  "authors": [
+   "Department for Education"
+  ],
+  "year": 2024,
+  "venue": "GOV.UK, Department for Education",
+  "url": "https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-2",
+  "pdf_url": "https://assets.publishing.service.gov.uk/media/66e2d57c718edd8177131646/Working_lives_of_teachers_and_leaders_-_wave_2_-_main_research_report.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T5",
+   "T7"
+  ]
+ },
+ {
+  "id": "dfe-2025-working-lives-teachers-leaders-wave3",
+  "title": "Working lives of teachers and leaders wave 3 research report",
+  "authors": [
+   "Department for Education"
+  ],
+  "year": 2025,
+  "venue": "GOV.UK, Department for Education",
+  "url": "https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-3-workload-report",
+  "pdf_url": "https://assets.publishing.service.gov.uk/media/6989d70c85bc7d6ba0fbc7d7/Working_lives_of_teachers_wave_3_research_report.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T5"
+  ]
+ },
+ {
+  "id": "dfe-2025-working-lives-teachers-leaders-qualitative-workload",
+  "title": "Working lives of teachers and leaders: qualitative insight into teacher and leader workload",
+  "authors": [
+   "Department for Education"
+  ],
+  "year": 2025,
+  "venue": "Digital Education Resource Archive (DERA), RR1526",
+  "url": "https://dera.ioe.ac.uk/id/eprint/41322/",
+  "pdf_url": "https://dera.ioe.ac.uk/id/eprint/41322/1/Working_lives_of_teachers_and_leaders_-_qualitative_insight_into_teacher_and_leader_workload.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1",
+   "T3",
+   "T5"
+  ]
+ },
+ {
+  "id": "dfe-2019-teacher-workload-survey",
+  "title": "Teacher workload survey 2019 report",
+  "authors": [
+   "NFER"
+  ],
+  "year": 2019,
+  "venue": "Department for Education, Research and analysis",
+  "url": "https://gov.uk/government/publications/teacher-workload-survey-2019",
+  "pdf_url": "https://dera.ioe.ac.uk//34332/1/Teacher_workload_survey_2019_report.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T2"
+  ]
+ },
+ {
+  "id": "dfe-2016-teacher-workload-survey-brief",
+  "title": "Teacher workload survey 2016",
+  "authors": [
+   "Department for Education"
+  ],
+  "year": 2017,
+  "venue": "Digital Education Resource Archive (DERA), research brief",
+  "url": "http://dera.ioe.ac.uk/28434/",
+  "pdf_url": "http://dera.ioe.ac.uk/28434/2/TWS-2016_FINAL_Research_brief_Feb_2017.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T2"
+  ]
+ },
+ {
+  "id": "rand-2021-state-american-teacher-data-note",
+  "title": "To Make Teaching Sustainable, Help Teachers Balance Work and Personal Demands",
+  "authors": [
+   "RAND Corporation"
+  ],
+  "year": 2025,
+  "venue": "RAND Corporation, RR-A1108-16 (data note)",
+  "url": "https://www.rand.org/pubs/research_reports/RRA1108-20.html",
+  "pdf_url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA1100/RRA1108-16/RAND_RRA1108-16.pdf",
+  "countries": [
+   "US"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T5",
+   "T7"
+  ]
+ },
+ {
+  "id": "pew-2024-whats-it-like-teacher-america",
+  "title": "What's It Like To Be a Teacher in America Today?",
+  "authors": [
+   "Pew Research Center"
+  ],
+  "year": 2024,
+  "venue": "Pew Research Center, Social Trends",
+  "url": "https://www.pewresearch.org/social-trends/2024/04/04/whats-it-like-to-be-a-teacher-in-america-today/",
+  "pdf_url": "https://www.pewresearch.org/social-trends/wp-content/uploads/sites/3/2024/04/ST_24.04.04_teacher-survey_report.pdf",
+  "countries": [
+   "US"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T5",
+   "P2"
+  ]
+ },
+ {
+  "id": "jerrim-2021-high-workload-teacher-wellbeing",
+  "title": "When is high workload bad for teacher wellbeing?",
+  "authors": [
+   "Jerrim, John",
+   "Sims, Sam"
+  ],
+  "year": 2021,
+  "venue": "Teaching and Teacher Education",
+  "url": "https://discovery.ucl.ac.uk/id/eprint/10130990",
+  "pdf_url": "https://discovery.ucl.ac.uk/10130990/1/Jerrim_Main_Body_Revised_SS.pdf",
+  "countries": [
+   "GB",
+   "AU",
+   "CA",
+   "NZ",
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "T1",
+   "T5",
+   "T6"
+  ]
+ },
+ {
+  "id": "review-2026-teacher-burnout-student-outcomes-meta",
+  "title": "The Relationship Between Teachers' Burnout, Teacher-Student Interactions, Students' Outcomes, Turnover Intentions, and Absenteeism: A Meta-Analysis",
+  "authors": [],
+  "year": 2026,
+  "venue": "Review of Educational Research",
+  "url": "https://journals.sagepub.com/doi/full/10.3102/00346543261455273",
+  "doi": "10.3102/00346543261455273",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "springer-2024-teacher-wellbeing-meta",
+  "title": "Teacher wellbeing meta-analysis (Educational Psychology Review, 173 eligible studies, N = 89,876)",
+  "authors": [],
+  "year": 2024,
+  "venue": "Educational Psychology Review",
+  "url": "https://link.springer.com/10.1007/s10648-024-09886-x",
+  "doi": "10.1007/s10648-024-09886-x",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "T5",
+   "T6"
+  ]
+ },
+ {
+  "id": "review-2026-components-implications-teacher-workload",
+  "title": "The components and implications of teacher workload: a review",
+  "authors": [],
+  "year": 2026,
+  "venue": "Educational Review",
+  "url": "https://doi.org/10.1080/00131881.2026.2629284",
+  "doi": "10.1080/00131881.2026.2629284",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "T1",
+   "T3",
+   "T4"
+  ]
+ },
+ {
+  "id": "japan-2021-student-teacher-ratio-working-hours",
+  "title": "Association between student-teacher ratio and teachers' working hours and workload stress: evidence from a nationwide survey in Japan",
+  "authors": [],
+  "year": 2021,
+  "venue": "BMC Public Health",
+  "url": "https://doi.org/10.1186/s12889-021-11677-w",
+  "doi": "10.1186/s12889-021-11677-w",
+  "countries": [
+   "JP"
+  ],
+  "type": "study",
+  "propositions": [
+   "T2",
+   "T3"
+  ]
+ },
+ {
+  "id": "mext-2024-teacher-working-hours-survey-jp",
+  "title": "Ministry of Education (MEXT) budget material, teacher working-hours survey (2024-04-04)",
+  "authors": [
+   "Ministry of Education, Culture, Sports, Science and Technology (MEXT)"
+  ],
+  "year": 2024,
+  "venue": "MEXT (Japanese)",
+  "url": "https://www.mext.go.jp/content/20240404-mxt_zaimu01-100003067-1.pdf",
+  "pdf_url": "https://www.mext.go.jp/content/20240404-mxt_zaimu01-100003067-1.pdf",
+  "countries": [
+   "JP"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T2",
+   "T3"
+  ]
+ },
+ {
+  "id": "wheeler-2023-flash-marking-intervention",
+  "title": "Can a code-based approach to marking and feedback reduce teachers' workload? An evaluation of the FLASH marking intervention",
+  "authors": [],
+  "year": 2023,
+  "venue": "Oxford Review of Education",
+  "url": "https://doi.org/10.1080/03054985.2023.2258779",
+  "doi": "10.1080/03054985.2023.2258779",
+  "countries": [
+   "GB"
+  ],
+  "type": "study",
+  "propositions": [
+   "T2",
+   "T6"
+  ]
+ },
+ {
+  "id": "reducing-workload-deskilling-core-work-2023",
+  "title": "Reducing teachers' workload or deskilling 'core' work? Analysis of a policy response to teacher workload demands",
+  "authors": [],
+  "year": 2023,
+  "venue": "Oxford Review of Education",
+  "url": "https://doi.org/10.1080/01596306.2023.2271856",
+  "doi": "10.1080/01596306.2023.2271856",
+  "countries": [
+   "GB"
+  ],
+  "type": "study",
+  "propositions": [
+   "T1",
+   "T3"
+  ]
+ },
+ {
+  "id": "israel-switzerland-2021-work-family-conflict-teachers",
+  "title": "Work-family conflict and facilitation among teachers in Israel and Switzerland",
+  "authors": [],
+  "year": 2021,
+  "venue": "European Journal of Psychology of Education",
+  "url": "https://doi.org/10.1007/s10212-021-00562-0",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10212-021-00562-0.pdf",
+  "doi": "10.1007/s10212-021-00562-0",
+  "countries": [
+   "IL",
+   "CH"
+  ],
+  "type": "study",
+  "propositions": [
+   "T5"
+  ]
+ },
+ {
+  "id": "frontiers-2019-teacher-eriq-psychometrics",
+  "title": "Psychometric Properties of the Effort-Reward Imbalance Questionnaire for Teachers (Teacher ERIQ)",
+  "authors": [],
+  "year": 2019,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2019.02047",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02047/pdf",
+  "doi": "10.3389/fpsyg.2019.02047",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "T7"
+  ]
+ },
+ {
+  "id": "turkiye-2018-teacher-burnout-meta",
+  "title": "The examination of teacher burnout in Turkey: A meta-analysis",
+  "authors": [],
+  "year": 2018,
+  "venue": "Turkish Journal of Education",
+  "url": "https://doi.org/10.19128/turje.348273",
+  "doi": "10.19128/turje.348273",
+  "countries": [
+   "TR"
+  ],
+  "type": "meta",
+  "propositions": [
+   "T6"
+  ]
+ },
+ {
+  "id": "ntv-turkiye-teacher-union-survey-debt",
+  "title": "Öğretmenler mutsuz ve borçlu çıktı",
+  "authors": [],
+  "year": 2024,
+  "venue": "NTV (media report on Türk Eğitim-Sen survey of 6,703 teachers)",
+  "url": "https://www.ntv.com.tr/egitim/ogretmenler-mutsuz-ve-borclu-cikti,eYc5HqIVY0KuTKI2MuH8zw",
+  "countries": [
+   "TR"
+  ],
+  "type": "news",
+  "propositions": [
+   "T7"
+  ]
+ },
+ {
+  "id": "oecd-2025-talis-korea",
+  "title": "Results from TALIS 2024 - Country notes: Korea",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2025,
+  "url": "https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/korea_3d2c0051-en.html",
+  "countries": [
+   "KR"
+  ],
+  "type": "stats"
+ },
+ {
+  "id": "oecd-2025-talis-japan",
+  "title": "Results from TALIS 2024 - Country notes: Japan",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2025,
+  "url": "https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/japan_b48b1dd7-en.html",
+  "countries": [
+   "JP"
+  ],
+  "type": "stats"
+ }
+]

@@ -1,0 +1,287 @@
+[
+ {
+  "id": "mellon-2017-representative",
+  "title": "Twitter and Facebook are not representative of the general population: Political attitudes and demographics of British social media users",
+  "doi": "10.1177/2053168017720008",
+  "url": "https://doi.org/10.1177/2053168017720008",
+  "year": 2017,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "olteanu-2019-social-data",
+  "title": "Social Data: Biases, Methodological Pitfalls, and Ethical Boundaries",
+  "doi": "10.3389/fdata.2019.00013",
+  "url": "https://doi.org/10.3389/fdata.2019.00013",
+  "year": 2019,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "bps-2021-ethics-internet-research",
+  "title": "Ethics guidelines for internet-mediated research",
+  "authors": [
+   "British Psychological Society"
+  ],
+  "year": 2021,
+  "venue": "British Psychological Society (report REP155)",
+  "url": "https://doi.org/10.53841/bpsrep.2021.rep155.5",
+  "doi": "10.53841/bpsrep.2021.rep155.5",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": []
+ },
+ {
+  "id": "jmir-2025-llm-thematic-summarization",
+  "title": "Large Language Models for Thematic Summarization in Qualitative Health Care Research: Comparative Analysis of Model and Human Performance",
+  "authors": [],
+  "year": 2025,
+  "venue": "JMIR AI",
+  "url": "https://doi.org/10.2196/64447",
+  "pdf_url": "https://ai.jmir.org/2025/1/e64447/PDF",
+  "doi": "10.2196/64447",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": []
+ },
+ {
+  "id": "li-2023-llm-in-the-loop-thematic",
+  "title": "LLM-in-the-loop: Leveraging Large Language Model for Thematic Analysis",
+  "authors": [],
+  "year": 2023,
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+  "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.669",
+  "pdf_url": "https://aclanthology.org/2023.findings-emnlp.669.pdf",
+  "doi": "10.18653/v1/2023.findings-emnlp.669",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": []
+ },
+ {
+  "id": "frontiers-2020-teacher-emotions-forums",
+  "title": "Understanding the Complexity of Teacher Emotions From Online Forums: A Computational Text Analysis Approach",
+  "authors": [],
+  "year": 2020,
+  "venue": "Frontiers in Psychology",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7290013/",
+  "doi": "10.3389/fpsyg.2020.00921",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "T1"
+  ]
+ },
+ {
+  "id": "sci-rep-2025-after-hours-social-media-burnout",
+  "title": "Exploring the relationship between after-hours work-related social media use and teacher job burnout",
+  "authors": [],
+  "year": 2025,
+  "venue": "Scientific Reports",
+  "url": "https://www.nature.com/articles/s41598-025-20067-w",
+  "pdf_url": "https://www.nature.com/articles/s41598-025-20067-w.pdf",
+  "doi": "10.1038/s41598-025-20067-w",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "T5"
+  ]
+ },
+ {
+  "id": "emerald-2024-teacherquittok-tiktok-attrition",
+  "title": "TikTok as a lens into teacher attrition: perspectives from #teacherquittok",
+  "authors": [],
+  "year": 2024,
+  "venue": "Emerald Insight (ETPC)",
+  "url": "https://www.emerald.com/insight/content/doi/10.1108/ETPC-05-2023-0049/full/html",
+  "doi": "10.1108/ETPC-05-2023-0049",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "T7"
+  ]
+ },
+ {
+  "id": "snes-fsu-2018-pasdevague-survey",
+  "title": "#PasDeVague : l'enquête du SNES-FSU pour comprendre et agir",
+  "authors": [
+   "SNES-FSU"
+  ],
+  "year": 2018,
+  "venue": "SNES-FSU (union survey)",
+  "url": "https://www.snes.edu/article/communiques/enquete-snes-fsu-pasdevagues/",
+  "countries": [
+   "FR"
+  ],
+  "type": "report",
+  "propositions": []
+ },
+ {
+  "id": "releve-2021-quebec-teacher-cyberharassment",
+  "title": "[exact title not verified: Revue Relève 2021, vol. 49 no. 2, article ef06680]",
+  "authors": [],
+  "year": 2021,
+  "venue": "Revue Relève (Érudit)",
+  "url": "https://releve.erudit.org/en/journals/ef/2021-v49-n2-ef06680/1085305ar.pdf",
+  "pdf_url": "https://releve.erudit.org/en/journals/ef/2021-v49-n2-ef06680/1085305ar.pdf",
+  "countries": [
+   "CA"
+  ],
+  "type": "study",
+  "propositions": []
+ },
+ {
+  "id": "pmc-2025-weibo-double-reduction-effectiveness",
+  "title": "Evaluating the effectiveness of the \"Double Reduction\" education policy in China: A study using web scraping, sentiment analysis, and spatial regression",
+  "authors": [],
+  "year": 2025,
+  "venue": "PubMed Central",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12582491/",
+  "countries": [
+   "CN"
+  ],
+  "type": "study",
+  "propositions": [
+   "M3"
+  ]
+ },
+ {
+  "id": "pure-au-2026-weibo-chatgpt-education",
+  "title": "Last Week with ChatGPT: A Weibo Study on Social Perspective Regarding ChatGPT for Education and Beyond",
+  "authors": [],
+  "year": 2026,
+  "venue": "Springer (book chapter; listed in Aarhus University research portal)",
+  "url": "https://pure.au.dk/portal/en/publications/c7df49bc-acfb-4075-a2dc-34bac58c272e",
+  "doi": "10.1007/978-3-032-30408-7_15",
+  "countries": [
+   "CN"
+  ],
+  "type": "study",
+  "propositions": [
+   "S7"
+  ]
+ },
+ {
+  "id": "arxiv-2023-chatgpt-education-worries-social-media",
+  "title": "ChatGPT in education: a discourse analysis of worries and concerns on social media",
+  "authors": [],
+  "year": 2023,
+  "venue": "Education and Information Technologies",
+  "url": "https://doi.org/10.1007/s10639-023-12256-9",
+  "pdf_url": "https://arxiv.org/pdf/2305.02201",
+  "doi": "10.1007/s10639-023-12256-9",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "S7"
+  ]
+ },
+ {
+  "id": "arxiv-2023-accused-students-chatgpt",
+  "title": "Accused: How students respond to allegations of using ChatGPT on assessments",
+  "authors": [],
+  "year": 2023,
+  "venue": "Venue not verified (see DOI 10.1080/23735082.2023.2254787)",
+  "url": "https://doi.org/10.1080/23735082.2023.2254787",
+  "pdf_url": "https://arxiv.org/pdf/2308.16374",
+  "doi": "10.1080/23735082.2023.2254787",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "S4",
+   "S7"
+  ]
+ },
+ {
+  "id": "nasuwt-2025-big-question-survey",
+  "title": "NASUWT Big Question survey 2025 (all teachers headlines)",
+  "authors": [
+   "NASUWT"
+  ],
+  "year": 2025,
+  "venue": "NASUWT (union survey, n=10,626 teachers, England, Wales, Scotland, Northern Ireland, Crown Dependencies)",
+  "url": "https://www.nasuwt.org.uk/be-involved/big-question-survey.html",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1"
+  ]
+ },
+ {
+  "id": "nasuwt-2025-wellbeing-at-work-survey",
+  "title": "NASUWT Wellbeing at Work Survey 2025: key findings",
+  "authors": [
+   "NASUWT"
+  ],
+  "year": 2025,
+  "venue": "NASUWT (union survey, n=10,347 respondents)",
+  "url": "https://www.nasuwt.org.uk/news/campaigns/teacher-wellbeing-survey.html",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1"
+  ]
+ },
+ {
+  "id": "education-support-2025-twix",
+  "title": "Teacher Wellbeing Index 2025",
+  "authors": [
+   "Education Support"
+  ],
+  "year": 2025,
+  "venue": "Education Support (ninth annual TWIX)",
+  "url": "https://www.educationsupport.org.uk/resources/for-organisations/research/teacher-wellbeing-index/",
+  "pdf_url": "https://www.educationsupport.org.uk/media/2xbofsdo/twix-2025_bw.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T5",
+   "T7"
+  ]
+ },
+ {
+  "id": "dfe-2025-working-lives-wave4",
+  "title": "Working lives of teachers and leaders: wave 4 summary report",
+  "authors": [
+   "Department for Education"
+  ],
+  "year": 2025,
+  "venue": "GOV.UK",
+  "url": "https://assets.publishing.service.gov.uk/media/693bdc426a12691d48491e9b/Working_lives_of_teachers_and_leaders_wave_4_summary_report.pdf",
+  "pdf_url": "https://assets.publishing.service.gov.uk/media/693bdc426a12691d48491e9b/Working_lives_of_teachers_and_leaders_wave_4_summary_report.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1"
+  ]
+ }
+]

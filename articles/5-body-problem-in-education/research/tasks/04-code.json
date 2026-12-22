@@ -1,0 +1,47 @@
+[
+ {
+  "name": "code-a01",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a01, a02, a03. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-a04",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a04, a05, a06. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-a07",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a07, a08, a09. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-a10",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a10, a11, a12. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-a13",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a13, a14, a15. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-a16",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a16, a17, a18. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-a19",
+  "agent": "paper-social-coder",
+  "prompt": "Code these batches, each completely: a19, a20. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-b01",
+  "agent": "paper-social-auditor",
+  "prompt": "Code these batches, each completely: b01, b02. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ },
+ {
+  "name": "code-b03",
+  "agent": "paper-social-auditor",
+  "prompt": "Code these batches, each completely: b03, b04. Read research/social/batches/<batch>.txt (use offset and limit if it is too large for one read) and write research/social/coded/<batch>.csv with the header and exactly one row per input line, five comma-separated fields. Report only the row counts."
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 159887,
+ "stop_reason": "end_turn",
+ "session_id": "11021a69-4446-44ca-be86-a83d906e4bb8",
+ "total_cost_usd": 0.03645580999999999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 84575,
+  "cache_read_input_tokens": 205581,
+  "output_tokens": 34968,
+  "output_tokens_details": {
+   "thinking_tokens": 28660
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 84575,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 407,
+    "cache_read_input_tokens": 78682,
+    "cache_creation_input_tokens": 8323,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 8323
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 34968,
+   "cacheReadInputTokens": 205581,
+   "cacheCreationInputTokens": 84575,
+   "webSearchRequests": 0,
+   "costUSD": 0.03645580999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 28660,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 84575,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Files written (120 data rows each, plus header):\n\n- `research/social/coded/a07.csv`: 120 rows\n- `research/social/coded/a08.csv`: 120 rows\n- `research/social/coded/a09.csv`: 120 rows\n\nGaps: none in the row counts. Coding was done by hand from the batch text, not through `social.py`, so the script's status and analyze steps have not been run on these files. Several posts were ambiguous (for example, short or context-free replies), and I coded them conservatively as rel 0 or as neutral.",
+ "ttft_ms": 3009,
+ "type": "result",
+ "duration_ms": 165653,
+ "uuid": "fb180cb0-0a2a-4949-82d2-7b01de30256d",
+ "ttft_stream_ms": 2944,
+ "time_to_request_ms": 1854,
+ "first_content_frame_ms": 2944,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

@@ -1,0 +1,1 @@
+[{"name":"review-fix","agent":"paper-writer","prompt":"Resolve every major issue and every cheap minor issue in research/reviews/referee.md and the open issues in docs/INDEX.md by editing docs/sections/en/. Add no claim without verified evidence. Run verify.py citations en before finishing."}]

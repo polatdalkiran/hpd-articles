@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 174312,
+ "stop_reason": "end_turn",
+ "session_id": "a6638b7b-bd3c-4b55-983a-84b65e96ca8d",
+ "total_cost_usd": 0.5885478,
+ "usage": {
+  "input_tokens": 32,
+  "cache_creation_input_tokens": 66749,
+  "cache_read_input_tokens": 649878,
+  "output_tokens": 25650,
+  "output_tokens_details": {
+   "thinking_tokens": 4113
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 66749,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 453,
+    "cache_read_input_tokens": 58855,
+    "cache_creation_input_tokens": 14411,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14411
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 32,
+   "outputTokens": 25650,
+   "cacheReadInputTokens": 649878,
+   "cacheCreationInputTokens": 66749,
+   "webSearchRequests": 0,
+   "costUSD": 0.5885478,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 4113,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 66749,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 55,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I validated lines 1–289 of the v2 file and wrote `research/reviews/v2-validation-1.md`. I did not edit the v2 file.\n\n- **Rows:** about 60 claims checked.\n- **Confirmed:** 2. The summary's tally of the other verdicts is approximate, because its totals don't add up and I did not recount.\n- **Flags:**\n  - The \"21 countries\" claim in the title, subtitle and abstract has no supporting list in this range.\n  - The ORCID `0000-0000-0000-0000` is a placeholder, to be marked pending. The Zenodo DOI is a placeholder too.\n- **Arithmetic:** Table 1 and the numeric examples recompute correctly. The Nash Regime 2 claim of \"no pure equilibrium\" is missing the condition e−V<F.\n- **Gaps:**\n  - The TALIS, PISA, RAND and Rittel entries in the library are metadata-only.\n  - Galloway, Pressman, Campbell, Deci and Shadmehr are abstract-only.\n  - Many cited sources have no folder at all, including the arXiv paper, UNESCO 2026, College Board, Cornelsen and SingStat.\n  - Proof wording (\"kanıtlamaktadır\", \"ispatlamaktadır\") appears at lines 179, 204, 214, 225 and 283.",
+ "ttft_ms": 1658,
+ "type": "result",
+ "duration_ms": 188840,
+ "uuid": "9e3c3441-2fdd-476a-b00b-650285298b02",
+ "ttft_stream_ms": 1133,
+ "time_to_request_ms": 482,
+ "first_content_frame_ms": 1134,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.744Z"
+}

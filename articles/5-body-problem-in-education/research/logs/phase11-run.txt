@@ -1,0 +1,34 @@
+### nf-a: done models=claude-sonnet-5-5 denied=0 $0.107
+I resolved the three flagged files. `verify.py numbers en` no longer flags 02 or 03; the 04 flag remains as a false positive. I did not touch the Table 2b grid.
+
+- **02-methods.md (1,493 and 903):** These are our own coding tallies. The sentence now says so. I moved the two citations into a separate paragraph so they no longer sit beside the counts.
+- **03-coupling-model.md (0.33 and 100):** These are the author's scenario and our own arithmetic. The text now labels them as such, and the cited 4.6-hour sentence sits in its own paragraph.
+- **04-teacher.md (4,345):** The number is in the cited Turkish union source, but the article spells it "4 bin 345", so the checker's pattern misses it. The evidence is in `resources/library/countries-east/tr-2024-egitim-sen-leave-profession-survey/001-turkgun.md`, line 49. I kept the citation.
+
+The log is in `research/reviews/factcheck-final-a.md`. I did not look at the flags in files 05, 06, 08, 09 or 10, which are outside your scope.
+
+### nf-b: done models=claude-sonnet-5-5 denied=0 $0.137
+I checked all six flagged numbers in 05, 06 and 08 against the cited sources, and one needed correcting. I did not re-run `verify.py` after the edit.
+
+- **05-student.md (0.48):** The 17% negative share belongs to the full set, where Wisniewski reports d = 0.55. The 0.48 is the figure after extreme values were removed. I rewrote the sentence to give both and kept the citation. The "435 studies" figure is confirmed.
+- **06-parent.md (56.9):** Found in the Segye press report, where it is the top stressor, so the sentence and citation stay as they were.
+- **08-countries.md:**
+  - **2022:** The MEXT source gives the year as Reiwa 4 (令和4年度), and "2022" is our conversion. The 10:45 figure is confirmed. Kept.
+  - **15.9:** Found alongside the OECD 19.3% in the Segye report. Kept.
+  - **CH cell (1916, 2086, 2222):** Found in the LCH 2019 tables. 1,916 is the weighted mean reference time, and 2,086 and 2,222 are the lowest and highest annual totals by school level. Kept.
+
+No table cell needed "not found". I did not re-verify table cells beyond the flagged ones.
+
+Evidence locations for each flag are in `research/reviews/factcheck-final-b.md`.
+
+### nf-c: done models=claude-sonnet-5-5 denied=1 $0.190
+I checked all nine flagged numbers in sections 09 and 10 against the source folders. I changed one citation, and the other eight needed no edit.
+
+- **Edit:** the 2,531 in the US teacher row of 09 appears only in the cited Pew workload source's `meta.json`. The source's text files don't contain it. I added `@pew-2024-teacher-survey-topline` to that row, since its topline file gives N=2,531. `verify.py citations en` still passes.
+- **14,500, 4,345, 1.01 and 1.08:** these appear in the cited sources, just not in a format the checker matched. The Korean figure is written "1만4…", the Turkish one "4 bin 345", and the English odds ratio uses a middle dot ("1·08").
+- **7,119, 36.6, 45.4 and 90.4:** all four appear in their cited sources with the right meaning.
+
+I did not re-run `verify.py numbers en` after the edit. The log is at `research/reviews/factcheck-final-c.md`, with the file and line for each flag.
+
+phase list-price cost $0.43; unfinished 0
+exit=0

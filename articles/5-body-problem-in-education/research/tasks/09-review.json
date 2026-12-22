@@ -1,0 +1,1 @@
+[{"name":"review-final","agent":"paper-reviewer","prompt":"Review the complete article in docs/sections/en/ against what-is-the-problem.md, research/protocol.md, research/provenance.md and the open issues in docs/INDEX.md. The author wants humanized English. Write research/reviews/referee.md."}]

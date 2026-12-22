@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 74999,
+ "stop_reason": "end_turn",
+ "session_id": "8edd53de-34a3-4c64-9b7f-5397fe2a8856",
+ "total_cost_usd": 0.06145019,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 33147,
+  "cache_read_input_tokens": 72269,
+  "output_tokens": 13187,
+  "output_tokens_details": {
+   "thinking_tokens": 6012
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 33147,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 778,
+    "cache_read_input_tokens": 28537,
+    "cache_creation_input_tokens": 9844,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 9844
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 55011,
+   "outputTokens": 17194,
+   "cacheReadInputTokens": 72269,
+   "cacheCreationInputTokens": 33147,
+   "webSearchRequests": 4,
+   "costUSD": 0.06145019,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 6436,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 33147,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 20,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Wrote `research/sources/parents-family.json` with 22 entries. I ran 16 searches (12 library, 4 WebSearch) and used only URLs and DOIs that appeared in results.\n\n**Gaps:**\n- Not found in results, so not included: Patall 2008, Hill & Tyson 2009, Barger 2019, Xu 2024, Pomerantz 2007, Maloney 2015, Robinson & Harris, Solomon 2002, Pressman 2015, Moe 2018, Repetti, Calarco 2022.\n- Varkey 2018 \"unable to help\" figure not verified. The entry is a WEF news page, not the report.\n- Learning Heroes entry is the 2023 report, not 2024.\n- The Turkish DergiPark entry has no year or authors yet. The Chinese Beijing 46-school study was not in a usable source.\n- Most `authors` arrays are empty because author names did not appear in tool results. These need filling before citation.\n- Counter-evidence: \"Much Ado About Nothing?\" (2022) and the 2023 Psicothema and Frontiers meta-analyses. Results are mixed, so the list is not one-sided.",
+ "ttft_ms": 2020,
+ "type": "result",
+ "duration_ms": 98829,
+ "uuid": "0c80a2dc-5571-445d-bb6d-dd34963f2c98",
+ "ttft_stream_ms": 1834,
+ "time_to_request_ms": 1176,
+ "first_content_frame_ms": 1834,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

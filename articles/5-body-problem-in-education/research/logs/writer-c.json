@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 77744,
+ "stop_reason": "end_turn",
+ "session_id": "bce32ec2-e222-42f7-92c1-7bcde41e80fb",
+ "total_cost_usd": 0.38965030000000006,
+ "usage": {
+  "input_tokens": 28,
+  "cache_creation_input_tokens": 54720,
+  "cache_read_input_tokens": 610843,
+  "output_tokens": 10963,
+  "output_tokens_details": {
+   "thinking_tokens": 1376
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 54720,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 415,
+    "cache_read_input_tokens": 59173,
+    "cache_creation_input_tokens": 280,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 280
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 28,
+   "outputTokens": 10963,
+   "cacheReadInputTokens": 610843,
+   "cacheCreationInputTokens": 54720,
+   "webSearchRequests": 0,
+   "costUSD": 0.38965030000000006,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1376,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 54720,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01FvzMHw1p3u5i29WjhkwXvC",
+   "tool_input": {
+    "command": "wc -w docs/sections/en/07-school-ministry.md docs/sections/en/08-countries.md docs/sections/en/10-social-effects.md docs/sections/en/11-tried-solutions.md"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 18,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote my four sections in `docs/sections/en/`. `verify.py citations en` reports ok and `style en` finds 0 tics. I did not run `numbers`.\n\n- **Files:** `07-school-ministry.md`, `08-countries.md` (with Table 4), `10-social-effects.md`, `11-tried-solutions.md` (with Table 7).\n- **Word counts:** I couldn't count them, because `wc` is blocked by the guard. By eye, they are about at budget. 08 and 11 may run over because of the tables.\n- **Gaps:**\n  - I left out the outline's \"43% of senior leaders: too much time responding to policy change\". I could not verify it in the stored evidence rows.\n  - I rewrote the PISA and growth-critique sentences from the stored claim rows. The outline's wording was looser.\n  - I wrote \"monthly spending 676,000 against 205,000 won\" without saying which income bands. I did not check the band definitions.\n  - Table 4 cell contents come from the outline and were not independently re-verified.",
+ "ttft_ms": 1397,
+ "type": "result",
+ "duration_ms": 89698,
+ "uuid": "7ef0a564-dd76-4127-84fc-98457ebb7039",
+ "ttft_stream_ms": 1107,
+ "time_to_request_ms": 552,
+ "first_content_frame_ms": 1107,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 36588,
+ "stop_reason": "end_turn",
+ "session_id": "f0a8c83b-8420-49ae-be47-53c5f4ec717c",
+ "total_cost_usd": 0.190093,
+ "usage": {
+  "input_tokens": 24,
+  "cache_creation_input_tokens": 28227,
+  "cache_read_input_tokens": 235270,
+  "output_tokens": 5361,
+  "output_tokens_details": {
+   "thinking_tokens": 575
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 28227,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 345,
+    "cache_read_input_tokens": 33543,
+    "cache_creation_input_tokens": 1201,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1201
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 24,
+   "outputTokens": 5361,
+   "cacheReadInputTokens": 235270,
+   "cacheCreationInputTokens": 28227,
+   "webSearchRequests": 0,
+   "costUSD": 0.190093,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 575,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 28227,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_0148atP2URWKi69ussLu6wKt",
+   "tool_input": {
+    "command": "ls resources/library/*/pew-2024-how-teachers-manage-workload resources/library/*/kr-2023-teachers-union-parent-complaint-survey resources/library/*/tr-2024-egitim-sen-leave-profession-survey"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 24,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I checked all nine flagged numbers in sections 09 and 10 against the source folders. I changed one citation, and the other eight needed no edit.\n\n- **Edit:** the 2,531 in the US teacher row of 09 appears only in the cited Pew workload source's `meta.json`. The source's text files don't contain it. I added `@pew-2024-teacher-survey-topline` to that row, since its topline file gives N=2,531. `verify.py citations en` still passes.\n- **14,500, 4,345, 1.01 and 1.08:** these appear in the cited sources, just not in a format the checker matched. The Korean figure is written \"1만4…\", the Turkish one \"4 bin 345\", and the English odds ratio uses a middle dot (\"1·08\").\n- **7,119, 36.6, 45.4 and 90.4:** all four appear in their cited sources with the right meaning.\n\nI did not re-run `verify.py numbers en` after the edit. The log is at `research/reviews/factcheck-final-c.md`, with the file and line for each flag.",
+ "ttft_ms": 1308,
+ "type": "result",
+ "duration_ms": 45819,
+ "uuid": "bba162ad-ab4e-4264-8eea-b18636177108",
+ "ttft_stream_ms": 906,
+ "time_to_request_ms": 342,
+ "first_content_frame_ms": 907,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

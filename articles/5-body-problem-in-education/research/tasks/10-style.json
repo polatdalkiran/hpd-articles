@@ -1,0 +1,17 @@
+[
+ {
+  "name": "style-1",
+  "agent": "paper-style-editor",
+  "prompt": "Line-edit into humanized English the files in docs/sections/en/ whose two-digit prefix is 00 to 04. Edit in place."
+ },
+ {
+  "name": "style-2",
+  "agent": "paper-style-editor",
+  "prompt": "Line-edit into humanized English the files in docs/sections/en/ whose two-digit prefix is 05 to 08. Edit in place."
+ },
+ {
+  "name": "style-3",
+  "agent": "paper-style-editor",
+  "prompt": "Line-edit into humanized English the files in docs/sections/en/ whose two-digit prefix is 09 or higher. Edit in place."
+ }
+]

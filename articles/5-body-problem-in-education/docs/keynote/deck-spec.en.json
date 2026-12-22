@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students",
+    "author": "H.P. Dalkıran",
+    "date": "22.12.2026",
+    "version": "2.3.0-preprint",
+    "source_article": "article.en.md",
+    "source_doi": "PENDING: DOI",
+    "footer": "H.P. Dalkıran  |  v2.3.0-preprint (22.12.2026)  |  DOI: PENDING: DOI"
+  },
+  "theme": {
+    "bg_dark": "#0F172A",
+    "bg_light": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "ink_dark": "#0F172A",
+    "ink_muted": "#475569",
+    "ink_light": "#F8FAFC",
+    "accent": "#2563EB",
+    "accent_warm": "#D97706",
+    "divider": "#CBD5E1",
+    "font_title": "DejaVu Sans",
+    "font_body": "DejaVu Sans"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "KEYNOTE PRESENTATION  •  v2.3.0-PREPRINT",
+      "title": "The Five-Body Problem of Schooling",
+      "subtitle": "How homework and assessment demands travel between national education authorities, schools, teachers, parents, and students",
+      "byline": "H.P. Dalkıran  •  22.12.2026  •  DOI: PENDING: DOI",
+      "speaker_notes": "[00:00–00:50 | Warm, unhurried | STEP CENTER, PAUSE 2s]\nSPOKEN: Picture five piles of exercise books sitting on a teacher's desk on a Tuesday night. Assigning ten questions took three minutes. Checking them carefully takes hours. Tonight we follow where that uneven cost actually travels across five groups: national education authorities, schools, teachers, parents, and students.\n\nINSTRUCTOR NOTE: Ask the class or workshop to guess, before reading further, which single group absorbs the largest hidden time cost of daily homework. Write tallies on the board to revisit on Slide 15."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "SCOPE & READING GUIDE",
+      "title": "How to Read This Preprint",
+      "left": {
+        "heading": "Scope & Diagnosis-Only Stance",
+        "bullets": [
+          "Life-cycle observations rooted in Türkiye",
+          "No proposition claimed universal",
+          "Diagnosis only: zero policy prescriptions"
+        ]
+      },
+      "right": {
+        "heading": "Recommended Reading Guide",
+        "bullets": [
+          "Start with Section 14 (findings, agenda)",
+          "Read Sections 2–13 as needed",
+          "Invites regional, cultural follow-up studies"
+        ]
+      },
+      "speaker_notes": "[00:50–01:55 | Brené Brown candor | Conversational]\nSPOKEN: Honest framing first. None of my 26 propositions is claimed to be universal or proven truth. Each began as an inference from my own life-cycle observations in Türkiye, tested against global evidence to invite regionally grounded research. And we prescribe zero policy, teaching, or software fixes. If you read the paper itself, skip the formulas first—start at Section 14, then dive into Sections 2–13.\n\nINSTRUCTOR NOTE: Clarify the difference between a hypothesis-generating conceptual account (positionality stated upfront) and a universal empirical claim. Highlight why a strict diagnosis-only scope reduces advocacy bias."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "ACT I — THE HIDDEN COST",
+      "title": "Minutes to Assign. Hours to Verify.",
+      "stat_value": "4.6 h",
+      "stat_label": "OECD TALIS 2024 weekly marking mean (41.0 h total week)",
+      "bullets": [
+        "100-pupil scenario: 13.9 h/week (3× mean)",
+        "4.6 h leaves 3.3 s per item",
+        "Someone absorbs the gap"
+      ],
+      "speaker_notes": "[01:55–03:15 | Hans Rosling reveal | CLICK -> REVEAL 4.6 h, PAUSE 3s]\nSPOKEN: Here is the number that reframes the room. Across 27 OECD systems in TALIS 2024, lower-secondary teachers spend 4.6 hours a week marking inside a 41-hour week. Now run the baseline scenario: 5 classes, 20 pupils, 10 test items a day, 10 seconds each. That is 13.9 hours a week—triple the OECD mean. Inside 4.6 hours, those 1,000 daily items get 3.3 seconds each. Someone absorbs the difference.\n\nINSTRUCTOR NOTE: Have students compute N × n × τ live: 5 × 20 × 50 items × 10 s = 50,000 s (13.89 h). Ask: 'Does observed 4.6 h mean teachers assign fewer items, check more lightly, or both?'"
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "THE FRAMEWORK  •  FIGURE 1",
+      "title": "Five Coupled Bodies, Not One Villain",
+      "bullets": [
+        "B1 Authorities · B2 Schools · B3 Teachers",
+        "B4 Parents · B5 Students",
+        "4 reinforcing loops (R1–R4), 2 weak brakes",
+        "Causal hypotheses, not measured effects"
+      ],
+      "image_path": "docs/keynote/assets/fig1-five-body-en.png",
+      "visual_cue": "Figure 1: Five-body architecture with reinforcing loops R1–R4 and weakened balancing loops D1–D2.",
+      "speaker_notes": "[03:15–04:45 | Simon Sinek 'Why' -> System | Point left to right on diagram]\nSPOKEN: When a system hurts, we hunt for a villain—lazy kids, bad teachers, pushy parents, rigid ministries. The five-body framing resists blame. Body 1 is national education authorities; Body 2, schools; Body 3, teachers; Body 4, parents; Body 5, students. Four hypothesized loops—R1 through R4—amplify strain, while pay raises (D1) and homework bans (D2) look like weak brakes. Arrows here are hypotheses, not measured effects.\n\nINSTRUCTOR NOTE: Emphasize the metaphor's limit from Section 3: this is not literal orbital physics. Forces are unequal and clocks differ—homework cycles in days, exams in months, policy in years."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MODEL MECHANICS  •  FIGURE 2",
+      "title": "When Checking Hits the Capacity Trap",
+      "bullets": [
+        "5,000 weekly items at 10 s = 13.9 h",
+        "At 4.6 h cap, feasible q̄ = 0.33",
+        "Thin checks invite shortcuts (game theory)",
+        "Scenario math, not observed time"
+      ],
+      "image_path": "docs/keynote/assets/fig2-feasibility-en.png",
+      "visual_cue": "Figure 2: Marking-time feasibility and capacity-trap threshold across checking time τ.",
+      "speaker_notes": "[04:45–06:10 | Steady, analytical build]\nSPOKEN: Look at Panel A versus Panel B. With 10 daily test items at 10 seconds each, checking eats 52.1% of an eight-lesson day—far above the 4.6-hour green ceiling. Feasible checking drops to one-third. In our inspection game, once required deterrence exceeds capacity, shirking and shallow checking lock into a rational trap. Even worse, nobody sits in the trap out of malice; each reacts to the other's constraint.\n\nINSTRUCTOR NOTE: Walk through the two Nash regimes in Table 1: mixed-strategy equilibrium (q* ≤ q̄) vs. capacity trap (q̄ < q*, where s = 1). Remind students that no payoff parameter is empirically fitted."
+    },
+    {
+      "layout": "section",
+      "kicker": "ACT II — EVIDENCE CHECK",
+      "title": "What Published Research Actually Shows",
+      "subtitle": "275 sources (115 full-text, 95 abstract-only)  •  320 quote-verified rows  •  18,695 posts",
+      "speaker_notes": "[06:10–06:45 | Reset energy | Step slightly forward]\nSPOKEN: Pretty models are cheap. Now comes the hard part: trying to break our own story. We ran a rapid scoping review—275 stored sources, 115 full-text, 95 abstract-only, 65 uncited metadata-only—with 320 verbatim quotes verified mechanically, plus national surveys and 18,695 public posts across eight languages.\n\nINSTRUCTOR NOTE: Briefly explain the A–D evidence grading scale and why metadata-only items are never cited while abstract-only claims are strictly bounded to verified summaries."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "BODY 3 — TEACHER'S DESK",
+      "title": "Marking: Assumption vs. Data",
+      "left": {
+        "heading": "Initial Assumption",
+        "bullets": [
+          "Marking is #1 problem (T1)",
+          "13.9 h/wk typical load (T2)",
+          "Cuts reteaching directly (T3)"
+        ]
+      },
+      "right": {
+        "heading": "Survey Evidence",
+        "bullets": [
+          "TALIS: admin 51.7% > 40.3%",
+          "England: admin 71% > 38%",
+          "US: 84% lack work time"
+        ]
+      },
+      "speaker_notes": "[06:45–08:15 | Hans Rosling surprise]\nSPOKEN: First surprise: the data pushed back on my own starting hunch. Marking is real stress—40.3% in TALIS 2024—but administration beats it at 51.7%, and parents' concerns hit 41.6%. England Wave 4 repeats the order: admin 71%, marking 38%. Meanwhile Japan bends the curve: 55.1 weekly hours—longest in TALIS—yet work satisfaction beats the OECD average. Even so, exhaustion strongly predicts quit intentions (r+ = .41).\n\nINSTRUCTOR NOTE: Discuss why T1 and T2 are rated Contested rather than Contradicted. Point out the 2016–2019 England marking drop (8.0 h → 6.3 h secondary) as proof teacher hours are movable, not fixed."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "BODY 5 — STUDENT",
+      "title": "Effort, Delay & AI",
+      "left": {
+        "heading": "Effort & Feedback",
+        "bullets": [
+          "Effort aversive, yet malleable",
+          "Feedback: d=0.55; 17% negative",
+          "Delay effect: 0.002 (null)"
+        ]
+      },
+      "right": {
+        "heading": "Generative AI Shift",
+        "bullets": [
+          "ChatGPT: 13%→26% US teens",
+          "59%: peers cheat (2025)",
+          "Unguarded: +48% prac, −17% exam"
+        ]
+      },
+      "speaker_notes": "[08:15–09:40 | Conversational, crisp pacing]\nSPOKEN: On the student side, mental effort really does feel unpleasant across 170 studies—yet autonomy support changes willingness. Feedback helps on average (d = 0.55), though 17% of effects go negative, and delaying college feedback by days averaged 0.002. Then enter chatbots. US teen ChatGPT school use doubled to 26% in 2024; in autumn 2025, 59% said peers cheat with AI. In a math RCT, unguarded AI boosted practice 48%—then cut unassisted exam scores 17%.\n\nINSTRUCTOR NOTE: Ask students to map AI onto Table 1's variables: lower shortcut cost (c_a ↓) and lower detection odds (d ↓). Mention non-native English false positives in AI detectors (Liang et al., 2023)."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "BODIES 4, 2 & 1",
+      "title": "Kitchen Tables & Targets",
+      "left": {
+        "heading": "Parents (B4)",
+        "bullets": [
+          "1/3 UK parents: arguments",
+          "Control r=−0.153 (reverse)",
+          "Korea: 56.9% complaints"
+        ]
+      },
+      "right": {
+        "heading": "Schools & Authorities",
+        "bullets": [
+          "71% US districts narrowed",
+          "NCLB: Gr-4 math +0.22 SD",
+          "Korea tutoring: 80%, ₩29.2T"
+        ]
+      },
+      "speaker_notes": "[09:40–11:10 | Build momentum toward the loop]\nSPOKEN: When checking gets thin at school, it lands on the kitchen table. One-third of UK parents report homework arguments—even though 70% call homework useful. Negative correlations with controlling help (r = −0.153) reflect reverse causation: struggling kids draw tighter parental control. Then tension bounces back: 56.9% of Korean teachers in TALIS 2024 press coverage cite parent complaints. Above them, high-stakes targets narrow non-tested subjects in 71% of US districts while delivering +0.22 SD in Grade-4 math. And even China's Double Reduction cap or France's 1956 ban collides with family demand.\n\nINSTRUCTOR NOTE: Use Dumont et al. (2014) and Bodovski et al. (2022) to teach reverse causation and fixed-effects designs vs. naive cross-sectional correlations."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "PRIMARY SOCIAL CORPUS  •  FIGURE 3",
+      "title": "723 Coded Complaints Across 5 Bodies",
+      "bullets": [
+        "18,695 posts sampled in 8 languages",
+        "2,328 AI-coded (419 double-coded)",
+        "κ = 0.68 topic · κ = 0.76 stance",
+        "Discourse only — not prevalence"
+      ],
+      "image_path": "docs/keynote/assets/fig3-complaints-by-body-en.png",
+      "visual_cue": "Figure 3: Primary corpus complaint themes by actor group (n = 723 coded complaints, nominal 95% Wilson CI).",
+      "speaker_notes": "[11:10–12:25 | Clear methodological caution]\nSPOKEN: We kept published social-media studies strictly separate from our own corpus: 18,695 public posts across eight languages on Bluesky plus English Hacker News and Stack Exchange. Two AI models coded 2,328 posts—no human coders—with κ = 0.68 on topic and 0.76 on complaint stance. Among 723 coded complaints, teacher themes lead at 28.9%, student 23.2%, parent 17.6%, authorities 16.7%, school 16.3%. Remember: only English queries named marking, so these reflect sampled discourse, never public prevalence.\n\nINSTRUCTOR NOTE: Contrast primary corpus Grade D evidence with secondary published studies (Reddit r/Teachers, #teacherquittok, Sina Weibo, Indischool). Discuss LLM coding caveats (Dai et al., 2023)."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "COMPLAINT TAXONOMY  •  FIGURE 4",
+      "title": "12 Usable Complaint Types (κ ≥ 0.60)",
+      "bullets": [
+        "School management leads: 15.1% (k=109)",
+        "Marking & pay tie at 7.2% each",
+        "Student AI & copying: 6.5% (k=47)",
+        "10 sparse/noisy codes withheld"
+      ],
+      "image_path": "docs/keynote/assets/fig4-complaints-by-type-en.png",
+      "visual_cue": "Figure 4: 12 complaint types meeting κ ≥ 0.60 and k ≥ 15 posts with 95% Wilson confidence intervals.",
+      "speaker_notes": "[12:25–13:30 | Transparency highlight]\nSPOKEN: Zooming into specific labels, only 12 codes met both κ ≥ 0.60 and at least 15 posts; we withheld 10 unreliable or sparse codes. School management, discipline, and resources lead at 15.1%. Teacher marking load and pay/status tie at 7.2% each. Student AI and copying reach 6.5%. Notice how transparent withholding keeps weak signal from posing as fact.\n\nINSTRUCTOR NOTE: Highlight good research hygiene: why withholding 10 low-reliability codes matters, and why κ = 1.00 on student overload reflects very few positive cases."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MULTILINGUAL VIEW  •  FIGURE 5",
+      "title": "Actor Mix Shifts by Language (Bluesky)",
+      "bullets": [
+        "Teacher leads: FR 43.1%, EN 41.8%, DE 35.6%",
+        "Student leads: ZH 39.1%, KO 29.1%",
+        "School leads JA 27.5% · TR Teacher 25.5%",
+        "Languages ≠ countries; sparse pairs"
+      ],
+      "image_path": "docs/keynote/assets/fig5-complaints-by-language-en.png",
+      "visual_cue": "Figure 5: Bluesky-only heatmap of actor complaint themes across 8 languages (n = 618 complaints).",
+      "speaker_notes": "[13:30–14:35 | Global perspective]\nSPOKEN: Looking at Bluesky alone removes English tech-forum skew. Teacher themes lead in French (43.1%), English (41.8%), German (35.6%), and Turkish (25.5%, closely followed by parents at 24.5%). Student themes lead in Chinese (39.1%) and Korean (29.1%). School themes lead in Japanese (27.5%). Yet across single posts, any two bodies co-occur in only 0 to 13 posts. Everyday chatter rarely traces the full chain.\n\nINSTRUCTOR NOTE: Warn explicitly against equating language with nationality (e.g., Traditional-script Chinese posts, multilingual English users). Ask students why individual posts miss system-level feedback."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "ACT III — SCORECARD",
+      "title": "Verdicts on All 26 Propositions",
+      "stat_value": "0 / 26",
+      "stat_label": "Supported in full as written (0 contradicted)",
+      "bullets": [
+        "11 partly supported (pairwise links)",
+        "6 contested: T1, T2, S2, S5, P2, M3",
+        "9 untested: T3, T4, S4, S6, P1, P6, K1, M1, X1"
+      ],
+      "speaker_notes": "[14:35–15:50 | PAUSE 3s on 0 / 26 | Crisp, sober delivery]\nSPOKEN: Zero of my 26 propositions survive in full as written—and zero are flatly contradicted. Eleven are partly supported, six are contested, and nine remain completely untested. The pairwise links show real footprints. What nobody has measured yet is Proposition X1: whether all five actors lock into an unstable spiral where spectral radius r(J) exceeds 1.\n\nINSTRUCTOR NOTE: Ask: 'Is 0/26 a failure of the paper, or a diagnostic map of where education research has blind spots?' Contrast partly supported vs. untested vs. contradicted."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "SECTION 14 — RESEARCH AGENDA",
+      "title": "9 Gaps, 5 Priorities",
+      "left": {
+        "heading": "New Fields & Metrics",
+        "bullets": [
+          "Multi-body science: J, r(J)",
+          "Verification economics: τ",
+          "Reteaching & recall indices",
+          "Audit q̂ & friction index"
+        ]
+      },
+      "right": {
+        "heading": "5-Actor Surveys",
+        "bullets": [
+          "T3,T4,S4,S6,P1,P6,K1,M1,X1",
+          "Linked longitudinal cohorts",
+          "Human-validated coding",
+          "Cross-cultural tests"
+        ]
+      },
+      "speaker_notes": "[15:50–17:15 | Forward-looking scientific call]\nSPOKEN: That is why Section 14 matters most. It turns all nine untested propositions into a research blueprint—zero policy mandates, purely measurement and science. Five priorities: new interdisciplinary fields, standardized metrics like per-item checking time τ and student perceived-audit probability q̂, five open causal puzzles, falsifiable sub-propositions across cultures, and synchronized five-actor longitudinal surveys inside identical schools.\n\nINSTRUCTOR NOTE: Group exercise (10 min): assign each team one untested ID from Table 9 (e.g., T3, S4, P1, K1, M1, or X1) and have them sketch a privacy-safe data-collection protocol inside one school term."
+    },
+    {
+      "layout": "quote",
+      "kicker": "LIMITATIONS & INTEGRITY",
+      "title": "Honest Boundaries",
+      "quote": "The work gets assigned. Checking whether a pupil actually did it and understood it costs real human time—and nobody owns that cost.",
+      "attribution": "H.P. Dalkıran  •  Rapid scoping review · Non-author AI tools · UnTrap competing interest disclosed",
+      "speaker_notes": "[17:15–18:10 | Slow down | Brené Brown candor]\nSPOKEN: Let me close with full candor. This is a rapid scoping review—not PRISMA—skewed toward English/US/England sources. Shadow education and EdTech enter only as outside shocks. AI instruments assisted under human supervision and are not authors. And I disclose a material competing interest: I am building UnTrap, a homework-workflow app—which is exactly why this paper recommends zero software or policy fixes. What stands is one plain diagnostic line.\n\nINSTRUCTOR NOTE: Invite critique on three alternative explanations from Section 12: underfunding/low status, credential competition from families, and survey-coverage bias."
+    },
+    {
+      "layout": "closing",
+      "title": "Read Section 14 First. Then Test the Links.",
+      "subtitle": "Open-access preprint (CC BY 4.0)  •  Audit, critique, or replicate across your school system",
+      "bullets": [
+        "v2.3.0-preprint (22.12.2026)  •  DOI: PENDING: DOI",
+        "Archive: github.com/polatdalkiran/hpd-articles/",
+        "Contact: polatdalkiran@gmail.com  •  ORCID 0009-0003-6925-4893"
+      ],
+      "speaker_notes": "[18:10–19:00 | Slow, direct eye contact]\nSPOKEN: Revisit the tally on our board from slide one. Which single group did you pick? After walking the evidence, the answer is clear: none of them owns the checking cost alone—it travels. If you are a researcher, educator, parent, or student, start with Section 14 and help test whether these five bodies stabilize or spiral in your own culture. Thank you.\n\nINSTRUCTOR NOTE: Revisit the opening board tallies and ask how students' mental models shifted. Close with an open Q&A anchored strictly on diagnosis and research design."
+    }
+  ]
+}

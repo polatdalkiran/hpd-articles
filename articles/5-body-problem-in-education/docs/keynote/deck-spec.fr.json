@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "Le problème à cinq corps de la scolarité : comment les exigences liées aux devoirs et à l'évaluation circulent entre autorités nationales d'éducation, écoles, enseignants, parents et élèves",
+    "author": "H.P. Dalkıran",
+    "date": "22.12.2026",
+    "version": "2.3.0-preprint",
+    "source_article": "article.fr.md",
+    "source_doi": "PENDING: DOI",
+    "footer": "H.P. Dalkıran  |  v2.3.0-preprint (22.12.2026)  |  DOI: PENDING: DOI"
+  },
+  "theme": {
+    "bg_dark": "#0F172A",
+    "bg_light": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "ink_dark": "#0F172A",
+    "ink_muted": "#475569",
+    "ink_light": "#F8FAFC",
+    "accent": "#2563EB",
+    "accent_warm": "#D97706",
+    "divider": "#CBD5E1",
+    "font_title": "DejaVu Sans",
+    "font_body": "DejaVu Sans"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "PRÉSENTATION  •  v2.3.0-PREPRINT",
+      "title": "Le problème à cinq corps de la scolarité",
+      "subtitle": "Comment les exigences liées aux devoirs et à l'évaluation circulent entre autorités nationales d'éducation, écoles, enseignants, parents et élèves",
+      "byline": "H.P. Dalkıran  •  22.12.2026  •  DOI: PENDING: DOI",
+      "speaker_notes": "[00:00–00:50 | Chaleureux, posé | AU CENTRE, PAUSE 2s]\nTEXTE : Imaginez cinq piles de cahiers sur le bureau d'un enseignant un mardi soir. Donner dix questions prend trois minutes. Les vérifier avec soin prend des heures. Ce soir, nous suivons ce coût asymétrique entre cinq groupes : autorités nationales d'éducation, écoles, enseignants, parents et élèves.\n\nNOTE : Demandez à la salle quel acteur unique absorbe selon elle le plus grand coût caché des devoirs. Notez les votes au tableau pour y revenir en fin d'exposé."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "PORTÉE ET GUIDE DE LECTURE",
+      "title": "Comment lire cette prépublication",
+      "left": {
+        "heading": "Portée et posture diagnostique",
+        "bullets": [
+          "Observations ancrées en Türkiye",
+          "Aucune proposition universelle",
+          "Diagnostic seul : zéro prescription"
+        ]
+      },
+      "right": {
+        "heading": "Guide de lecture recommandé",
+        "bullets": [
+          "Ouvrir la Section 14 en premier",
+          "Lire les Sections 2–13 au besoin",
+          "Appelle des études locales variées"
+        ]
+      },
+      "speaker_notes": "[00:50–01:55 | Franchise directe]\nTEXTE : Aucune des 26 propositions n'est présentée comme universelle ni prouvée. Chacune découle d'observations personnelles ancrées en Türkiye, testées pour encourager des études locales. Posture strictement diagnostique : zéro solution politique, pédagogique ou logicielle. Commencez par la Section 14, puis consultez les Sections 2 à 13.\n\nNOTE : Distinguez un cadrage conceptuel générateur d'hypothèses (positionnalité déclarée) d'une affirmation empirique universelle."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "ACTE I : LE COÛT CACHÉ",
+      "title": "Minutes pour donner. Heures pour vérifier.",
+      "stat_value": "4,6 h",
+      "stat_label": "Moyenne OCDE TALIS 2024 de correction (semaine de 41,0 h)",
+      "bullets": [
+        "Scénario 100 élèves : 13,9 h/sem (3×)",
+        "4,6 h = 3,3 s par réponse",
+        "Quelqu'un absorbe l'écart"
+      ],
+      "speaker_notes": "[01:55–03:15 | Révélation chiffrée | PAUSE 3s sur 4,6 h]\nTEXTE : Dans 27 systèmes OCDE (TALIS 2024), les enseignants de collège consacrent 4,6 h/semaine à la correction sur 41 h de travail. Dans le scénario de référence (5 classes, 20 élèves, 10 items/jour, 10 s/item), cela demande 13,9 h/semaine, soit le triple. Sur 4,6 h, 1 000 items quotidiens ne reçoivent que 3,3 s chacun.\n\nNOTE : Faites calculer N × n × τ en direct : 5 × 20 × 50 × 10 s = 50 000 s (13,89 h). Demandez si 4,6 h reflète moins d'items ou un contrôle plus léger."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "LE CADRE  •  FIGURE 1",
+      "title": "Cinq corps couplés, aucun coupable unique",
+      "bullets": [
+        "B1 Autorités · B2 Écoles · B3 Enseignants",
+        "B4 Parents · B5 Élèves",
+        "4 boucles (R1–R4), 2 freins affaiblis",
+        "Hypothèses causales non mesurées"
+      ],
+      "image_path": "docs/keynote/assets/fig1-five-body-fr.png",
+      "visual_cue": "Figure 1 : architecture à cinq corps avec boucles d'amplification R1–R4 et freins affaiblis D1–D2.",
+      "speaker_notes": "[03:15–04:45 | Architecture systémique]\nTEXTE : Le cadrage à cinq corps refuse le blâme unique. B1 : autorités nationales d'éducation ; B2 : écoles ; B3 : enseignants ; B4 : parents ; B5 : élèves. Quatre boucles (R1 à R4) amplifient la tension ; les hausses salariales (D1) et les plafonds de devoirs (D2) sont des freins affaiblis. Ces flèches sont des hypothèses à tester.\n\nNOTE : Rappelez les limites de la métaphore (Section 3) : pouvoirs inégaux et rythmes différents (jours, mois, années)."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MÉCANISME  •  FIGURE 2",
+      "title": "Le piège de capacité en correction",
+      "bullets": [
+        "5 000 items/sem à 10 s = 13,9 h",
+        "À 4,6 h, plafond q̄ = 0,33",
+        "Contrôle fin invite l'esquive (jeu)",
+        "Calcul de scénario, non observé"
+      ],
+      "image_path": "docs/keynote/assets/fig2-feasibility-fr.png",
+      "visual_cue": "Figure 2 : faisabilité du temps de correction et seuil du piège de capacité selon τ.",
+      "speaker_notes": "[04:45–06:10 | Analytique, rythme clair]\nTEXTE : Avec 10 items de test quotidiens à 10 s, la correction consomme 52,1 % d'une journée de 8 cours, bien au-dessus de 4,6 h. Le contrôle faisable tombe à un tiers. Dans le jeu d'inspection, sous le seuil de dissuasion, esquive et survol forment un piège rationnel.\n\nNOTE : Comparez les deux équilibres du Tableau 1 : mixte (q* ≤ q̄) et piège de capacité (q̄ < q*, s = 1). Aucun paramètre de gain n'est ajusté empiriquement."
+    },
+    {
+      "layout": "section",
+      "kicker": "ACTE II : ÉPREUVE DES FAITS",
+      "title": "Ce que montre la recherche publiée",
+      "subtitle": "275 sources (115 intégrales, 95 résumés)  •  320 citations vérifiées  •  18 695 publications",
+      "speaker_notes": "[06:10–06:45 | Relance nette]\nTEXTE : Nous avons testé les 26 propositions via une revue de cadrage rapide : 275 sources stockées (115 texte intégral, 95 résumé seul, 65 métadonnées jamais citées), 320 citations vérifiées mot pour mot, plus des indicateurs nationaux et 18 695 publications publiques en huit langues.\n\nNOTE : Expliquez brièvement les niveaux A–D et pourquoi les notices métadonnées ne sont jamais citées."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "CORPS 3 : LE BUREAU",
+      "title": "Correction : intuition vs données",
+      "left": {
+        "heading": "Hypothèse initiale",
+        "bullets": [
+          "Correction n°1 (T1)",
+          "13,9 h/sem typiques (T2)",
+          "Chasse la réexplication"
+        ]
+      },
+      "right": {
+        "heading": "Enquêtes",
+        "bullets": [
+          "TALIS : admin 51,7 % > 40,3 %",
+          "Angl. : admin 71 % > 38 %",
+          "É.-U. : 84 % sans marge"
+        ]
+      },
+      "speaker_notes": "[06:45–08:15 | Surprise empirique]\nTEXTE : Les données nuancent mon intuition. Dans TALIS 2024, la correction (40,3 %) passe derrière l'administration (51,7 %) et les parents (41,6 %). En Angleterre (vague 4, 2025) : administration 71 %, correction 38 % (6e/6). Le Japon travaille 55,1 h/semaine tout en gardant une satisfaction supérieure à l'OCDE. Mais l'épuisement prédit les départs (r+ = 0,41).\n\nNOTE : Expliquez pourquoi T1 et T2 sont contestées plutôt que contredites."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "CORPS 5 : L'ÉLÈVE",
+      "title": "Effort, délai et IA",
+      "left": {
+        "heading": "Effort et retour",
+        "bullets": [
+          "Effort pénible, malléable",
+          "Retour d=0,55 (17 % nég.)",
+          "Délai : 0,002 (nul)"
+        ]
+      },
+      "right": {
+        "heading": "IA générative",
+        "bullets": [
+          "ChatGPT ados : 13→26 %",
+          "59 % : triche pairs",
+          "+48 % ex., −17 % test"
+        ]
+      },
+      "speaker_notes": "[08:15–09:40 | Rythme vif]\nTEXTE : Sur 170 études, l'effort mental est pénible mais sensible au soutien à l'autonomie. Le retour aide (d = 0,55) mais 17 % des effets sont négatifs, et un délai universitaire de quelques jours vaut 0,002. Puis l'IA arrive : 26 % d'ados américains usent ChatGPT en 2024 ; un chatbot libre donne +48 % à l'entraînement mais −17 % à l'examen sans outil.\n\nNOTE : Reliez au jeu : l'IA baisse c_a et d. Notez les faux positifs des détecteurs pour les non-natifs (Liang et al., 2023)."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "CORPS 4, 2 ET 1",
+      "title": "Tables de cuisine et cibles",
+      "left": {
+        "heading": "Parents (B4)",
+        "bullets": [
+          "1/3 parents R.-U. : disputes",
+          "Contrôle r=−0,153 (inverse)",
+          "Corée : 56,9 % plaintes"
+        ]
+      },
+      "right": {
+        "heading": "Écoles et autorités",
+        "bullets": [
+          "71 % districts É.-U. rétrécis",
+          "NCLB : maths 4e +0,22 ÉT",
+          "Corée soutien : 80 %, 29,2 T₩"
+        ]
+      },
+      "speaker_notes": "[09:40–11:10 | Montée vers la boucle]\nTEXTE : Un tiers des parents britanniques signalent des disputes (70 % jugent les devoirs utiles). La corrélation négative du contrôle (r = −0,153) reflète une causalité inverse. En Corée, 56,9 % des enseignants citent les plaintes parentales. En haut, 71 % des districts américains ont réduit les matières non testées sous NCLB (+0,22 ÉT en maths 4e).\n\nNOTE : Servez-vous de Dumont et al. (2014) et Bodovski et al. (2022) pour illustrer la causalité inverse."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "CORPUS SOCIAL PRINCIPAL  •  FIGURE 3",
+      "title": "723 plaintes codées entre 5 corps",
+      "bullets": [
+        "18 695 publications en 8 langues",
+        "2 328 codées IA (419 double codage)",
+        "κ = 0,68 sujet · κ = 0,76 plainte",
+        "Discours seul, non une prévalence"
+      ],
+      "image_path": "docs/keynote/assets/fig3-complaints-by-body-fr.png",
+      "visual_cue": "Figure 3 : thèmes de plainte par acteur (n = 723, IC 95 % Wilson).",
+      "speaker_notes": "[11:10–12:25 | Prudence méthodologique]\nTEXTE : Études publiées et corpus propre sont séparés : 18 695 publications sur Bluesky, Hacker News et Stack Exchange. Deux modèles d'IA (aucun codeur humain) ont codé 2 328 messages (κ = 0,68 sujet, 0,76 plainte). Sur 723 plaintes : enseignants 28,9 %, élèves 23,2 %, parents 17,6 %, autorités 16,7 %, écoles 16,3 %. Seul l'anglais visait la correction.\n\nNOTE : Rappelez les limites LLM (Dai et al., 2023) et la part d'énonciateurs codés « autre » (48,8 %)."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "TAXONOMIE  •  FIGURE 4",
+      "title": "12 types utilisables (κ ≥ 0,60)",
+      "bullets": [
+        "Gestion école : 15,1 % (k=109)",
+        "Correction & salaire : 7,2 % chacun",
+        "Élève IA & copie : 6,5 % (k=47)",
+        "10 codes faibles ou rares exclus"
+      ],
+      "image_path": "docs/keynote/assets/fig4-complaints-by-type-fr.png",
+      "visual_cue": "Figure 4 : 12 types de plainte atteignant κ ≥ 0,60 et k ≥ 15 avec IC 95 % Wilson.",
+      "speaker_notes": "[12:25–13:30 | Rigueur]\nTEXTE : Seuls 12 codes passent κ ≥ 0,60 et k ≥ 15 ; 10 codes fragiles sont écartés. La gestion, discipline et ressources scolaires mènent à 15,1 %. Correction et salaire/statut font égalité à 7,2 %. IA et copie atteignent 6,5 %.\n\nNOTE : Exclure 10 codes peu fiables évite de présenter un signal faible comme acquis."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "VUE MULTILINGUE  •  FIGURE 5",
+      "title": "Les acteurs varient par langue (Bluesky)",
+      "bullets": [
+        "Prof : FR 43,1 %, EN 41,8 %, DE 35,6 %",
+        "Élève : ZH 39,1 %, KO 29,1 %",
+        "École : JA 27,5 % · TR prof 25,5 %",
+        "Langues ≠ pays ; paires rares"
+      ],
+      "image_path": "docs/keynote/assets/fig5-complaints-by-language-fr.png",
+      "visual_cue": "Figure 5 : carte thermique Bluesky des plaintes par langue (n = 618).",
+      "speaker_notes": "[13:30–14:35 | Regard international]\nTEXTE : Sur Bluesky seul, les thèmes enseignants mènent en français (43,1 %), anglais (41,8 %), allemand (35,6 %) et turc (25,5 %). Les élèves mènent en chinois (39,1 %) et coréen (29,1 %). L'école mène en japonais (27,5 %). Mais toute paire d'acteurs ne co-apparaît que dans 0 à 13 messages isolés.\n\nNOTE : N'assimilez jamais langue et nationalité (ex. chinois traditionnel)."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "ACTE III : BILAN",
+      "title": "Verdicts sur les 26 propositions",
+      "stat_value": "0 / 26",
+      "stat_label": "Étayées intégralement telles quelles (0 contredite)",
+      "bullets": [
+        "11 partiellement étayées (paires)",
+        "6 contestées : T1, T2, S2, S5, P2, M3",
+        "9 non testées : T3,T4,S4,S6,P1,P6,K1,M1,X1"
+      ],
+      "speaker_notes": "[14:35–15:50 | PAUSE 3s sur 0 / 26]\nTEXTE : Zéro sur 26 intégralement étayée, et zéro contredite. Onze sont partiellement étayées, six contestées et neuf totalement non testées. Personne n'a encore mesuré X1 : savoir si r(J) dépasse 1 ou reste en tension chronique.\n\nNOTE : Discutez la valeur d'un audit qui révèle exactement ce qui manque à la mesure."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "SECTION 14 : AGENDA",
+      "title": "9 vides, 5 priorités",
+      "left": {
+        "heading": "Champs et mesures",
+        "bullets": [
+          "Multi-corps : J, r(J)",
+          "Vérification : τ",
+          "Réexplication & rappel",
+          "Audit q̂ & friction"
+        ]
+      },
+      "right": {
+        "heading": "Enquêtes liées",
+        "bullets": [
+          "T3,T4,S4,S6,P1,P6,K1,M1,X1",
+          "Cohortes 5 acteurs",
+          "Codage humain validé",
+          "Tests interculturels"
+        ]
+      },
+      "speaker_notes": "[15:50–17:15 | Appel à la science]\nTEXTE : La Section 14 transforme ces neuf vides en feuille de route : zéro prescription politique, uniquement mesure et méthode. Nouveaux champs, indicateurs standardisés (τ, q̂, J), énigmes causales, sous-propositions réfutables et enquêtes longitudinales synchronisées à cinq acteurs.\n\nNOTE : Atelier rapide : faites esquisser un protocole respectueux de la vie privée pour un ID du Tableau 9."
+    },
+    {
+      "layout": "quote",
+      "kicker": "LIMITES ET INTÉGRITÉ",
+      "title": "Limites franches",
+      "quote": "Le travail est donné. Vérifier si un élève l'a réellement accompli et compris a un coût réel en temps humain, et personne n'assume aujourd'hui pleinement ce coût.",
+      "attribution": "H.P. Dalkıran  •  Revue rapide · IA non-auteur · Conflit UnTrap déclaré",
+      "speaker_notes": "[17:15–18:10 | Sincérité directe]\nTEXTE : Revue de cadrage rapide (non PRISMA) dominée par l'anglais. Soutien privé et IA entrent comme chocs externes. Assistance IA non-auteur sous supervision humaine. Conflit déclaré : je développe UnTrap, d'où une posture strictement diagnostique sans prescription logicielle ou politique.\n\nNOTE : Invitez la critique sur les trois hypothèses alternatives de la Section 12."
+    },
+    {
+      "layout": "closing",
+      "title": "Lisez la Section 14. Testez les liens.",
+      "subtitle": "Prépublication ouverte (CC BY 4.0)  •  Auditez, critiquez ou répliquez dans votre système",
+      "bullets": [
+        "v2.3.0-preprint (22.12.2026)  •  DOI: PENDING: DOI",
+        "Archive : github.com/polatdalkiran/hpd-articles/",
+        "Contact : polatdalkiran@gmail.com  •  ORCID 0009-0003-6925-4893"
+      ],
+      "speaker_notes": "[18:10–19:00 | Contact visuel direct]\nTEXTE : Revenons aux votes du début. Aucun groupe n'assume seul le coût de vérification : il circule. Ouvrez la Section 14 en premier et aidez à tester si ces cinq corps se stabilisent ou s'emballent dans votre culture. Merci.\n\nNOTE : Refaites le sondage d'ouverture et ouvrez la discussion sur le diagnostic et les méthodes."
+    }
+  ]
+}

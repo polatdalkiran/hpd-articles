@@ -1,0 +1,10 @@
+### fact-a: success models= denied=0 $0.000
+You've hit your 5-hour limit · resets 12pm (Europe/Istanbul)
+
+### fact-b: success models= denied=0 $0.000
+You've hit your 5-hour limit · resets 12pm (Europe/Istanbul)
+
+### fact-c: success models=claude-sonnet-5-5 denied=0 $0.016
+You've hit your 5-hour limit · resets 12pm (Europe/Istanbul)
+
+phase list-price cost $0.02

@@ -1,0 +1,23 @@
+### style-edit-b: done models=claude-sonnet-5-5 denied=0 $0.071
+I line-edited `06-parent.md`, `10-social-effects.md` and `13-limitations-ethics.md` in place and wrote `research/reviews/style-edited-b.md`, which lists each change in one line.
+
+The edits cover only the newest paragraphs:
+- **06:** the self-serving attribution sentences and the dissonance passage, now in plainer active wording. The dissonance passage still says the analysis is our inference.
+- **10:** the sentence that replaced the income-band figures.
+- **13:** the sixth-body paragraph.
+
+I changed no numbers, citation keys or hedges. I added and removed no citations.
+
+The `style` check gives the same result before and after: 5 tics, all in `00-front.md` and `15-statements.md`, which you didn't ask me to touch. I did not run the `citations` or `numbers` checks.
+
+### style-edit-a: done models=claude-sonnet-5-5 denied=0 $0.096
+I made seven light edits across `01-introduction.md`, `03-coupling-model.md` and `05-student.md`, and logged each in `research/reviews/style-edited-a.md`. The style check shows no tics in the three files either before or after. The 5 tics it still reports are in `00-front.md` and `15-statements.md`, which you didn't ask me to touch.
+
+- **01:** I rewrote the no-solution paragraph, dropping the "deliberate, not a gap" construction. I also changed "The short version of our thesis is" to "In short, we argue".
+- **03:** In the Nash equilibrium section I changed "The game below uses" to "We borrow". I also reworded the "further consequence" line.
+- **05:** "Pictures" became "illustrates". The hyperbolic-discounting sentence now ends "no moral lapse need be assumed", with the "our analogy, untested in classrooms" sentence left alone.
+
+Numbers, citation keys, math, table cells and hedges are unchanged. The self-determination sentences were already plain, so I left them as they were. I didn't run the `citations` or `numbers` checks.
+
+phase list-price cost $0.17; unfinished 0
+exit=0

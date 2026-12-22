@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 113405,
+ "stop_reason": "end_turn",
+ "session_id": "6b4c3bb5-76bf-47a7-9f1a-2f901d0c7af6",
+ "total_cost_usd": 0.12663099000000003,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 43279,
+  "cache_read_input_tokens": 144509,
+  "output_tokens": 15752,
+  "output_tokens_details": {
+   "thinking_tokens": 8945
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 43279,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 636,
+    "cache_read_input_tokens": 49075,
+    "cache_creation_input_tokens": 797,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 797
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 142126,
+   "outputTokens": 24635,
+   "cacheReadInputTokens": 144509,
+   "cacheCreationInputTokens": 43279,
+   "webSearchRequests": 9,
+   "costUSD": 0.12663099000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 10294,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 43279,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 18,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Wrote `research/sources/turkiye.json` with 18 sources. The file parses, and the library script's `fetch` check reads it fine.\n\n**Caveat:** I did not read any full text. Everything rests on search metadata and snippets. The script labels 8 entries `full-text`, but that label reflects the script's own classification, not my reading. Before citing, verify the DergiPark PDFs (`fetch` or WebFetch) and pull quotes from them.\n\n**Counts:** 9 DergiPark studies on homework, LGS/parental exam anxiety and TALIS-Türkiye; 2 OECD country notes (TALIS 2024, PISA 2022); TEDMEM 2025 report; 2 union items; 2 TÜİK items reproduced by alomaliye.com; 1 ministry-reform news item; 1 ERG 2025 press item.\n\n**Gaps:**\n- ERG 2025 report: no erg.org.tr URL found. Press reports conflict (804k vs 1.47m out-of-school children).\n- TEDMEM 2025 and ERG: no homework content found.\n- Shadow-education spending: no official figure found.\n- Child time-use with homework hours: not found.\n- TALIS 2024 homework items: not found.\n- Union pay and violence survey dates unstated.\n- Authors blank where the search gave none.\n- Shadow education and school competition are thinly covered.",
+ "ttft_ms": 1123,
+ "type": "result",
+ "duration_ms": 178938,
+ "uuid": "fed5e82c-714a-45e2-b7c0-81aed1fb53de",
+ "ttft_stream_ms": 984,
+ "time_to_request_ms": 366,
+ "first_content_frame_ms": 984,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

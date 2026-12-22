@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 14064,
+ "stop_reason": "end_turn",
+ "session_id": "ba31f2ee-9cb6-4520-a567-f560e9bff6f9",
+ "total_cost_usd": 0.0855267,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 15627,
+  "cache_read_input_tokens": 39127,
+  "output_tokens": 1909,
+  "output_tokens_details": {
+   "thinking_tokens": 488
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15627,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 308,
+    "cache_read_input_tokens": 18536,
+    "cache_creation_input_tokens": 1824,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1824
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 1909,
+   "cacheReadInputTokens": 39127,
+   "cacheCreationInputTokens": 15627,
+   "webSearchRequests": 0,
+   "costUSD": 0.0855267,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 488,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15627,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 12,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I line-edited sections 00 to 04 in place. The prose was already close to the Voice rules, so I made only three small edits and left the other files alone.\n\n- **`02-methods.md`:** \"The flow is as follows\" now reads \"The counts run as follows\".\n- **`03-coupling-model.md`:** the \"hinge\" sentence now reads \"The next three sections lean on this step.\"\n- **`04-teacher.md`:** \"This is the result that matters most here\" became a plainer sentence that points to the next part. The wording of the same-sentence tail also changed slightly.\n\nI did not touch any number, `[@id]`, table, equation, figure path, verdict or hedge. I ran `verify.py style en` before and after, and it reported 0 tics both times. I did not run the citations or numbers checks.\n\nOne thing for you to look at: `04-teacher.md` says T2 is \"untested\" and then \"also\" labels it contested. That is a verdict question, so I left it.",
+ "ttft_ms": 2058,
+ "type": "result",
+ "duration_ms": 18978,
+ "uuid": "ebe1401b-9036-4432-b9a7-3f117dd28e49",
+ "ttft_stream_ms": 1700,
+ "time_to_request_ms": 782,
+ "first_content_frame_ms": 1701,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

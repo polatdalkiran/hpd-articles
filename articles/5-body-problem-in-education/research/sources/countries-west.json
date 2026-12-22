@@ -1,0 +1,467 @@
+[
+ {
+  "id": "gallup-2026-walton-teacher-expectations-burnout",
+  "title": "Unclear and unrealistic expectations threaten teacher retention and wellbeing (Walton Family Foundation-Gallup press release)",
+  "authors": [
+   "Gallup"
+  ],
+  "year": 2026,
+  "venue": "Walton Family Foundation / Gallup",
+  "url": "https://www.gallup.com/file/analytics/710027/Walton-Family-Foundation-Gallup-Expectations-Press_Release.pdf",
+  "countries": [
+   "US"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1",
+   "T6"
+  ]
+ },
+ {
+  "id": "rand-2026-state-of-american-teacher",
+  "title": "Teachers' Stress, Burnout Continue to Outpace Those of Other Working Adults",
+  "authors": [
+   "RAND Corporation"
+  ],
+  "year": 2026,
+  "venue": "RAND",
+  "url": "https://www.rand.org/news/press/2026/06/teachers-stress-burnout-continue-to-outpace-those-of.html",
+  "countries": [
+   "US"
+  ],
+  "type": "report",
+  "propositions": [
+   "T1",
+   "T7"
+  ]
+ },
+ {
+  "id": "avoiding-us-helicopter-parents-2020",
+  "title": "Avoiding Us versus Them: How Schools' Dependence on Privileged \"Helicopter\" Parents Influences Enforcement of Rules",
+  "authors": [],
+  "year": 2020,
+  "venue": "American Sociological Review",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/0003122420905793",
+  "doi": "10.1177/0003122420905793",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/0003122420905793",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "P2",
+   "K1"
+  ]
+ },
+ {
+  "id": "nagb-2012-time-for-learning-naep",
+  "title": "TIME FOR LEARNING: An Exploratory Analysis of NAEP Data and Appendix",
+  "authors": [
+   "National Assessment Governing Board"
+  ],
+  "year": 2012,
+  "venue": "NAGB",
+  "url": "https://www.nagb.gov/reports-media/reports/time-for-learning-naep-data-analysis.html",
+  "countries": [
+   "US"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "S1"
+  ]
+ },
+ {
+  "id": "nfer-2026-school-teacher-labour-market-england",
+  "title": "School Teacher Labour Market in England Annual Report 2026",
+  "authors": [
+   "Worth, Jack",
+   "Scott, Michael"
+  ],
+  "year": 2026,
+  "venue": "NFER",
+  "url": "https://www.nfer.ac.uk/publications/school-teacher-labour-market-in-england-annual-report-2026/",
+  "pdf_url": "https://www.nfer.ac.uk/media/idcdsseo/the_school_teacher_workforce_in_england_annual_report_2026.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T7"
+  ]
+ },
+ {
+  "id": "parentkind-2024-national-parent-survey",
+  "title": "The National Parent Survey 2024",
+  "authors": [
+   "Parentkind"
+  ],
+  "year": 2024,
+  "venue": "Parentkind",
+  "url": "https://www.parentkind.org.uk/research-and-policy/parent-research/parent-voice-reports/national-parent-survey-2024",
+  "pdf_url": "https://parentkind.org.uk/assets/resources/NPS-24-Hyperlinked_compressed.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "P2",
+   "P5"
+  ]
+ },
+ {
+  "id": "igesr-2020-devoirs-faits-note-etape",
+  "title": "Mise en oeuvre des réformes en cours. Devoirs faits. Note d'étape. Février 2020",
+  "authors": [
+   "IGESR"
+  ],
+  "year": 2020,
+  "venue": "Inspection générale de l'éducation, du sport et de la recherche",
+  "url": "https://www.education.gouv.fr/igesr/mise-en-oeuvre-des-reformes-en-cours-devoirs-faits-note-d-etape-fevrier-2020-465096",
+  "countries": [
+   "FR"
+  ],
+  "type": "report",
+  "propositions": [
+   "P2",
+   "P3"
+  ]
+ },
+ {
+  "id": "rayou-2009-faire-ses-devoirs",
+  "title": "Faire ses devoirs (compte rendu de l'ouvrage dirigé par Patrick Rayou)",
+  "authors": [
+   "Café pédagogique"
+  ],
+  "year": 2009,
+  "venue": "Café pédagogique",
+  "url": "https://cafepedagogique.net/?p=95477",
+  "countries": [
+   "FR"
+  ],
+  "type": "opinion",
+  "propositions": [
+   "P3",
+   "P4"
+  ]
+ },
+ {
+  "id": "kakpo-2012-devoirs-maison-familles-populaires",
+  "title": "Les devoirs à la maison : mobilisation et désorientation des familles populaires",
+  "authors": [
+   "Kakpo, Séverine"
+  ],
+  "year": 2012,
+  "venue": "Presses universitaires de France",
+  "url": "https://insaniyat.crasc.dz/en/article/severine-kakpo-les-devoirs-a-la-maison-mobilisation-et-desorientation-des-familles-populaires-education-et-societe-paris-puf-2012-224-p",
+  "countries": [
+   "FR"
+  ],
+  "type": "study",
+  "propositions": [
+   "P3",
+   "P4",
+   "S4"
+  ]
+ },
+ {
+  "id": "who-benefits-homework-norway-2010",
+  "title": "Who benefits from homework assignments?",
+  "authors": [],
+  "year": 2010,
+  "venue": "Economics of Education Review",
+  "url": "https://ssb.brage.unit.no/ssb-xmlui/bitstream/11250/180393/1/dp566.pdf",
+  "pdf_url": "https://ssb.brage.unit.no/ssb-xmlui/bitstream/11250/180393/1/dp566.pdf",
+  "doi": "10.1016/j.econedurev.2010.07.001",
+  "countries": [
+   "NO"
+  ],
+  "type": "study",
+  "propositions": [
+   "P6",
+   "S2"
+  ]
+ },
+ {
+  "id": "kunnskapsdepartementet-2024-et-jevnere-utdanningslop",
+  "title": "Et jevnere utdanningsløp",
+  "authors": [
+   "Kunnskapsdepartementet"
+  ],
+  "year": 2024,
+  "venue": "Regjeringen.no (expert group report)",
+  "url": "https://cms12.regjeringen.no/contentassets/52d541c8fff94f3b84740a0e260c4597/no/pdfs/et-jevnere-utdanningslop.pdf",
+  "pdf_url": "https://cms12.regjeringen.no/contentassets/52d541c8fff94f3b84740a0e260c4597/no/pdfs/et-jevnere-utdanningslop.pdf",
+  "countries": [
+   "NO"
+  ],
+  "type": "report",
+  "propositions": [
+   "P6"
+  ]
+ },
+ {
+  "id": "norwegian-policy-free-homework-assistance-2020",
+  "title": "Norwegian Policy Initiative of Offering Free Homework Assistance in Schools",
+  "authors": [],
+  "year": 2020,
+  "venue": "SAGE (journal)",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/2096531120970951",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/2096531120970951",
+  "doi": "10.1177/2096531120970951",
+  "countries": [
+   "NO"
+  ],
+  "type": "study",
+  "propositions": [
+   "P2",
+   "P6"
+  ]
+ },
+ {
+  "id": "lch-2019-arbeitszeiterhebung",
+  "title": "Bericht LCH Arbeitszeiterhebung 2019",
+  "authors": [
+   "LCH"
+  ],
+  "year": 2019,
+  "venue": "LCH Dachverband Lehrerinnen und Lehrer Schweiz",
+  "url": "https://www.lch.ch/fileadmin/user_upload_lch/Aktuell/Medienkonferenzen/Bericht_LCH_Arbeitszeiterhebung_2019.pdf",
+  "countries": [
+   "CH"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T2"
+  ]
+ },
+ {
+  "id": "lch-2023-faktenblatt-hausaufgaben",
+  "title": "Hausaufgaben: unverzichtbare Lernaktivität oder überholtes pädagogisches Ritual? (Faktenblatt)",
+  "authors": [
+   "LCH"
+  ],
+  "year": 2023,
+  "venue": "LCH",
+  "url": "https://www.lch.ch/fileadmin/user_upload_lch/Orientierung/Faktenblaetter/20230330_Faktenblatt_LCH_Hausaufgaben_neu.pdf",
+  "countries": [
+   "CH"
+  ],
+  "type": "report",
+  "propositions": [
+   "S2",
+   "P2"
+  ]
+ },
+ {
+  "id": "erziehungsrat-schwyz-2024-petition-hausaufgaben",
+  "title": "Antwortschreiben Petition Kinderparlament (Hausaufgaben)",
+  "authors": [
+   "Erziehungsrat des Kantons Schwyz"
+  ],
+  "year": 2024,
+  "venue": "Kanton Schwyz",
+  "url": "https://www.sz.ch/public/upload/assets/79482/46_Antwortschreiben%20Petition%20Kinderparlament.pdf?fp=1",
+  "countries": [
+   "CH"
+  ],
+  "type": "report",
+  "propositions": [
+   "M3",
+   "P2"
+  ]
+ },
+ {
+  "id": "pro-juventute-2024-jugendstudie",
+  "title": "Pro Juventute Jugendstudie 2024",
+  "authors": [
+   "Pro Juventute"
+  ],
+  "year": 2024,
+  "venue": "Pro Juventute",
+  "url": "https://edudoc.ch/record/238506/files/pro_juventute_jugendstudie_2024_f.pdf",
+  "pdf_url": "https://edudoc.ch/record/238506/files/pro_juventute_jugendstudie_2024_f.pdf",
+  "countries": [
+   "CH"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S1",
+   "S5"
+  ]
+ },
+ {
+  "id": "ser-2024-enquete-satisfaction-suisse-romande",
+  "title": "Rapport enquête de satisfaction Suisse romande",
+  "authors": [
+   "Syndicat des Enseignants Romands"
+  ],
+  "year": 2024,
+  "venue": "SER",
+  "url": "https://le-ser.ch/wp-content/uploads/2024/09/Rapport-enquete-de-satisfaction-Suisse-romande-1.pdf",
+  "pdf_url": "https://le-ser.ch/wp-content/uploads/2024/09/Rapport-enquete-de-satisfaction-Suisse-romande-1.pdf",
+  "countries": [
+   "CH"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T7",
+   "T1"
+  ]
+ },
+ {
+  "id": "lch-2024-berufszufriedenheit-kurzbericht",
+  "title": "Kurzbericht LCH Berufszufriedenheitsstudie 2024",
+  "authors": [
+   "LCH"
+  ],
+  "year": 2024,
+  "venue": "LCH",
+  "url": "https://www.lch.ch/fileadmin/user_upload_legr/Dateien_Aktuelles/Kurzbericht_LCH-Berufszufriedenheitsstudie_2024.pdf",
+  "countries": [
+   "CH"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T7"
+  ]
+ },
+ {
+  "id": "valtioneuvosto-2025-talis-2024-finland",
+  "title": "TALIS 2024: Högstadielärarna är nöjda med sitt arbete",
+  "authors": [
+   "Valtioneuvosto"
+  ],
+  "year": 2025,
+  "venue": "Valtioneuvosto (Finnish Government)",
+  "url": "https://valtioneuvosto.fi/sv/-/1410845/talis-2024-hogstadielararna-ar-nojda-med-sitt-arbete-skolans-okade-mangfald-staller-nya-krav-pa-lararnas-kompetens",
+  "countries": [
+   "FI"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T7"
+  ]
+ },
+ {
+  "id": "oecd-2025-talis-2024-demands-of-teaching",
+  "title": "Results from TALIS 2024: The demands of teaching",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2025,
+  "venue": "OECD Publishing",
+  "url": "https://www.oecd.org/en/publications/results-from-talis-2024_90df6235-en/full-report/the-demands-of-teaching_0e941e2f.html",
+  "countries": [
+   "INT"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T5"
+  ]
+ },
+ {
+  "id": "tampere-2020-teacher-burnout-profiles",
+  "title": "Teacher burnout profiles 2020",
+  "authors": [],
+  "year": 2020,
+  "venue": "Tampere University (TRePo)",
+  "url": "https://trepo.tuni.fi/bitstream/10024/122297/2/Teacher_burnout_profiles_2020.pdf",
+  "pdf_url": "https://trepo.tuni.fi/bitstream/10024/122297/2/Teacher_burnout_profiles_2020.pdf",
+  "countries": [
+   "FI"
+  ],
+  "type": "study",
+  "propositions": [
+   "T6",
+   "T7"
+  ]
+ },
+ {
+  "id": "bosch-2025-deutsches-schulbarometer-lehrkraefte",
+  "title": "Deutsches Schulbarometer Lehrkräfte 2025",
+  "authors": [
+   "Robert Bosch Stiftung"
+  ],
+  "year": 2025,
+  "venue": "Robert Bosch Stiftung",
+  "url": "https://www.bosch-stiftung.de/sites/default/files/documents/2025-06/Deutsches%20Schulbarometer_Lehrkr%C3%A4fte_2025.pdf",
+  "pdf_url": "https://www.bosch-stiftung.de/sites/default/files/documents/2025-06/Deutsches%20Schulbarometer_Lehrkr%C3%A4fte_2025.pdf",
+  "countries": [
+   "DE"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T1",
+   "T6"
+  ]
+ },
+ {
+  "id": "paedagogik-2025-hausaufgaben-nuetzlich-notwendig",
+  "title": "»Hausaufgaben sind nützlich und notwendig«",
+  "authors": [],
+  "year": 2025,
+  "venue": "Pädagogik",
+  "url": "https://doi.org/10.3262/paed2509048",
+  "doi": "10.3262/paed2509048",
+  "countries": [
+   "DE"
+  ],
+  "type": "study",
+  "propositions": [
+   "S1"
+  ]
+ },
+ {
+  "id": "who-2024-hbsc-2021-22-school-pressure",
+  "title": "Rising school pressure and declining family support, especially among girls, finds new WHO/Europe report",
+  "authors": [
+   "WHO Regional Office for Europe"
+  ],
+  "year": 2024,
+  "venue": "WHO/Europe and HBSC",
+  "url": "https://www.who.int/europe/news/item/13-11-2024-rising-school-pressure-and-declining-family-support-especially-among-girls--finds-new-who-europe-report",
+  "countries": [
+   "INT"
+  ],
+  "type": "report",
+  "propositions": [
+   "S1",
+   "S5"
+  ]
+ },
+ {
+  "id": "e-homework-2026-meta-analysis-k12",
+  "title": "The effect of E-homework on K-12 students' academic achievements: a meta-analysis study.",
+  "authors": [],
+  "year": 2026,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1758739",
+  "doi": "10.3389/fpsyg.2026.1758739",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S7",
+   "S3"
+  ]
+ },
+ {
+  "id": "an-devoirs-ecrits-question",
+  "title": "Question écrite sur les devoirs à la maison à l'école primaire et réponse du ministère",
+  "authors": [
+   "Assemblée nationale"
+  ],
+  "year": null,
+  "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE19422.pdf",
+  "countries": [
+   "FR"
+  ],
+  "type": "report"
+ }
+]

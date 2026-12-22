@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 324836,
+ "stop_reason": "end_turn",
+ "session_id": "82247da1-44ea-4fc8-bc42-c2f366efe148",
+ "total_cost_usd": 1.3364435000000003,
+ "usage": {
+  "input_tokens": 86,
+  "cache_creation_input_tokens": 138698,
+  "cache_read_input_tokens": 3140395,
+  "output_tokens": 46744,
+  "output_tokens_details": {
+   "thinking_tokens": 13328
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 138698,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 521,
+    "cache_read_input_tokens": 124704,
+    "cache_creation_input_tokens": 20511,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 20511
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 86,
+   "outputTokens": 46744,
+   "cacheReadInputTokens": 3140395,
+   "cacheCreationInputTokens": 138698,
+   "webSearchRequests": 0,
+   "costUSD": 1.3364435000000003,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 13328,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 138698,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01Qae5DjxawazxSHDkQst428",
+   "tool_input": {
+    "command": "ls resources/library/countries-east resources/library/countries-west resources/library/social-media resources/library/teacher-workload"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 107,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `research/reviews/v2-validation-2.md`, a row-by-row table with Turkish replacements, covering lines 290–402. I did not edit the v2 file, and I did not run `verify.py` because the target is a library file.\n\nThe table has about 94 rows. Roughly, 6 are confirmed, 19 partly, 45 not found, 7 contradicted, 13 misleading and 4 scenario.\n\n- **Most figures are unverifiable:** all OECD TALIS items and RAND 2026 are metadata-only.\n- **No library source at all:** Russia, Egypt, Iran, Argentina, Brazil, Italy, Spain, Alberta, Singapore, Kaiser, Richardson and Indischool.\n- **Contradicted (main cases):**\n  - Korea's administrative-load figure is 46.9%, not 50%.\n  - The Swiss 22% burnout figure is for the general Swiss workforce (18%).\n  - UK marking time is 51% in 2023, not 46%.\n  - France's written-homework ban is described as largely respected.\n  - Line 381 says no primary social data was collected, but the project corpus has 18,695 posts.\n- **The r = 0.886 claim:** I could not find it in any source. A related 296-parent study reports involvement reducing anxiety, the opposite direction.\n\n**Gaps:** I did not fetch the OECD country-note PDFs, and the LCH 2019 PDF text may hold the Swiss overtime figures that the extracted parts lack. I also did not locate the post count in Liu & Feng.",
+ "ttft_ms": 1823,
+ "type": "result",
+ "duration_ms": 341671,
+ "uuid": "1fa24ae8-4d0b-4f7f-9fad-f7b0a4393279",
+ "ttft_stream_ms": 1125,
+ "time_to_request_ms": 487,
+ "first_content_frame_ms": 1126,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.744Z"
+}

@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 105421,
+ "stop_reason": "end_turn",
+ "session_id": "361f04db-2732-4969-80d2-4f0e30a36d37",
+ "total_cost_usd": 0.5255866,
+ "usage": {
+  "input_tokens": 38,
+  "cache_creation_input_tokens": 70314,
+  "cache_read_input_tokens": 757046,
+  "output_tokens": 16855,
+  "output_tokens_details": {
+   "thinking_tokens": 1220
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 70314,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 442,
+    "cache_read_input_tokens": 72624,
+    "cache_creation_input_tokens": 2423,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2423
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 38,
+   "outputTokens": 16855,
+   "cacheReadInputTokens": 757046,
+   "cacheCreationInputTokens": 70314,
+   "webSearchRequests": 0,
+   "costUSD": 0.5255866,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1220,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 70314,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01BuWsfZ8mM5PXGKknhCVHKT",
+   "tool_input": {
+    "command": "ls resources/library/school-ministry/jerrim-2022-accountability-stress resources/library/school-ministry/komatsu-2017-new-policy-law resources/library/school-ministry/hanushek-2012-growth resources/library/school-ministry/burgess-2013-league-tables resources/library/school-ministry/campbell-1979-planned-change resources/library/school-ministry/oecd-2018-how-decentralised-education-systems resources/library/school-ministry/breakspear-2012-pisa"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 60,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote 28 verified evidence rows, short of the 30–50 target. All 28 rows passed the verify script. Many key sources are metadata-only and can't be cited.\n\n**Files:** `research/evidence/ev-policy.jsonl` and `research/evidence/ev-policy.md` (verdicts on K1, K2, M1, M2, M3 and X1).\n\n**Verdicts:**\n- **Partly supported:** K2, M2 (political half only) and X1.\n- **Contested:** M3.\n- **No evidence:** K1 (one Turkish newspaper item), M1, M2's investor half and the centralised-versus-decentralised comparison.\n- **Foreign investment:** I found no direct evidence for the claim.\n- **Counter-evidence:** Dee and Jacob (US) find NCLB raised 4th-grade maths by 0.22 SD, and Jerrim finds only a modest accountability–stress correlation.\n\n**Gaps:**\n- Burgess 2013, Hanushek 2012, Ryan 2017, OECD 2018, the MEB LGS statement and the PISA/TALIS Turkey notes have no readable text.\n- The Campbell abstract has no quotable statement of the law.\n- Nothing is stored for FR, CN, KR, JP, NO or CH.\n- No row measures homework.",
+ "ttft_ms": 3292,
+ "type": "result",
+ "duration_ms": 177175,
+ "uuid": "897de3b0-5384-4f5d-b4f6-7b95d4c33356",
+ "ttft_stream_ms": 2964,
+ "time_to_request_ms": 2403,
+ "first_content_frame_ms": 2965,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

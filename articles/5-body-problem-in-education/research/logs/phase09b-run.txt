@@ -1,0 +1,24 @@
+### review-fix: done models=claude-sonnet-5-5 denied=1 $0.960
+I resolved most of the referee's issues, but three stay open and the generated article is not rebuilt. `verify.py citations en` and `style en` both pass. `numbers en` still flags 13 paragraphs. I checked every flagged figure against the stored quotes except the Swiss hours (2,086 to 2,222 and 1,916) and 1.01, which I did not re-check. I did not run `build en`.
+
+**Edited:** sections 00, 01, 04 to 15 in `docs/sections/en/`, plus `docs/INDEX.md` and `research/sources/school-ministry.json`.
+
+**Corrected from the stored quotes:**
+- The inverse sum now uses 4.6 hours, giving about 33 seconds per pupil a day.
+- Feedback effect is now d = 0.48. The stored text did not support the 0.55 figure or its interval.
+- Japan marking is now 4.3 hours (4.6 in 2018).
+- The 36.6% overtime figure was real (fiscal 2022), not a copy error.
+- The Sözcü article is dated 28 July 2023.
+
+**Verdicts:**
+- T1 and T2 are now Contested, so the totals read 11 partly supported, 6 contested, 0 contradicted and 9 untested.
+- Partly relevant grades are split by claim part.
+- The abstract carries the marking query caveat.
+
+**Open:**
+- **Reference authors (M11):** the guard blocks edits to `meta.json`. The Sözcü `meta.json` still says 2025; I corrected it only in the manifest.
+- **Figure 4 (M8):** I changed the caption, not the figure.
+- **Front matter and statements (M10):** author, affiliation, funding and repository are still placeholders for you to fill. I flagged the EdTech competing interest in the statements.
+
+phase list-price cost $0.96; unfinished 0
+exit=0

@@ -1,0 +1,111 @@
+{
+ "duration_api_ms": 133502,
+ "stop_reason": "end_turn",
+ "session_id": "2987fa56-11ee-4a72-85fb-44a18e73ad23",
+ "total_cost_usd": 0.20854838,
+ "usage": {
+  "input_tokens": 22,
+  "cache_creation_input_tokens": 46984,
+  "cache_read_input_tokens": 328928,
+  "output_tokens": 15814,
+  "output_tokens_details": {
+   "thinking_tokens": 5302
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 46984,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 460,
+    "cache_read_input_tokens": 48538,
+    "cache_creation_input_tokens": 3680,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 3680
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 218443,
+   "outputTokens": 28036,
+   "cacheReadInputTokens": 328928,
+   "cacheCreationInputTokens": 46984,
+   "webSearchRequests": 16,
+   "costUSD": 0.20854838,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 7068,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 46984,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01CHf4E8oYTt2fiYQoHwZ3Jp",
+   "tool_input": {
+    "command": ".claude/.venv/Scripts/python.exe -I -X utf8 -c \"import json,sys; p=r'J:\\untrap\\articles\\what-is-the-problem\\research\\sources\\ai-homework.json'; d=json.load(open(p,encoding='utf-8')); print(len(d))\"",
+    "description": "Validate manifest JSON parses and count entries"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 28,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `research/sources/ai-homework.json` with 17 entries, not 20. I used 17 WebSearch calls and 7 library.py searches. I could not validate the JSON afterwards because the guard blocked my check, and the Edit tool was unavailable, so I rewrote the file whole.\n\n**Gaps:**\n- No authors retrieved for the Computers & Education 2024 meta-analysis, the 2026 Nature meta-analysis of 35 studies, or the 2026 ERIC follow-up on high-school cheating. I left them out.\n- A 2026 meta-analysis (DOI 10.1057/s41599-026-07310-z) carries a retraction note. Excluded.\n- Not found or not searched: Korea, China, Japan, Turkey, Norway and Switzerland AI-homework data; Digital Education Council figures verified only from secondary coverage.\n- Bastani's country is recorded as INT; the search did not confirm it.\n- Glass & Kang's landing page is a press release, with no DOI seen.\n- The Ofcom homework statistic (about half of 8–17s) is unverified; it came from a secondary summary.\n- Common Sense Media excludes homework, so it has no propositions.\n\nSources: 17 entries, 4 of them counter-evidence or qualifying (Kestin, LearnLM, OECD, Gerlich's correlational caveat).",
+ "ttft_ms": 2039,
+ "type": "result",
+ "duration_ms": 103071,
+ "uuid": "27711fab-e450-467c-ac2b-bc92c7c7251e",
+ "ttft_stream_ms": 1828,
+ "time_to_request_ms": 1111,
+ "first_content_frame_ms": 1830,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

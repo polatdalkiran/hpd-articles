@@ -1,0 +1,22 @@
+[
+ {
+  "name": "writer-a",
+  "agent": "paper-writer",
+  "prompt": "You are Writer A. Read docs/outline.md and write every section file assigned to you there into docs/sections/en/. Keep to the word budgets and do not write other writers' sections. Use research/social/analysis.md, research/reviews/methods.md, research/provenance.md (binding) and research/model.json for our own numbers (these need no [@id], say they are ours). Before finishing run verify.py citations en and fix your files."
+ },
+ {
+  "name": "writer-b",
+  "agent": "paper-writer",
+  "prompt": "You are Writer B. Read docs/outline.md and write every section file assigned to you there into docs/sections/en/. Keep to the word budgets and do not write other writers' sections. Use research/social/analysis.md, research/reviews/methods.md, research/provenance.md (binding) and research/model.json for our own numbers (these need no [@id], say they are ours). Before finishing run verify.py citations en and fix your files."
+ },
+ {
+  "name": "writer-c",
+  "agent": "paper-writer",
+  "prompt": "You are Writer C. Read docs/outline.md and write every section file assigned to you there into docs/sections/en/. Keep to the word budgets and do not write other writers' sections. Use research/social/analysis.md, research/reviews/methods.md, research/provenance.md (binding) and research/model.json for our own numbers (these need no [@id], say they are ours). Before finishing run verify.py citations en and fix your files."
+ },
+ {
+  "name": "writer-d",
+  "agent": "paper-writer",
+  "prompt": "You are Writer D. Read docs/outline.md and write every section file assigned to you there into docs/sections/en/. Keep to the word budgets and do not write other writers' sections. Use research/social/analysis.md, research/reviews/methods.md, research/provenance.md (binding) and research/model.json for our own numbers (these need no [@id], say they are ours). Before finishing run verify.py citations en and fix your files."
+ }
+]

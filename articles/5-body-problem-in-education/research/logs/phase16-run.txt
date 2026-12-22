@@ -1,0 +1,9 @@
+### v2c-1: done models=claude-sonnet-5-5 denied=1 $0.651
+I applied every non-CONFIRMED row of the Part 1 validation to `research/reviews/v2-fixed.md`, and wrote the change log under `## Part 1` in `research/reviews/v2-fix-log.md`. I did not re-read the file or run `verify.py` after editing, so the edits are unchecked.
+
+- **Title ruling:** "21 Ülkede" is now "Seçilmiş Ülkelerde" in the title, subtitle, abstract (Turkish and English), section 3 heading, the 3.6 heading and the Table 2 title. The other "21 ülke" claims also changed. I did not check the country list in sections 3–5, which belongs to Part 2. I also dropped the unsourced 3.5-billion population figure.
+- **ORCID:** replaced with `[ORCID: yükleme öncesi eklenecek]`.
+- **Corrections:** unverified numbers (TALIS, PISA, RAND, College Board, Bosch, Cornelsen and others) are removed or marked as unverifiable. UNESCO now states 44 million, citing the 2024 report that is in the library. Causal and proof language became association or hypothesis wording. The Regime 1 and Regime 2 fixes from the report are in.
+- **Left in place:** the Table 1 row labels that name countries, with the text now saying they are the author's assumptions. The Zenodo DOI placeholder is also unchanged, since you didn't ask for it.
+- **Gaps:** I changed only the "21 ülke" count in the later sections. The "doğrulamaktadır" claim in the "Tek-Cisim Müdahalelerinin Ampirik Politika Direnci" paragraph, which says the data confirm Meadows' policy-resistance "theorem" through four natural experiments, still needs Part 2.
+

@@ -1,0 +1,39 @@
+[
+ {
+  "id": "cooper-2019-cognitive-dissonance-review",
+  "title": "Cognitive Dissonance: Where We've Been and Where We're Going",
+  "authors": [
+   "Cooper, Joel"
+  ],
+  "year": 2019,
+  "venue": "International Review of Social Psychology",
+  "doi": "10.5334/irsp.277",
+  "url": "https://doi.org/10.5334/irsp.277",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "P5"
+  ]
+ },
+ {
+  "id": "miller-1975-self-serving-biases-attribution",
+  "title": "Self-serving biases in the attribution of causality: Fact or fiction?",
+  "authors": [
+   "Miller, Dale T.",
+   "Ross, Michael"
+  ],
+  "year": 1975,
+  "venue": "Psychological Bulletin",
+  "doi": "10.1037/h0076486",
+  "url": "https://doi.org/10.1037/h0076486",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "P3"
+  ]
+ }
+]

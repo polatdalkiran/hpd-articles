@@ -1,0 +1,401 @@
+[
+ {
+  "id": "cooper-2006-homework",
+  "title": "Does Homework Improve Academic Achievement? A Synthesis of Research, 1987-2003",
+  "doi": "10.3102/00346543076001001",
+  "url": "https://doi.org/10.3102/00346543076001001",
+  "year": 2006,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "fan-2017-homework",
+  "title": "Homework and students' achievement in math and science: A 30-year meta-analysis, 1986-2015",
+  "doi": "10.1016/j.edurev.2016.11.003",
+  "url": "https://doi.org/10.1016/j.edurev.2016.11.003",
+  "year": 2017,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "fernandez-alonso-2015-homework-time",
+  "title": "Adolescents' homework performance in mathematics and science: Personal factors and teaching practices",
+  "doi": "10.1037/edu0000032",
+  "url": "https://doi.org/10.1037/edu0000032",
+  "year": 2015,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "kool-2010-demand",
+  "title": "Decision making and the avoidance of cognitive demand",
+  "doi": "10.1037/a0020198",
+  "url": "https://doi.org/10.1037/a0020198",
+  "year": 2010,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "david-2024-unpleasant-thinking",
+  "title": "The unpleasantness of thinking: A meta-analytic review of the association between mental effort and negative affect",
+  "doi": "10.1037/bul0000443",
+  "url": "https://doi.org/10.1037/bul0000443",
+  "year": 2024,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "inzlicht-2018-effort-paradox",
+  "title": "The Effort Paradox: Effort Is Both Costly and Valued",
+  "doi": "10.1016/j.tics.2018.01.007",
+  "url": "https://doi.org/10.1016/j.tics.2018.01.007",
+  "year": 2018,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "kurzban-2013-opportunity-cost",
+  "title": "An opportunity cost model of subjective effort and task performance",
+  "doi": "10.1017/S0140525X12003196",
+  "url": "https://doi.org/10.1017/S0140525X12003196",
+  "year": 2013,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "westbrook-2020-dopamine",
+  "title": "Dopamine promotes cognitive effort by biasing the benefits versus costs of cognitive work",
+  "doi": "10.1126/science.aaz5891",
+  "url": "https://doi.org/10.1126/science.aaz5891",
+  "year": 2020,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "steel-2007-procrastination",
+  "title": "The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure",
+  "doi": "10.1037/0033-2909.133.1.65",
+  "url": "https://doi.org/10.1037/0033-2909.133.1.65",
+  "year": 2007,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "galloway-2013-stress",
+  "title": "Nonacademic Effects of Homework in Privileged, High-Performing High Schools",
+  "doi": "10.1080/00220973.2012.745469",
+  "url": "https://doi.org/10.1080/00220973.2012.745469",
+  "year": 2013,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "nunez-2015-teacher-feedback",
+  "title": "Teachers' Feedback on Homework, Homework-Related Behaviors, and Academic Achievement",
+  "doi": "10.1080/00220671.2013.878298",
+  "url": "https://doi.org/10.1080/00220671.2013.878298",
+  "year": 2015,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "rosario-2015-feedback-homework",
+  "title": "The effects of teachers' homework follow-up practices on students' EFL performance: a randomized-group design",
+  "doi": "10.3389/fpsyg.2015.01528",
+  "url": "https://doi.org/10.3389/fpsyg.2015.01528",
+  "year": 2015,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "karau-1993-social-loafing",
+  "title": "Social loafing: A meta-analytic review and theoretical integration",
+  "doi": "10.1037/0022-3514.65.4.681",
+  "url": "https://doi.org/10.1037/0022-3514.65.4.681",
+  "year": 1993,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "ozyildirim-2022-homework-timss",
+  "title": "Time Spent on Homework and Academic Achievement: A Meta-analysis Study Related to Results of TIMSS",
+  "authors": [
+   "Ozyildirim, G."
+  ],
+  "year": 2022,
+  "venue": "Psicologia Educativa 28(1), 13-21",
+  "url": "https://journals.copmadrid.org/psed/art/psed2021a30",
+  "pdf_url": "https://journals.copmadrid.org/psed/archivos/1135_755X_psed_28_1_0013.pdf",
+  "doi": "10.5093/psed2021a30",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S1",
+   "T2"
+  ]
+ },
+ {
+  "id": "parental-homework-meta-2023",
+  "title": "Parental Homework Involvement and Students' Achievement: A Three-Level Meta-Analysis",
+  "authors": [],
+  "year": 2023,
+  "venue": "Psicothema",
+  "url": "https://doi.org/10.7334/psicothema2023.92",
+  "pdf_url": "https://www.psicothema.com/pdf/4826.pdf",
+  "doi": "10.7334/psicothema2023.92",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "P2",
+   "P4"
+  ]
+ },
+ {
+  "id": "homework-reverse-causality-2026",
+  "title": "Does Homework Help Improve Achievement or Follow Academic Difficulty? Direction, Measurement, and Confounding: A Systematic Review and Stratified Meta-Analysis",
+  "authors": [],
+  "year": 2026,
+  "venue": "SSRN",
+  "url": "https://doi.org/10.2139/ssrn.7704878",
+  "doi": "10.2139/ssrn.7704878",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "T1",
+   "S1"
+  ]
+ },
+ {
+  "id": "homework-latin-america-2019",
+  "title": "Homework and Academic Achievement in Latin America: A Multilevel Approach",
+  "authors": [],
+  "year": 2019,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2019.00095",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.00095/pdf",
+  "doi": "10.3389/fpsyg.2019.00095",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "T1",
+   "S1"
+  ]
+ },
+ {
+  "id": "grund-2026-thinking-unpleasant-critique",
+  "title": "Is thinking inherently unpleasant? A cautionary note on David, Vassena, and Bijleveld (2024)",
+  "authors": [
+   "Grund",
+   "Roelle",
+   "Schmid"
+  ],
+  "year": 2026,
+  "venue": "Psychological Bulletin 152, 201-206",
+  "url": "https://cris-portal.uni-muenster.de/portal/en/publication/193115402",
+  "countries": [
+   "INT"
+  ],
+  "type": "opinion",
+  "propositions": [
+   "S1"
+  ]
+ },
+ {
+  "id": "mental-effort-neurobiology-2023",
+  "title": "The Neurobiology of Activational Aspects of Motivation: Exertion of Effort, Effort-Based Decision Making, and the Role of Dopamine",
+  "authors": [],
+  "year": 2023,
+  "venue": "Annual Review of Psychology",
+  "url": "https://doi.org/10.1146/annurev-psych-020223-012208",
+  "doi": "10.1146/annurev-psych-020223-012208",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S5",
+   "S3"
+  ]
+ },
+ {
+  "id": "dopamine-cost-benefit-2022",
+  "title": "Toward a Unifying Account of Dopamine's Role in Cost-Benefit Decision Making",
+  "authors": [],
+  "year": 2022,
+  "venue": "Biological Psychiatry Global Open Science",
+  "url": "https://doi.org/10.1016/j.bpsgos.2022.02.010",
+  "doi": "10.1016/j.bpsgos.2022.02.010",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "S5"
+  ]
+ },
+ {
+  "id": "smartphone-problematic-academic-2024",
+  "title": "Problematic smartphone use and academic achievement: A systematic review and meta-analysis",
+  "authors": [],
+  "year": 2024,
+  "venue": "Journal of Behavioral Addictions",
+  "url": "https://doi.org/10.1556/2006.2024.00014",
+  "pdf_url": "https://akjournals.com/downloadpdf/view/journals/2006/aop/article-10.1556-2006.2024.00014/article-10.1556-2006.2024.00014.pdf",
+  "doi": "10.1556/2006.2024.00014",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "mobile-phone-academic-2018",
+  "title": "The effects of mobile phone use on academic performance: A meta-analysis",
+  "authors": [],
+  "year": 2018,
+  "venue": "Computers & Education",
+  "url": "https://doi.org/10.1016/j.compedu.2018.08.012",
+  "doi": "10.1016/j.compedu.2018.08.012",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "smartphone-addiction-learning-2021",
+  "title": "The effects of smartphone addiction on learning: A meta-analysis",
+  "authors": [],
+  "year": 2021,
+  "venue": "Computers in Human Behavior Reports",
+  "url": "https://doi.org/10.1016/j.chbr.2021.100114",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2451958821000622/pdf",
+  "doi": "10.1016/j.chbr.2021.100114",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "smartphone-usage-frequency-2025",
+  "title": "The impact of smartphone usage frequency on university students' academic performance: A meta-analysis of moderating factors",
+  "authors": [],
+  "year": 2025,
+  "venue": "Acta Psychologica",
+  "url": "https://doi.org/10.1016/j.actpsy.2025.105374",
+  "doi": "10.1016/j.actpsy.2025.105374",
+  "countries": [
+   "INT"
+  ],
+  "type": "meta",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "unesco-gem-2023-technology",
+  "title": "Technology in education: A tool on whose terms?",
+  "authors": [
+   "UNESCO"
+  ],
+  "year": 2023,
+  "venue": "UNESCO Global Education Monitoring Report 2023",
+  "url": "https://en.unesco.org/gem-report/2023/technology",
+  "countries": [
+   "INT"
+  ],
+  "type": "report",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "oecd-pisa-2022-volume-ii",
+  "title": "PISA 2022 Results (Volume II)",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2023,
+  "venue": "OECD Publishing",
+  "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-ii_a97db61c-en/full-report/component-12.html",
+  "countries": [
+   "INT"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "homework-strategies-2017",
+  "title": "Students' Achievement and Homework Assignment Strategies",
+  "authors": [],
+  "year": 2017,
+  "venue": "Frontiers in Psychology",
+  "url": "https://doi.org/10.3389/fpsyg.2017.00286",
+  "pdf_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00286/pdf",
+  "doi": "10.3389/fpsyg.2017.00286",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "T1",
+   "S2"
+  ]
+ }
+]

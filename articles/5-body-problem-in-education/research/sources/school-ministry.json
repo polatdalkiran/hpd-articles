@@ -1,0 +1,389 @@
+[
+ {
+  "id": "campbell-1979-planned-change",
+  "title": "Assessing the impact of planned social change",
+  "doi": "10.1016/0149-7189(79)90048-X",
+  "url": "https://doi.org/10.1016/0149-7189(79)90048-X",
+  "year": 1979,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "au-2007-high-stakes",
+  "title": "High-Stakes Testing and Curricular Control: A Qualitative Metasynthesis",
+  "doi": "10.3102/0013189X07306523",
+  "url": "https://doi.org/10.3102/0013189X07306523",
+  "year": 2007,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "jacob-2003-rotten-apples",
+  "title": "Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating",
+  "doi": "10.1162/00335530360698441",
+  "url": "https://doi.org/10.1162/00335530360698441",
+  "year": 2003,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "neal-2010-left-behind",
+  "title": "Left Behind by Design: Proficiency Counts and Test-Based Accountability",
+  "doi": "10.1162/rest.2010.12318",
+  "url": "https://doi.org/10.1162/rest.2010.12318",
+  "year": 2010,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "burgess-2013-league-tables",
+  "title": "A natural experiment in school accountability: The impact of school performance information on pupil progress",
+  "doi": "10.1016/j.jpubeco.2013.06.005",
+  "url": "https://doi.org/10.1016/j.jpubeco.2013.06.005",
+  "year": 2013,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "breakspear-2012-pisa",
+  "title": "The Policy Impact of PISA",
+  "doi": "10.1787/5k9fdfqffr28-en",
+  "url": "https://doi.org/10.1787/5k9fdfqffr28-en",
+  "year": 2012,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "jerrim-2022-accountability-stress",
+  "title": "School accountability and teacher stress: international evidence from the OECD TALIS study",
+  "doi": "10.1007/s11092-021-09360-0",
+  "url": "https://doi.org/10.1007/s11092-021-09360-0",
+  "year": 2022,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "ryan-2017-tba-stress",
+  "title": "Leaving the teaching profession: The role of teacher stress and educational accountability policies on turnover intent",
+  "doi": "10.1016/j.tate.2017.03.016",
+  "url": "https://doi.org/10.1016/j.tate.2017.03.016",
+  "year": 2017,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "hanushek-2012-growth",
+  "title": "Do better schools lead to more growth? Cognitive skills, economic outcomes, and causation",
+  "doi": "10.1007/s10887-012-9081-x",
+  "url": "https://doi.org/10.1007/s10887-012-9081-x",
+  "year": 2012,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "komatsu-2017-new-policy-law",
+  "title": "A new global policy regime founded on invalid statistics? Hanushek, Woessmann, PISA, and economic growth",
+  "doi": "10.1080/03050068.2017.1300008",
+  "url": "https://doi.org/10.1080/03050068.2017.1300008",
+  "year": 2017,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "dee-jacob-2011-nclb-student-achievement",
+  "title": "The impact of no Child Left Behind on student achievement",
+  "authors": [
+   "Dee, Thomas S.",
+   "Jacob, Brian A."
+  ],
+  "year": 2011,
+  "venue": "Journal of Policy Analysis and Management",
+  "url": "https://doi.org/10.1002/pam.20586",
+  "pdf_url": "http://www.nber.org/papers/w15531.pdf",
+  "doi": "10.1002/pam.20586",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "K2",
+   "M3"
+  ]
+ },
+ {
+  "id": "hanushek-woessmann-2015-knowledge-capital",
+  "title": "The Knowledge Capital of Nations: Education and the Economics of Growth",
+  "authors": [
+   "Hanushek, Eric A.",
+   "Woessmann, Ludger"
+  ],
+  "year": 2015,
+  "venue": "MIT Press",
+  "url": "https://doi.org/10.7551/mitpress/9780262029179.001.0001",
+  "doi": "10.7551/mitpress/9780262029179.001.0001",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "M2"
+  ]
+ },
+ {
+  "id": "morris-2018-pisa-for-development-governance",
+  "title": "PISA for Development: how the OECD and World Bank shaped education governance post-2015",
+  "authors": [
+   "Morris, Paul"
+  ],
+  "year": 2018,
+  "venue": "Globalisation, Societies and Education",
+  "url": "https://doi.org/10.1080/03050068.2018.1538635",
+  "pdf_url": "https://discovery.ucl.ac.uk/10063765/1/Morris_PISA%20for%20Development.%20How%20the%20OECD%20and%20World%20Bank%20shaped%20education%20governance%20post-2015_AAM.pdf",
+  "doi": "10.1080/03050068.2018.1538635",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "M2",
+   "M1"
+  ]
+ },
+ {
+  "id": "adamson-2017-pisa-policymaking-political-pantomime",
+  "title": "PISA, policymaking and political pantomime: education policy referencing between England and Hong Kong",
+  "authors": [
+   "Adamson, B.",
+   "Forestier, K.",
+   "Han, C.",
+   "Morris, P."
+  ],
+  "year": 2017,
+  "venue": "Globalisation, Societies and Education",
+  "url": "https://doi.org/10.1080/03050068.2017.1294666",
+  "pdf_url": "https://discovery.ucl.ac.uk/1540460/1/Morris_Adamson%20et%20al%20PISA%20policymaking%20and%20political%20pantomime.pdf",
+  "doi": "10.1080/03050068.2017.1294666",
+  "countries": [
+   "GB",
+   "CN"
+  ],
+  "type": "study",
+  "propositions": [
+   "M2"
+  ]
+ },
+ {
+  "id": "grey-2018-pisa-multiple-truths-mediatised-governance",
+  "title": "PISA: multiple 'truths' and mediatised global governance",
+  "authors": [
+   "Grey, S."
+  ],
+  "year": 2018,
+  "venue": "Globalisation, Societies and Education",
+  "url": "https://doi.org/10.1080/03050068.2018.1425243",
+  "pdf_url": "https://discovery.ucl.ac.uk/10041645/1/Grey_PISA_multiple_truths.pdf",
+  "doi": "10.1080/03050068.2018.1425243",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "M2",
+   "M1"
+  ]
+ },
+ {
+  "id": "ofsted-2024-ruth-perry-prevention-response",
+  "title": "Prevention of Future Deaths Report (Regulation 28): Ofsted's response",
+  "authors": [
+   "Ofsted"
+  ],
+  "year": 2024,
+  "venue": "GOV.UK",
+  "url": "https://www.gov.uk/government/publications/prevention-of-future-deaths-report-regulation-28-ofsteds-response",
+  "pdf_url": "https://assets.publishing.service.gov.uk/media/65a94f2db2f3c6000de5d56b/Prevention_of_Future_Deaths_Report__Regulation_28__-_Ofsteds_response.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T5",
+   "T6"
+  ]
+ },
+ {
+  "id": "berkshire-coroner-2023-ruth-perry-pfd",
+  "title": "Ruth Perry: Prevention of future deaths report",
+  "authors": [
+   "Berkshire Senior Coroner"
+  ],
+  "year": 2023,
+  "venue": "Courts and Tribunals Judiciary",
+  "url": "https://www.judiciary.uk/prevention-of-future-death-reports/ruth-perry-prevention-of-future-deaths-report/",
+  "pdf_url": "https://www.judiciary.uk/wp-content/uploads/2023/12/Ruth-Perry-Prevention-of-future-deaths-report-2023-0524_Published-1.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "T5",
+   "X1"
+  ]
+ },
+ {
+  "id": "beyond-ofsted-inquiry-2023-report",
+  "title": "Beyond Ofsted Report",
+  "authors": [
+   "Beyond Ofsted Inquiry"
+  ],
+  "year": 2023,
+  "venue": "NEU-sponsored inquiry, UCL IOE repository",
+  "url": "https://discovery.ucl.ac.uk/id/eprint/10182122/1/Beyond-Ofsted-Report.pdf",
+  "pdf_url": "https://discovery.ucl.ac.uk/id/eprint/10182122/1/Beyond-Ofsted-Report.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "K2",
+   "T5"
+  ]
+ },
+ {
+  "id": "fda-2025-hmi-overworked-survey",
+  "title": "New research reveals 98 per cent of His Majesty's inspectors are overworked",
+  "authors": [
+   "FDA"
+  ],
+  "year": 2025,
+  "venue": "FDA union",
+  "url": "https://www.fda.org.uk/news/new-research-reveals-98-per-cent-of-his-majestys-inspectors-are-overworked/",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "T5",
+   "K2"
+  ]
+ },
+ {
+  "id": "ofsted-2026-independent-wellbeing-impact-assessment",
+  "title": "Independent wellbeing impact assessment of the revised Ofsted framework",
+  "authors": [
+   "Ofsted"
+  ],
+  "year": 2026,
+  "venue": "GOV.UK, publication of independent evaluation",
+  "url": "https://assets.publishing.service.gov.uk/media/68b8762fcc8356c3c882aa4c/Independent_wellbeing_impact_assessment_of_the_revised_Ofsted_framework.pdf",
+  "pdf_url": "https://assets.publishing.service.gov.uk/media/68b8762fcc8356c3c882aa4c/Independent_wellbeing_impact_assessment_of_the_revised_Ofsted_framework.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "report",
+  "propositions": [
+   "K2",
+   "T5"
+  ]
+ },
+ {
+  "id": "oecd-2018-how-decentralised-education-systems",
+  "title": "How decentralised are education systems and what does it mean for schools?",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2018,
+  "venue": "OECD Publishing, Education at a Glance 2018 indicator D6",
+  "url": "https://www.oecd.org/education/how-decentralised-are-education-systems-and-what-does-it-mean-for-schools_e14575d5-en",
+  "countries": [
+   "INT"
+  ],
+  "type": "stats",
+  "propositions": [
+   "M1",
+   "X1"
+  ]
+ },
+ {
+  "id": "meb-2025-lgs-public-statement",
+  "title": "LGS sonuçlarına yönelik kamuoyunu yanıltıcı iddialarla ilgili açıklama",
+  "authors": [
+   "Milli Eğitim Bakanlığı"
+  ],
+  "year": 2025,
+  "venue": "MEB press statement",
+  "url": "https://www.meb.gov.tr/lgs-sonuclarina-yonelik-kamuoyunu-yaniltici-iddialarla-ilgili-aciklama/haber/37760/tr",
+  "countries": [
+   "TR"
+  ],
+  "type": "news",
+  "propositions": [
+   "K1",
+   "M2"
+  ]
+ },
+ {
+  "id": "sozcu-2025-private-school-grade-inflation-claims",
+  "title": "Parası olan puanı kaptı (private schools inflated diploma grades, YKS rankings)",
+  "authors": [
+   "Sözcü"
+  ],
+  "year": 2023,
+  "venue": "Sözcü newspaper",
+  "url": "https://www.sozcu.com.tr/parasi-olan-puani-kapti-wp7756704",
+  "countries": [
+   "TR"
+  ],
+  "type": "news",
+  "propositions": [
+   "K1"
+  ]
+ },
+ {
+  "id": "worldbank-2020-human-capital-index-update",
+  "title": "Four things to know about the Human Capital Index and an uncomfortable fact",
+  "authors": [
+   "World Bank"
+  ],
+  "year": 2020,
+  "venue": "World Bank Let's Talk Development blog",
+  "url": "https://blogs.worldbank.org/en/developmenttalk/four-things-know-about-human-capital-index-and-uncomfortable-fact",
+  "countries": [
+   "INT"
+  ],
+  "type": "report",
+  "propositions": [
+   "M2"
+  ]
+ }
+]

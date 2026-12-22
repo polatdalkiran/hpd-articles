@@ -1,0 +1,435 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "title": "Сургуулийн боловсролын таван биетт бодлого: Гэрийн даалгавар ба үнэлгээний шаардлага үндэсний боловсролын байгууллагууд, сургууль, багш, эцэг эх, сурагчдын хооронд хэрхэн шилждэг вэ",
+    "publication_date": "2026-12-22",
+    "publisher": "Zenodo",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "family_name": "DALKIRAN",
+          "given_name": "H.Polat",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0003-6925-4893"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "NONE"
+          }
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      }
+    ],
+    "description": "<p><strong>Abstract:</strong><br>Гэрийн даалгавар эсвэл шалгалт өгөхөд хэдхэн минут зарцуулдаг бол хариулт бүрийг нягтлан шалгахад олон цаг ордог. Зохиогчийн таван биетт тайлбарт энэ тэгш бус баталгаажуулалтын зардал харилцан уялдаатай таван бүлгийн хооронд шилждэг: үндэсний боловсролыг хариуцдаг байгууллагууд (яам, холбооны болон муж улсын газрууд, үндэсний боловсролын байгууллагууд), сургуулиуд, багш нар, эцэг эхчүүд, сурагчид. Зохиогчийн 26 таамаглалын алийг нь ч бүх нийтэд түгээмэл тохиолддог эсвэл батлагдсан үнэн гэж үзээгүй; таамаглал бүр нь зөвхөн зохиогчийн өөрийн амьдралын мөчлөгт тохиолдсон, эхэндээ Туркийн нөхцөл байдалд тулгуурласан ажиглалтаас ургасан дүгнэлт бөгөөд улс орнуудын тусгалыг шалгаж, соёл, бүс нутгийн онцлогт суурилсан шинэ судалгааг өдөөх зорилготой. Зөвхөн оношилгооны хүрээтэй энэ судалгаа бодлого, сургалт, програм хангамжийн шийдэл санал болголгүйгээр уг 26 таамаглалыг шалгадаг. Судалгаанд түргэвчилсэн тойм (275 эх сурвалж, үгчилсэн эшлэлээр баталгаажсан 320 нотолгооны мөр), шалгах цагийн хязгаар ба ангийн стратегийн зан төлөвийн албан ёсны загвар, үндэсний боловсролын үзүүлэлтүүд, найман хэлээр цуглуулсан 18,695 олон нийтийн нийтлэлийн загвараар кодлогдсон түүвэр (2,328 кодлогдсон, 723 гомдол, 419 давхар кодлогдсон) зэргийг хослуулав. Нийтлэгдсэн нотолгоонууд хос хосоороо ачаалал шилждэгийг хэсэгчлэн дэмжиж байна; тухайлбал багшийн даалгавар засах цаг (OECD TALIS 2024 дундаж долоо хоногт 4.6 цаг, зохиогчийн арифметик хувилбарт 13.9 цаг), шалгахтай холбоотой стресс, сурагчид хойшилсон дүнгээс илүү агшин зуурын урамшууллыг илүүд үзэх хандлага, үүсгэгч хиймэл оюуны товчлол, гэрийн даалгаврын маргаан, сургуулийн шалгалтын дарамт зэрэг багтана. Харин таван бүлэг бүгд нийлж тогтворгүй эргүүлэгт түгжигддэг эсэх нь туршилтын хувьд шалгагдаагүй хэвээр байна, учир нь таван бүлгийн харилцан үйлчлэлийг хамтад нь хэмжих нь ховор. Унших заавар: урт бичвэр, томьёонуудыг дарааллаар нь уншихын оронд эхлээд 14-р хэсгээс (Дүгнэлт ба ирээдүйн судалгааны хөтөлбөр) үндсэн үр дүн болон шалгагдаагүй таамаглалд зориулсан судалгааны салбар, хэмжүүр, асуудал, дэд таамаглал, санал асуулгын тогтолцоог харж, дараа нь шаардлагатай бол 2-оос 13-р хэсгүүдийг судалж үзэхийг зөвлөж байна.</p><hr><p><strong>Author Disclaimer &amp; Publication Statements</strong></p><p><strong>Contributors:</strong><br>H.P. Dalkıran - Цорын ганц зохиогч (үзэл баримтлалын архитектур, таван биетт бодлогын хүрээ, 26 таамаглал, судалгааны протокол, онолын нэгтгэл болон судалгааны бүрэн хариуцлага) · Хиймэл оюуны судалгааны туслахууд (Antigravity / Claude; зохиогч бус тооцооллын хэрэгслүүд) - хүний тасралтгүй хяналт дор олон сангийн ном зүйн хайлт, баримт бичиг индексжүүлэлт, үгчилсэн эшлэл шалгах скрипт, загвараар кодлогдсон нийгмийн сүлжээний корпусын ангилал, дахин бүтээх зураг зурах скрипт, энгийн хэл найруулгын хяналт, монгол орчуулга ба найруулгын дэмжлэг<br><br><strong>License:</strong><br>Creative Commons Attribution 4.0 International (CC BY 4.0) - Зохиогч болон анхны бүтээлийг зохих ёсоор дурдсан тохиолдолд ямар ч зорилгоор, ямар ч хэлбэр, хэрэгслээр чөлөөтэй хуулбарлах, түгээх, өөрчлөн ашиглах боломжтой (https://creativecommons.org/licenses/by/4.0/).<br><br><strong>Privacy Policy:</strong><br>Нээлттэй хандалттай эрдэм шинжилгээний урьдчилсан хэвлэл. Хувийн болон хүнийг шууд оролцуулсан өгөгдөл цуглуулаагүй; судалгаанд шинжилсэн олон нийтийн сүлжээний нийтлэлүүдээс хувийн мэдээллийг арилгаж, нэг бүртгэлээс авах тоог хязгаарласан бөгөөд дахин түгээхгүй.<br><br><strong>AI Notice:</strong><br>Нээлттэй хандалттай урьдчилсан хэвлэл бөгөөд хараахан албан ёсны хянан магадлагаанд (peer review) ороогүй. Хүний тасралтгүй хяналт дор зохиогч бус хиймэл оюуны хэрэгслүүдийн ил тод техник, шинжилгээ, найруулгын туслалцаатайгаар бэлтгэсэн. Бүх анхдагч үзэл баримтлал, албан ёсны тодорхойлолт, онолын хүрээ болон шинжилгээний дүгнэлтүүд зөвхөн зохиогчоос гаралтай. Хиймэл оюуны хэрэгслүүд нарийн алдаа эсвэл орхигдуулалт гаргах эрсдэлтэй тул бүх мэдэгдэл, эшлэл болон тоон баримтуудын хариуцлагыг зөвхөн зохиогч хүлээнэ.<br><br><strong>Invitation to Contribute:</strong><br>Шинжлэх ухааны шүүмж ба давтан судалгааны нээлттэй урилга: боловсролын бодлого болон нарийн төвөгтэй тогтолцооны судлаачид, бие даасан эрдэмтэд, арга зүйчид, салбарын мэргэжилтнүүд нотолгооны мөрийг нягталж, онолын мэдэгдлийг сорин шалгах эсвэл бие даасан давтан судалгаа хийхийг урьж байна. GitHub сангаар (https://github.com/polatdalkiran/hpd-articles/) эсвэл polatdalkiran@gmail.com хаягаар холбогдоно уу.<br><br><strong>Funding:</strong><br>Бие даан өөрийн санхүүжилтээр хийсэн судалгаа; энэхүү ажлыг төлөвлөх, гүйцэтгэх, түгээхэд гаднын тэтгэлэг, байгууллагын ивээн тэтгэлэг болон арилжааны санхүүжилт аваагүй.<br><br><strong>Competing Interests:</strong><br>Зохиогч (H.P. Dalkıran) сурагчдын мета-танин мэдэхүй болон гэрийн даалгаврын үйл явцад чиглэсэн UnTrap боловсролын програм хангамж хөгжүүлж байгаа бөгөөд гэрийн даалгавар шалгах ба үнэлгээний ачааллыг судалсан энэ өгүүлэлд үүнийг сонирхлын бодит зөрчил болгон мэдүүлж байна; програм хангамж, сурган хүмүүжүүлэх эсвэл бодлогын зөвлөмж өгдөггүй, зөвхөн оношилгоонд суурилсан загвар нь өрөөсгөл хандлагыг бууруулна.<br><br><strong>Data Repository:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education). Нээлттэй судалгааны хэрэглэгдэхүүнүүд, тухайлбал эх сурвалжийн жагсаалт (research/sources/), үгчилсэн эшлэлээр баталгаажсан нотолгооны бүртгэл (research/evidence/), судалгааны протокол (research/5-body-problem-in-education/protocol.md), сөрөг шүүмж ба нэгтгэлийн бичлэгүүд (research/reviews/, research/brainstorm/), дахин бүтээх боломжтой вектор зургууд (docs/figures/*.svg), дагалдах баримт бичгүүд (docs/) нь нээлттэй санд хадгалагдсан. Гуравдагч этгээдийн зохиогчийн эрхтэй бүрэн эх баримтууд (resources/library/) болон нийгмийн сүлжээний түүхий нийтлэлүүдийг дахин түгээхгүй.<br><br><strong>Author Review Status:</strong><br>Сургуулийн боловсролын таван биетт бодлого: Гэрийн даалгавар ба үнэлгээний шаардлага үндэсний боловсролын байгууллагууд, сургууль, багш, эцэг эх, сурагчдын хооронд хэрхэн шилждэг вэ (5-body-problem-in-education, 2.3.0-preprint). Энэхүү урьдчилсан хэвлэлийг үгчилсэн эшлэлээр шалгасан нотолгооны бүртгэл, математик загварын аудит, эсрэг байр суурьт шүүмж, дотоод хянан магадлагаа болон энгийн, олон нийтэд ойлгомжтой хэллэг, оршил өмнөх тайлбар толь, анхдагч эх сурвалжийн шууд эшлэл, хийсвэр зохиолтоос сэргийлсэн хамгаалалтыг баталгаажуулах гүнзгий хяналтаар эцэслэсэн. Бүх анхдагч үзэл баримтлалын тодорхойлолт, таван биетт хүрээ, 26 таамаглал болон шинжилгээний дүгнэлт нь зөвхөн зохиогчийнх бөгөөд эшлэл, ишлэл, тоон баримт бүрийн эцсийн хариуцлагыг зохиогч хүлээнэ.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "version": "2.3.0-preprint",
+    "subjects": [
+      {
+        "subject": "таван биетт бодлого"
+      },
+      {
+        "subject": "гэрийн даалгавар"
+      },
+      {
+        "subject": "үнэлгээний ачаалал"
+      },
+      {
+        "subject": "багшийн ажлын ачаалал"
+      },
+      {
+        "subject": "эцэг эхийн оролцоо"
+      },
+      {
+        "subject": "сургуулийн хариуцлага тооцох тогтолцоо"
+      },
+      {
+        "subject": "шалгалтын тоглоом"
+      },
+      {
+        "subject": "үүсгэгч хиймэл оюун"
+      },
+      {
+        "subject": "нарийн төвөгтэй тогтолцоо"
+      },
+      {
+        "subject": "харьцуулсан боловсрол"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/polatdalkiran/hpd-articles/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "references": [
+      {
+        "reference": "H.P. Dalkıran. HPD Articles — Independent Research Repository (5-body-problem-in-education). https://github.com/polatdalkiran/hpd-articles/"
+      }
+    ]
+  },
+  "custom_fields": {}
+}

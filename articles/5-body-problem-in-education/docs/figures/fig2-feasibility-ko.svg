@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="774.8587pt" height="390.0912pt" viewBox="0 0 774.8587 390.0912" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-22T21:16:56.516790</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 390.0912 
+L 774.8587 390.0912 
+L 774.8587 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.572 350.1072 
+L 365.453869 350.1072 
+L 365.453869 112.0752 
+L 45.572 112.0752 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 45.572 339.337228 
+L 365.453869 339.337228 
+L 365.453869 112.0752 
+L 45.572 112.0752 
+z
+" clip-path="url(#p243c1424dc)" style="fill: #fef2f2; opacity: 0.65; stroke: #fef2f2; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="77.96833" y="360.61145" transform="rotate(-0 77.96833 360.61145)">5</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="141.740632" y="360.61145" transform="rotate(-0 141.740632 360.61145)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="205.512935" y="360.61145" transform="rotate(-0 205.512935 360.61145)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="269.285237" y="360.61145" transform="rotate(-0 269.285237 360.61145)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="333.05754" y="360.61145" transform="rotate(-0 333.05754 360.61145)">60</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="205.512935" y="373.67545" transform="rotate(-0 205.512935 373.67545)">문항당 점검 시간 τ (초)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 45.572 350.1072 
+L 365.453869 350.1072 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="353.609325" transform="rotate(-0 42.072 353.609325)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 45.572 318.889889 
+L 365.453869 318.889889 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_8">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="322.392014" transform="rotate(-0 42.072 322.392014)">50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 45.572 287.672577 
+L 365.453869 287.672577 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_9">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="291.174702" transform="rotate(-0 42.072 291.174702)">100</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 45.572 256.455266 
+L 365.453869 256.455266 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_10">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="259.957391" transform="rotate(-0 42.072 259.957391)">150</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 45.572 225.237954 
+L 365.453869 225.237954 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="228.740079" transform="rotate(-0 42.072 228.740079)">200</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 45.572 194.020643 
+L 365.453869 194.020643 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="197.522768" transform="rotate(-0 42.072 197.522768)">250</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <path d="M 45.572 162.803331 
+L 365.453869 162.803331 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="166.305456" transform="rotate(-0 42.072 166.305456)">300</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <path d="M 45.572 131.58602 
+L 365.453869 131.58602 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="fill: #1e293b; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="42.072" y="135.088145" transform="rotate(-0 42.072 135.088145)">350</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="21.40425" y="231.0912" transform="rotate(-90 21.40425 231.0912)">8교시 수업일 대비 비율 (320분)</text>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 45.572 350.1072 
+L 365.453869 350.1072 
+" style="fill: none; stroke: #cbd5e1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 60.112085 350.1072 
+L 95.824574 350.1072 
+L 95.824574 333.874198 
+L 60.112085 333.874198 
+z
+" clip-path="url(#p243c1424dc)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 123.884387 350.1072 
+L 159.596877 350.1072 
+L 159.596877 317.578761 
+L 123.884387 317.578761 
+z
+" clip-path="url(#p243c1424dc)" style="fill: #1e3a8a; stroke: #0f172a; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 187.65669 350.1072 
+L 223.369179 350.1072 
+L 223.369179 285.050323 
+L 187.65669 285.050323 
+z
+" clip-path="url(#p243c1424dc)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 251.428992 350.1072 
+L 287.141482 350.1072 
+L 287.141482 252.584319 
+L 251.428992 252.584319 
+z
+" clip-path="url(#p243c1424dc)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 315.201295 350.1072 
+L 350.913784 350.1072 
+L 350.913784 154.999003 
+L 315.201295 154.999003 
+z
+" clip-path="url(#p243c1424dc)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_16">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(67.085486 318.763074)">26.0%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(67.818767 327.762899)">(6.9h)</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #1e293b; font: 600 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(130.120351 302.461938)">52.1%</text>
+    <text style="fill: #1e293b; font: 600 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(128.47507 311.574338)">(13.9h)</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(192.521091 269.939199)">104.2%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(193.254372 278.939024)">(27.8h)</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(256.293393 237.473195)">156.2%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(257.026675 246.47302)">(41.7h)</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(320.065696 139.88788)">312.5%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(320.798977 148.887705)">(83.3h)</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #0f172a; font: 700 9.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="45.572" y="102.0752" transform="rotate(-0 45.572 102.0752)">A. 객관식 문항 (Q_day=10, n=50/주)</text>
+   </g>
+   <g id="line2d_22">
+    <path d="M 45.572 287.672577 
+L 365.453869 287.672577 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke-dasharray: 6.105,2.64; stroke-dashoffset: 0; stroke: #b45309; stroke-width: 1.65"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 45.572 339.337228 
+L 365.453869 339.337228 
+" clip-path="url(#p243c1424dc)" style="fill: none; stroke: #0f766e; stroke-width: 1.85; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 136.195772 209.916832 
+Q 132.116898 251.118395 141.024321 290.704128 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 141.818419 287.491433 
+L 141.024321 290.704128 
+L 138.930624 288.141233 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_22">
+    <g id="patch_11">
+     <path d="M 99.93847 207.478875 
+L 177.165564 207.478875 
+Q 179.385564 207.478875 179.385564 205.258875 
+L 179.385564 179.227525 
+Q 179.385564 177.007525 177.165564 177.007525 
+L 99.93847 177.007525 
+Q 97.71847 177.007525 97.71847 179.227525 
+L 97.71847 205.258875 
+Q 97.71847 207.478875 99.93847 207.478875 
+z
+" style="fill: #eff6ff; stroke: #1e3a8a; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="fill: #1e3a8a; font: 600 7.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(116.126548 185.332525)">기준 (τ=10초)</text>
+    <text style="fill: #1e3a8a; font: 600 7.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(99.93847 194.47985)">W=13.89 h/주 | u=3.02</text>
+    <text style="fill: #1e3a8a; font: 600 7.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(126.234486 203.667875)">q̄=0.33</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 410.237331 350.1072 
+L 730.1192 350.1072 
+L 730.1192 112.0752 
+L 410.237331 112.0752 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 410.237331 339.337228 
+L 730.1192 339.337228 
+L 730.1192 112.0752 
+L 410.237331 112.0752 
+z
+" clip-path="url(#p866b6bcecd)" style="fill: #fef2f2; opacity: 0.65; stroke: #fef2f2; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_24"/>
+     <g id="text_23">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="442.63366" y="360.61145" transform="rotate(-0 442.63366 360.61145)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_25"/>
+     <g id="text_24">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="506.405963" y="360.61145" transform="rotate(-0 506.405963 360.61145)">10</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_26"/>
+     <g id="text_25">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="570.178265" y="360.61145" transform="rotate(-0 570.178265 360.61145)">20</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_27"/>
+     <g id="text_26">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="633.950568" y="360.61145" transform="rotate(-0 633.950568 360.61145)">30</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_28"/>
+     <g id="text_27">
+      <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="697.72287" y="360.61145" transform="rotate(-0 697.72287 360.61145)">60</text>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="570.178265" y="373.67545" transform="rotate(-0 570.178265 373.67545)">문항당 점검 시간 τ (초)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_9">
+     <g id="line2d_29">
+      <path d="M 410.237331 350.1072 
+L 730.1192 350.1072 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_31">
+      <path d="M 410.237331 318.889889 
+L 730.1192 318.889889 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_33">
+      <path d="M 410.237331 287.672577 
+L 730.1192 287.672577 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_35">
+      <path d="M 410.237331 256.455266 
+L 730.1192 256.455266 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36"/>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_37">
+      <path d="M 410.237331 225.237954 
+L 730.1192 225.237954 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38"/>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_39">
+      <path d="M 410.237331 194.020643 
+L 730.1192 194.020643 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40"/>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_41">
+      <path d="M 410.237331 162.803331 
+L 730.1192 162.803331 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_42"/>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_43">
+      <path d="M 410.237331 131.58602 
+L 730.1192 131.58602 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_44"/>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 410.237331 350.1072 
+L 730.1192 350.1072 
+" style="fill: none; stroke: #cbd5e1; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 424.777416 350.1072 
+L 460.489905 350.1072 
+L 460.489905 343.613999 
+L 424.777416 343.613999 
+z
+" clip-path="url(#p866b6bcecd)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 488.549718 350.1072 
+L 524.262208 350.1072 
+L 524.262208 337.120798 
+L 488.549718 337.120798 
+z
+" clip-path="url(#p866b6bcecd)" style="fill: #1e3a8a; stroke: #0f172a; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 552.322021 350.1072 
+L 588.03451 350.1072 
+L 588.03451 324.071962 
+L 552.322021 324.071962 
+z
+" clip-path="url(#p866b6bcecd)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 616.094323 350.1072 
+L 651.806813 350.1072 
+L 651.806813 311.085561 
+L 616.094323 311.085561 
+z
+" clip-path="url(#p866b6bcecd)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 679.866626 350.1072 
+L 715.579115 350.1072 
+L 715.579115 272.063921 
+L 679.866626 272.063921 
+z
+" clip-path="url(#p866b6bcecd)" style="fill: #60a5fa; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_29">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(431.750817 328.502876)">10.4%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(432.484098 337.502701)">(2.8h)</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #1e293b; font: 600 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(494.785682 322.003975)">20.8%</text>
+    <text style="fill: #1e293b; font: 600 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(495.3824 331.116375)">(5.6h)</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(559.295422 308.960839)">41.7%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(557.919703 317.960664)">(11.1h)</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(623.067724 295.974437)">62.5%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(621.692005 304.974262)">(16.7h)</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(684.731027 256.952798)">125.0%</text>
+    <text style="fill: #1e293b; font: 7.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(685.464308 265.952623)">(33.3h)</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #0f172a; font: 700 9.6px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="410.237331" y="102.0752" transform="rotate(-0 410.237331 102.0752)">B. 서술형 문항 (Q_day=4, n=20/주)</text>
+   </g>
+   <g id="line2d_45">
+    <path d="M 410.237331 287.672577 
+L 730.1192 287.672577 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke-dasharray: 6.105,2.64; stroke-dashoffset: 0; stroke: #b45309; stroke-width: 1.65"/>
+   </g>
+   <g id="line2d_46">
+    <path d="M 410.237331 339.337228 
+L 730.1192 339.337228 
+" clip-path="url(#p866b6bcecd)" style="fill: none; stroke: #0f766e; stroke-width: 1.85; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 500.926639 234.894574 
+Q 497.335419 273.372903 505.684914 310.246884 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 506.474679 307.033121 
+L 505.684914 310.246884 
+L 503.587762 307.686814 
+z
+" style="fill: #1e3a8a; stroke: #1e3a8a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_35">
+    <g id="patch_21">
+     <path d="M 466.786801 232.452724 
+L 539.647895 232.452724 
+Q 541.867895 232.452724 541.867895 230.232724 
+L 541.867895 204.201374 
+Q 541.867895 201.981374 539.647895 201.981374 
+L 466.786801 201.981374 
+Q 464.566801 201.981374 464.566801 204.201374 
+L 464.566801 230.232724 
+Q 464.566801 232.452724 466.786801 232.452724 
+z
+" style="fill: #eff6ff; stroke: #1e3a8a; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <text style="fill: #1e3a8a; font: 600 7.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(480.791879 210.306374)">기준 (τ=10초)</text>
+    <text style="fill: #1e3a8a; font: 600 7.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(466.786801 219.453699)">W=5.56 h/주 | u=1.21</text>
+    <text style="fill: #1e3a8a; font: 600 7.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(490.899817 228.641724)">q̄=0.83</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="matplotlib.axis_5">
+    <g id="ytick_17">
+     <g id="line2d_47"/>
+     <g id="text_36">
+      <text style="fill: #475569; font: 8.3px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="733.6192" y="353.410341" transform="rotate(-0 733.6192 353.410341)">0</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_48"/>
+     <g id="text_37">
+      <text style="fill: #475569; font: 8.3px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="733.6192" y="306.584373" transform="rotate(-0 733.6192 306.584373)">20</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_49"/>
+     <g id="text_38">
+      <text style="fill: #475569; font: 8.3px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="733.6192" y="259.758406" transform="rotate(-0 733.6192 259.758406)">40</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_50"/>
+     <g id="text_39">
+      <text style="fill: #475569; font: 8.3px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="733.6192" y="212.932439" transform="rotate(-0 733.6192 212.932439)">60</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_51"/>
+     <g id="text_40">
+      <text style="fill: #475569; font: 8.3px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="733.6192" y="166.106472" transform="rotate(-0 733.6192 166.106472)">80</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_52"/>
+     <g id="text_41">
+      <text style="fill: #475569; font: 8.3px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="733.6192" y="119.280505" transform="rotate(-0 733.6192 119.280505)">100</text>
+     </g>
+    </g>
+    <g id="text_42">
+     <text style="fill: #475569; font: 8.8px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="758.44295" y="231.0912" transform="rotate(-90 758.44295 231.0912)">주간 전체 점검 수요 W (시간/주)</text>
+    </g>
+   </g>
+  </g>
+  <g id="line2d_53">
+   <path d="M 43.1096 14.4 
+L 732.5816 14.4 
+" style="fill: none; stroke: #1e3a8a; stroke-width: 3; stroke-linecap: square"/>
+  </g>
+  <g id="text_43">
+   <text style="fill: #0f172a; font: 700 12.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="43.1096" y="34.0992" transform="rotate(-0 43.1096 34.0992)">문항당 채점 시간에 따른 실현 가능성과 용량 함정 임계값</text>
+  </g>
+  <g id="text_44">
+   <text style="fill: #475569; font: 8.4px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="43.1096" y="53.7984" transform="rotate(-0 43.1096 53.7984)">저자 시나리오 산술(관측값 아님): K_cls=5, M_pup=20 (N=100), C=4.6 h/주 (TALIS 2024)</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_54">
+    <path d="M 47.7572 74.320406 
+L 56.4472 74.320406 
+L 65.1372 74.320406 
+" style="fill: none; stroke-dasharray: 6.105,2.64; stroke-dashoffset: 0; stroke: #b45309; stroke-width: 1.65"/>
+   </g>
+   <g id="text_45">
+    <text style="fill: #1e293b; font: 7.9px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="71.4572" y="77.085406" transform="rotate(-0 71.4572 77.085406)">전체 수업일 (100% = 320분/일 ≈ 26.7시간/주)</text>
+   </g>
+   <g id="line2d_55">
+    <path d="M 239.358122 74.320406 
+L 248.048122 74.320406 
+L 256.738122 74.320406 
+" style="fill: none; stroke: #0f766e; stroke-width: 1.85; stroke-linecap: square"/>
+   </g>
+   <g id="text_46">
+    <text style="fill: #1e293b; font: 7.9px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="263.058122" y="77.085406" transform="rotate(-0 263.058122 77.085406)">용량 한도 C = 4.6시간/주 (17.3%; TALIS 2024)</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 430.207309 77.085406 
+L 447.587309 77.085406 
+L 447.587309 71.555406 
+L 430.207309 71.555406 
+z
+" style="fill: #fef2f2; opacity: 0.65; stroke: #fef2f2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_47">
+    <text style="fill: #1e293b; font: 7.9px 'Noto Sans CJK JP', 'Droid Sans Fallback', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="453.907309" y="77.085406" transform="rotate(-0 453.907309 77.085406)">용량 함정 구간 (W &gt; C)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p243c1424dc">
+   <rect x="45.572" y="112.0752" width="319.881869" height="238.032"/>
+  </clipPath>
+  <clipPath id="p866b6bcecd">
+   <rect x="410.237331" y="112.0752" width="319.881869" height="238.032"/>
+  </clipPath>
+ </defs>
+</svg>

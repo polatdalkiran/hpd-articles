@@ -1,0 +1,47 @@
+### v2-val-3: done models=claude-sonnet-5-5 denied=1 $0.528
+I wrote the report to `research/reviews/v2-validation-3.md`. The v2 draft was not edited. I did not run `verify.py`.
+
+I did not check every reference, and the counts in the report were not recounted:
+- **Counts:** 35 claim rows and 78 references. The claim verdicts are CONFIRMED 3, SCENARIO 5, PARTLY 7, NOT FOUND 9, CONTRADICTED 2 and MISLEADING 9. About 26 references were found and 52 were not.
+- **Weakest claims:**
+  - The r = 0.886 claim has no support. The only matching library source, Zhang et al. 2024 (abstract only), says parental involvement reduced anxiety.
+  - The Swiss figures conflict with the Swiss meta-analysis, which gives 18% overall burnout and 4% clinical burnout for Swiss workers in general.
+  - The Singapore, India, Iran, Brazil, Germany and UK figures, and the 3.5 billion population, have no source.
+  - Korea's 57% is confirmed, but the paired "OECD 42%" is a different Korean figure.
+- **Wording:** "Doğrulamaktadır" and "kanıtlamaktadır" turn descriptive cases and model output into proof. Each non-confirmed row has a Turkish replacement.
+- **References:** I did not check them against the sources the claims depend on. Several are malformed, including PMC11491404, EI-IE, FCPE and the Swiss article number.
+
+### v2-val-1: done models=claude-sonnet-5-5 denied=0 $0.589
+I validated lines 1–289 of the v2 file and wrote `research/reviews/v2-validation-1.md`. I did not edit the v2 file.
+
+- **Rows:** about 60 claims checked.
+- **Confirmed:** 2. The summary's tally of the other verdicts is approximate, because its totals don't add up and I did not recount.
+- **Flags:**
+  - The "21 countries" claim in the title, subtitle and abstract has no supporting list in this range.
+  - The ORCID `0000-0000-0000-0000` is a placeholder, to be marked pending. The Zenodo DOI is a placeholder too.
+- **Arithmetic:** Table 1 and the numeric examples recompute correctly. The Nash Regime 2 claim of "no pure equilibrium" is missing the condition e−V<F.
+- **Gaps:**
+  - The TALIS, PISA, RAND and Rittel entries in the library are metadata-only.
+  - Galloway, Pressman, Campbell, Deci and Shadmehr are abstract-only.
+  - Many cited sources have no folder at all, including the arXiv paper, UNESCO 2026, College Board, Cornelsen and SingStat.
+  - Proof wording ("kanıtlamaktadır", "ispatlamaktadır") appears at lines 179, 204, 214, 225 and 283.
+
+### v2-val-2: done models=claude-sonnet-5-5 denied=1 $1.336
+I wrote `research/reviews/v2-validation-2.md`, a row-by-row table with Turkish replacements, covering lines 290–402. I did not edit the v2 file, and I did not run `verify.py` because the target is a library file.
+
+The table has about 94 rows. Roughly, 6 are confirmed, 19 partly, 45 not found, 7 contradicted, 13 misleading and 4 scenario.
+
+- **Most figures are unverifiable:** all OECD TALIS items and RAND 2026 are metadata-only.
+- **No library source at all:** Russia, Egypt, Iran, Argentina, Brazil, Italy, Spain, Alberta, Singapore, Kaiser, Richardson and Indischool.
+- **Contradicted (main cases):**
+  - Korea's administrative-load figure is 46.9%, not 50%.
+  - The Swiss 22% burnout figure is for the general Swiss workforce (18%).
+  - UK marking time is 51% in 2023, not 46%.
+  - France's written-homework ban is described as largely respected.
+  - Line 381 says no primary social data was collected, but the project corpus has 18,695 posts.
+- **The r = 0.886 claim:** I could not find it in any source. A related 296-parent study reports involvement reducing anxiety, the opposite direction.
+
+**Gaps:** I did not fetch the OECD country-note PDFs, and the LCH 2019 PDF text may hold the Swiss overtime figures that the extracted parts lack. I also did not locate the post count in Liu & Feng.
+
+phase list-price cost $2.45; unfinished 0
+exit=0

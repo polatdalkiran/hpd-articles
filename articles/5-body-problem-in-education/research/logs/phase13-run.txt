@@ -1,0 +1,40 @@
+### v1-val-1: done models=claude-sonnet-5-5 denied=1 $0.234
+I wrote `research/reviews/v1-validation-1.md`, a table of 17 rows for lines 1–120 of the v1 file. I did not edit the v1 file, and I did not run `verify.py`.
+
+- **CONFIRMED (1):** TALIS covers 55 systems, found in the abstract only.
+- **PARTLY (2):** the list of source families, and the Rittel and Webber framing.
+- **NOT FOUND (10):** most cited figures cannot be checked because their sources have no text in the library. The TALIS time shares and stress percentages, the PISA percentages, the 613,744 sample, the UNESCO "50 million" and the 3.5 billion population claim fall here. The TALIS "acknowledgments" epigraph is also NOT FOUND.
+- **CONTRADICTED (0).**
+- **SCENARIO (4):** the model arithmetic re-computes correctly.
+
+Gaps:
+- TALIS full report, PISA Volume II and Rittel are metadata-only.
+- The arXiv:2606.00791 paper and the UNESCO 2026 item have no library folder.
+- One of the 17 rows, the 137.9% upper bound, lies beyond line 120 and was not checked.
+
+### v1-val-3: done models=claude-sonnet-5-5 denied=0 $0.450
+I've written `research/reviews/v1-validation-3.md`, a table of 47 rows covering lines 261 to the end. I did not edit the v1 file. I didn't run `verify.py`, since nothing in the article changed.
+
+- **Counts:** 6 CONFIRMED, 14 PARTLY, 24 NOT FOUND, 3 CONTRADICTED. The 24 NOT FOUND rows are claims with no passage in the library or our corpus.
+- **Social corpus:** none of section 4's figures appear in `analysis.md`/`analysis.json`, so they are NOT FOUND for our corpus. Only the Reddit post counts (2,445 and 1,246) match their cited abstract.
+- **Contradicted:**
+  - The Reddit study is framed as a complaint taxonomy, but its abstract says most posts sought advice rather than merely complaining.
+  - "Four concrete experiments" and "proves" overstate cross-sectional secondary data.
+  - A Chinese follow-up found student depression and anxiety fell after the homework ban, which runs against the claim that pressure does not vanish.
+- **Gaps:** the library holds no Kaiser, Richardson, Indischool preprint, UNESCO, Cornelsen, SingStat or Singapore MOE items. I could not locate the Swiss, India, Iran or Brazil figures, the r = 0.886 value or the "OECD 42%" figure; 42.7% in the Korean TALIS item is Korea's figure for external administrative demands.
+
+### v1-val-2: done models=claude-sonnet-5-5 denied=1 $1.248
+I wrote `research/reviews/v1-validation-2.md`, a table of line, claim, citation key, verdict, evidence location and note. It covers lines 121–260 of the v1 draft (the user's library copy), which I did not edit. I did not count the rows exactly. `verify.py citations en` returned ok, but it only checks the article sections.
+
+- **Confirmed:** Pew's 13%→26%, 10% and 59% figures, the UK DfE hours and task shares, Bosch exhaustion (33% several times a week, 10% daily), Japan 55.1 h and 5.2 h, and Korea's 56.9% and 35% (−32 points).
+- **Contradicted:**
+  - Korea admin load is 46.9% in the source, not 50%.
+  - Swiss burnout: the abstract gives 18% (95% CI 12–25%) for the whole working population, with no education figure, not 22%.
+- **Not found:**
+  - Russia, Egypt, Iran, Argentina, Pakistan figures, India (NCERT/NCRB), Singapore, the Cornelsen and Böhm figures, the CNA, SingStat, ASER and ELMPS figures, PMC11491404, and r = 0.886.
+  - The TALIS 2024 and RAND folders are metadata-only, so every figure drawn from them is unverifiable.
+- **Gaps:** The papers for Galloway, Pressman, Bæck, Deci and Shadmehr are abstract-only, so their detailed numbers are unconfirmed.
+- **Flag:** 46.9 h appears for Shanghai and Alberta, and also matches the England all-teacher mean.
+
+phase list-price cost $1.93; unfinished 0
+exit=0

@@ -1,0 +1,890 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "title": "Le problème à cinq corps de la scolarité : comment les exigences liées aux devoirs et à l'évaluation circulent entre autorités nationales d'éducation, écoles, enseignants, parents et élèves",
+    "publication_date": "2026-12-22",
+    "publisher": "Zenodo",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "family_name": "DALKIRAN",
+          "given_name": "H.Polat",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0003-6925-4893"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "NONE"
+          }
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      }
+    ],
+    "description": "<p><strong>Abstract:</strong><br>Donner des devoirs ou des tests prend quelques minutes, alors que vérifier chaque réponse avec soin prend des heures. Selon la lecture à cinq corps de l&#x27;auteur, ce coût asymétrique de vérification se déplace entre cinq groupes liés : les institutions responsables de l&#x27;éducation nationale (ministères, départements fédéraux ou étatiques et autorités nationales d&#x27;éducation), les écoles, les enseignants, les parents et les élèves. Aucune des 26 propositions de l&#x27;auteur n&#x27;est présentée comme universellement vécue ou établie ; chacune constitue une inférence tirée uniquement des observations personnelles de l&#x27;auteur au fil de son parcours, ancrée au départ en Türkiye, afin d&#x27;examiner ses échos internationaux et d&#x27;encourager des études ancrées dans chaque culture et chaque région. Cette étude strictement diagnostique évalue ces 26 propositions sans recommander aucune solution politique, pédagogique ou logicielle. Elle associe une revue de cadrage rapide structurée (275 sources, 320 lignes de preuves vérifiées mot pour mot), un modèle formel des limites de temps de correction et des comportements stratégiques en classe, des indicateurs scolaires nationaux et un échantillon codé par modèles de 18695 publications publiques en huit langues (2328 codées ; 723 plaintes ; 419 doublement codées). Les preuves publiées étayent partiellement des transferts de charge entre paires d&#x27;acteurs, notamment le temps de correction (moyenne TALIS 2024 de l&#x27;OCDE de 4,6 heures par semaine contre 13,9 heures par semaine dans le scénario arithmétique de l&#x27;auteur), le stress lié à la correction, la préférence des élèves pour des récompenses immédiates plutôt que des notes différées, les raccourcis par IA générative, les disputes autour des devoirs à la maison et la pression des examens sur les écoles. Savoir si les cinq groupes se verrouillent dans une spirale instable à l&#x27;échelle du système reste non testé empiriquement, car les interactions entre les cinq groupes sont rarement mesurées ensemble. Guide de lecture : plutôt que de lire de bout en bout ce long texte et ses formules, les lecteurs sont invités à commencer par la Section 14 (Conclusion et agenda de recherche future) pour découvrir les constats essentiels ainsi que les champs, indicateurs, problèmes, sous-propositions et dispositifs d&#x27;enquête proposés pour les affirmations non testées, puis à consulter les Sections 2 à 13 selon leurs besoins.</p><hr><p><strong>Author Disclaimer &amp; Publication Statements</strong></p><p><strong>Contributeurs:</strong><br>H.P. Dalkıran : auteur unique (architecture conceptuelle, cadrage du problème à cinq corps, 26 propositions, protocole de recherche, synthèse théorique et responsabilité scientifique intégrale) · Assistants de recherche IA (Antigravity / Claude ; instruments informatiques non-auteurs) : recherche documentaire multi-archives, indexation des documents, scripts de vérification littérale des citations, classification par modèles du corpus social, génération reproductible des figures, révision en langage clair et aide rédactionnelle sous supervision humaine continue<br><br><strong>Licence:</strong><br>Creative Commons Attribution 4.0 International (CC BY 4.0) : libre de copier, redistribuer et adapter sur tout support et à toute fin, sous réserve de citer l&#x27;auteur et l&#x27;œuvre originale (https://creativecommons.org/licenses/by/4.0/).<br><br><strong>Politique de confidentialité:</strong><br>Prépublication scientifique en accès ouvert. Aucune donnée personnelle ni donnée issue de sujets humains n&#x27;est collectée ; les publications publiques analysées sur les réseaux sociaux ont été dépourvues d&#x27;identifiants personnels, plafonnées par compte et ne sont pas redistribuées.<br><br><strong>Avis sur l&#x27;IA:</strong><br>Prépublication en accès ouvert, pas encore évaluée formellement par les pairs. Préparée avec une assistance technique, analytique et rédactionnelle transparente fournie par des instruments d&#x27;IA non-auteurs sous supervision humaine continue. Tous les concepts originaux, définitions formelles, cadres théoriques et conclusions analytiques proviennent exclusivement de l&#x27;auteur. Les outils d&#x27;IA pouvant introduire des erreurs subtiles ou des omissions, toutes les affirmations, citations et données empiriques relèvent de la seule responsabilité de l&#x27;auteur.<br><br><strong>Invitation à contribuer:</strong><br>Appel ouvert à la critique scientifique et à la réplication : les chercheurs, savants indépendants, méthodologues et praticiens des politiques éducatives ou des systèmes complexes sont invités à auditer la chaîne de preuves, contester les thèses théoriques ou mener des réplications empiriques indépendantes via le dépôt GitHub (https://github.com/polatdalkiran/hpd-articles/) ou en écrivant à polatdalkiran@gmail.com.<br><br><strong>Financement:</strong><br>Recherche indépendante autofinancée ; aucune subvention externe, aucun parrainage institutionnel ni aucun financement commercial n&#x27;a été reçu pour la conception, la réalisation ou la diffusion de ce travail.<br><br><strong>Conflits d&#x27;intérêts:</strong><br>L&#x27;auteur (H.P. Dalkıran) développe UnTrap, un logiciel éducatif centré sur la métacognition des élèves et le suivi des devoirs, déclaré ici comme conflit d&#x27;intérêts potentiel dans une étude portant sur la charge de correction et d&#x27;évaluation. Le cadre strictement diagnostique de la recherche (aucune recommandation logicielle, pédagogique ou politique) vise à limiter tout biais de plaidoyer.<br><br><strong>Dépôt de données:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education). Les artefacts de recherche ouverts (manifestes de sources sous research/sources/, journaux de preuves vérifiés par citations littérales sous research/evidence/, protocole d&#x27;étude research/5-body-problem-in-education/protocol.md, archives de revue contradictoire et de synthèse sous research/reviews/ et research/brainstorm/, figures vectorielles reproductibles docs/figures/*.svg et documentation associée docs/) sont archivés dans le dépôt public. Les textes intégraux protégés par le droit d&#x27;auteur (resources/library/) et les publications brutes des réseaux sociaux sont exclus de la redistribution.<br><br><strong>Statut de vérification par l&#x27;auteur:</strong><br>Le problème à cinq corps de la scolarité : comment les exigences liées aux devoirs et à l&#x27;évaluation circulent entre autorités nationales d&#x27;éducation, écoles, enseignants, parents et élèves (5-body-problem-in-education, 2.3.0-preprint) : prépublication finalisée par vérification mécanique des citations littérales, audits du modèle mathématique, lecture sceptique contradictoire, relecture interne et révision approfondie de lisibilité destinée au grand public (glossaire avant l&#x27;introduction, citations directes de sources primaires et garde-fous contre les hallucinations). Toutes les définitions conceptuelles originales, le cadrage à cinq corps, les 26 propositions et les conclusions analytiques appartiennent exclusivement à l&#x27;auteur, qui conserve la responsabilité finale de chaque citation, extrait et chiffre empirique.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "version": "2.3.0-preprint",
+    "languages": [
+      {
+        "id": "fra"
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "problème à cinq corps"
+      },
+      {
+        "subject": "devoirs"
+      },
+      {
+        "subject": "charge d'évaluation"
+      },
+      {
+        "subject": "charge de travail des enseignants"
+      },
+      {
+        "subject": "implication parentale"
+      },
+      {
+        "subject": "redevabilité scolaire"
+      },
+      {
+        "subject": "jeu d'inspection"
+      },
+      {
+        "subject": "IA générative"
+      },
+      {
+        "subject": "systèmes complexes"
+      },
+      {
+        "subject": "éducation comparée"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/polatdalkiran/hpd-articles/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "references": [
+      {
+        "reference": "H.P. Dalkıran. HPD Articles — Independent Research Repository (5-body-problem-in-education). https://github.com/polatdalkiran/hpd-articles/"
+      },
+      {
+        "reference": "Accuracy of teachers' judgments of stude. (2012). Accuracy of teachers' judgments of students' academic achievement: A meta-analysis. https://doi.org/10.1037/a0027627 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Adamson, Bob; Forestier, Katherine; Morris, Paul; Han, Christine. (2017). PISA, policymaking and political pantomime: education policy referencing between England and Hong Kong. Comparative Education, 53, 192-208. https://doi.org/10.1080/03050068.2017.1294666 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Al-Gobari, Muaamar; Shoman, Yara; Blanc, Solenne; Guseva Canu, Irina. (2022). Point prevalence of burnout in Switzerland: a systematic review and meta-analysis. Swiss Medical Weekly, 152, w30229. https://doi.org/10.4414/smw.2022.w30229"
+      },
+      {
+        "reference": "ALPAYAR, Cagla. (2020). ÖĞRETMEN VE ÖĞRENCİ GÖZÜNDEN BİR EV ÖDEVİ PORTRESİ. Abant İzzet Baysal Üniversitesi Eğitim Fakültesi Dergisi, 20, 42-60. https://doi.org/10.17240/aibuefd.2020.20.52925-511016"
+      },
+      {
+        "reference": "Assemblée nationale. (s. d.). Question écrite sur les devoirs à la maison à l'école primaire et réponse du ministère. https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE19422.pdf"
+      },
+      {
+        "reference": "Au, Wayne. (2007). High-Stakes Testing and Curricular Control: A Qualitative Metasynthesis. Educational Researcher, 36, 258-267. https://doi.org/10.3102/0013189X07306523 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Bach, Dil; Christensen, Søren. (2021). Middle-class cultivation out of tune? Challenges to intensive parenting in Singapore. British Journal of Sociology of Education, 42, 475-489. https://doi.org/10.1080/01425692.2021.1872368"
+      },
+      {
+        "reference": "Barber, Chelsey; Literat, Ioana. (2024). TikTok as a lens into teacher attrition: perspectives from #teacherquittok. English Teaching: Practice & Critique, 23, 301-316. https://doi.org/10.1108/ETPC-05-2023-0049 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Barger, Michael M.; Kim, Elizabeth Moorman; Kuncel, Nathan R.; Pomerantz, Eva M. (2019). The relation between parents’ involvement in children’s schooling and children’s adjustment: A meta-analysis. Psychological Bulletin, 145, 855-890. https://doi.org/10.1037/bul0000201 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Bastani, Hamsa; Bastani, Osbert; Sungu, Alp; Ge, Haosen; Kabakcı, Özge; Mariman, Rei. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122. https://doi.org/10.1073/pnas.2422633122 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Berkshire Senior Coroner. (2023). Ruth Perry: Prevention of future deaths report. Courts and Tribunals Judiciary. https://www.judiciary.uk/prevention-of-future-death-reports/ruth-perry-prevention-of-future-deaths-report/"
+      },
+      {
+        "reference": "Bodovski, Katerina; Munoz, Ismael G.; Apostolescu, Ruxandra. (2022). Parental Help With Homework in Elementary School: Much Ado About Nothing?. Journal of Research in Childhood Education, 36, 631-647. https://doi.org/10.1080/02568543.2022.2027830 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Brimi. (2011). Reliability of the Grading of High-School Work in English. Practical Assessment, Research & Evaluation. https://doi.org/10.7275/j531-fz38"
+      },
+      {
+        "reference": "Bæck, Unn‐Doris Karlsen. (2010). Parental Involvement Practices in Formalized Home–School Cooperation. Scandinavian Journal of Educational Research, 54, 549-563. https://doi.org/10.1080/00313831.2010.522845 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Bæck, Unn-Doris K. (2017). It is the air that we breathe. Academic socialization as a key component for understanding how parents influence children’s schooling. Nordic Journal of Studies in Educational Policy, 3, 123-132. https://doi.org/10.1080/20020317.2017.1372008 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Campbell, Donald T. (1979). Assessing the impact of planned social change. Evaluation and Program Planning, 2, 67-90. https://doi.org/10.1016/0149-7189(79)90048-X [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Ceesay; Raffaëlli; Rugambage; Voisin. (2025). Conditions d'exercice et pratiques enseignantes : premiers résultats de TALIS 2024 (note d'information DEPP n° 25-55). DEPP, Ministère de l'Éducation nationale (note d'information). https://doi.org/10.48464/ni-25-55 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Chen, Zixi; Shi, Xiaolin; Zhang, Wenwen; Qu, Liaojian. (2020). Understanding the Complexity of Teacher Emotions From Online Forums: A Computational Text Analysis Approach. Frontiers in Psychology, 11. https://doi.org/10.3389/fpsyg.2020.00921"
+      },
+      {
+        "reference": "Cooper, Joel. (2019). Cognitive Dissonance: Where We’ve Been and Where We’re Going. International Review of Social Psychology, 32. https://doi.org/10.5334/irsp.277"
+      },
+      {
+        "reference": "Cooper, Harris; Robinson, Jorgianne Civey; Patall, Erika A. (2006). Does Homework Improve Academic Achievement? A Synthesis of Research, 1987–2003. Review of Educational Research, 76, 1-62. https://doi.org/10.3102/00346543076001001 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Cowan, Nelson. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. Behavioral and Brain Sciences, 24, 87-114. https://doi.org/10.1017/S0140525X01003922"
+      },
+      {
+        "reference": "Dai, Shih-Chieh; Xiong, Aiping; Ku, Lun-Wei. (2023). LLM-in-the-loop: Leveraging Large Language Model for Thematic Analysis. Findings of the Association for Computational Linguistics: EMNLP 2023, 9993-10001. https://doi.org/10.18653/v1/2023.findings-emnlp.669"
+      },
+      {
+        "reference": "David, Louise; Vassena, Eliana; Bijleveld, Erik. (2024). The unpleasantness of thinking: A meta-analytic review of the association between mental effort and negative affect. Psychological Bulletin. https://doi.org/10.1037/bul0000443 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Deci, Edward L.; Ryan, Richard M. (2000). The \"What\" and \"Why\" of Goal Pursuits: Human Needs and the Self-Determination of Behavior. Psychological Inquiry, 11, 227-268. https://doi.org/10.1207/s15327965pli1104_01 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Dee, Thomas S.; Jacob, Brian. (2011). The impact of no Child Left Behind on student achievement. Journal of Policy Analysis and Management, 30, 418-446. https://doi.org/10.1002/pam.20586"
+      },
+      {
+        "reference": "Department for Education. (2017). Teacher workload survey 2016. Digital Education Resource Archive (DERA), research brief. http://dera.ioe.ac.uk/28434/"
+      },
+      {
+        "reference": "Department for Education. (2025a). Working lives of teachers and leaders wave 4 summary report. GOV.UK (DfE research report). https://assets.publishing.service.gov.uk/media/693bdc426a12691d48491e9b/Working_lives_of_teachers_and_leaders_wave_4_summary_report.pdf"
+      },
+      {
+        "reference": "Department for Education. (2025b). Working lives of teachers and leaders: qualitative insight into teacher and leader workload. Digital Education Resource Archive (DERA), RR1526. https://dera.ioe.ac.uk/id/eprint/41322/"
+      },
+      {
+        "reference": "Department for Education. (2025c). Working lives of teachers and leaders wave 3 research report. GOV.UK, Department for Education. https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-3-workload-report"
+      },
+      {
+        "reference": "Department for Education. (2025d). Working lives of teachers and leaders: wave 4 summary report. GOV.UK. https://assets.publishing.service.gov.uk/media/693bdc426a12691d48491e9b/Working_lives_of_teachers_and_leaders_wave_4_summary_report.pdf"
+      },
+      {
+        "reference": "Department for Education. (2026). Working lives of teachers and leaders wave 4 research report. GOV.UK (DfE research report). https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-4"
+      },
+      {
+        "reference": "Digital Education Council. (2024). Digital Education Council Global AI Student Survey 2024. Digital Education Council. https://www.digitaleducationcouncil.com/post/digital-education-council-global-ai-student-survey-2024"
+      },
+      {
+        "reference": "Dizon-Ross, Rebecca. (2019). Parents’ Beliefs about Their Children’s Academic Ability: Implications for Educational Investments. American Economic Review, 109, 2728-2765. https://doi.org/10.1257/aer.20171172"
+      },
+      {
+        "reference": "Dumont, Hanna; Trautwein, Ulrich; Nagy, Gabriel; Nagengast, Benjamin. (2014). Quality of parental homework involvement: Predictors and reciprocal relations with academic functioning in the reading domain. Journal of Educational Psychology, 106, 144-161. https://doi.org/10.1037/a0034100 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Education Endowment Foundation. (2016). A marked improvement? A review of the evidence on written marking. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/news/little-evidence-to-show-which-types-of-marking-improve-pupil-progress"
+      },
+      {
+        "reference": "Education Support. (2025). Teacher Wellbeing Index 2025. Education Support (ninth annual TWIX). https://www.educationsupport.org.uk/resources/for-organisations/research/teacher-wellbeing-index/"
+      },
+      {
+        "reference": "European Commission. (2026). The teaching profession in the EU: a comparative analysis building upon the TALIS 2024 results. Publications Office of the European Union (DG EAC). https://doi.org/10.2766/3841850 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Eğitim-Sen. (2026). MEB'in müfredat değişikliğine Eğitim Sen'den tepki. Bianet (union reaction to ministry curriculum and centralisation). https://bianet.org/haber/mebin-mufredat-degisikligine-egitim-senden-tepki-321303"
+      },
+      {
+        "reference": "Fan, Yizhou; Tang, Luzhen; Le, Huixiao; Shen, Kejie; Tan, Shufang; Zhao, Yueying; Shen, Yuan; Li, Xinyu et al. (2024). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. British Journal of Educational Technology, 56, 489-530. https://doi.org/10.1111/bjet.13544 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Feng, Xiaowei; Xie, Ke; Gong, Shaoying; Gao, Lei; Cao, Yang. (2019). Effects of Parental Autonomy Support and Teacher Support on Middle School Students’ Homework Effort: Homework Autonomous Motivation as Mediator. Frontiers in Psychology, 10. https://doi.org/10.3389/fpsyg.2019.00612"
+      },
+      {
+        "reference": "Friedman, Tim; Ainley, John; Schulz, Wolfram; Dix, Katherine. (2025). TALIS 2024 Australian Report: The Teaching and Learning International Survey. Australian Council for Educational Research. https://doi.org/10.37517/978-1-74286-801-1 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Fyfe, Emily R.; de Leeuw, Joshua R.; Carvalho, Paulo F.; Goldstone, Robert L.; Sherman, Janelle; Admiraal, David; Alford, Laura K.; Bonner, Alison et al. (2021). ManyClasses 1: Assessing the Generalizable Effect of Immediate Feedback Versus Delayed Feedback Across Many College Classes. Advances in Methods and Practices in Psychological Science, 4. https://doi.org/10.1177/25152459211027575 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Galloway, Mollie; Conner, Jerusha; Pope, Denise. (2013). Nonacademic Effects of Homework in Privileged, High-Performing High Schools. The Journal of Experimental Education, 81, 490-510. https://doi.org/10.1080/00220973.2012.745469 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Gerlich, Michael. (2025). AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking. Societies, 15, 6. https://doi.org/10.3390/soc15010006"
+      },
+      {
+        "reference": "Glass, Arnold L.; Kang, Mengxue. (2022). Fewer students are benefiting from doing their homework: an eleven-year study. Educational Psychology. https://www.sciencedaily.com/releases/2020/08/200818114941.htm"
+      },
+      {
+        "reference": "Glöckner, Andreas. (2016). The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated. Judgment and Decision Making, 11, 601-610. https://doi.org/10.1017/S1930297500004812"
+      },
+      {
+        "reference": "Google LearnLM Team and Eedi. (2025). AI tutoring can safely and effectively support students. arXiv (preprint, not peer reviewed). https://arxiv.org/abs/2512.23633v1"
+      },
+      {
+        "reference": "Gorichanaz, Tim. (2023). Accused: How students respond to allegations of using ChatGPT on assessments. Learning: Research and Practice, 9, 183-196. https://doi.org/10.1080/23735082.2023.2254787"
+      },
+      {
+        "reference": "Grey, Sue; Morris, Paul. (2018). PISA: multiple ‘truths’ and mediatised global governance. Comparative Education, 54, 109-131. https://doi.org/10.1080/03050068.2018.1425243 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Guangming Daily. (2024). 亲子作业成家长“内卷战场” 教育部门纠偏:量要合理. Guangming Daily (gmw.cn). https://m.gmw.cn/2024-06/11/content_1303759701.htm"
+      },
+      {
+        "reference": "Guo, Xuchen; Mueller, Marie A E; Armitage, Jessica M; Bonell, Chris; Ford, Tamsin J; John, Ann; Lewis, Glyn; Murphy, Simon et al. (2026). The association between academic pressure and adolescent depressive symptoms and self-harm: a longitudinal, prospective study in England. The Lancet Child & Adolescent Health, 10, 265-272. https://doi.org/10.1016/s2352-4642(25)00342-6 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Hojo, Masakazu. (2021). Association between student-teacher ratio and teachers’ working hours and workload stress: evidence from a nationwide survey in Japan. BMC Public Health, 21. https://doi.org/10.1186/s12889-021-11677-w [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Hu (胡爱华), Aihua; Huang (黄丽红), Lihong. (2020). Norwegian Policy Initiative of Offering Free Homework Assistance in Schools. ECNU Review of Education, 4, 640-651. https://doi.org/10.1177/2096531120970951 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Inzlicht, Michael; Shenhav, Amitai; Olivola, Christopher Y. (2018). The Effort Paradox: Effort Is Both Costly and Valued. Trends in Cognitive Sciences, 22, 337-349. https://doi.org/10.1016/j.tics.2018.01.007 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Jacob, B. A.; Levitt, S. D. (2003). Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating. The Quarterly Journal of Economics, 118, 843-877. https://doi.org/10.1162/00335530360698441 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Jerrim, John; Sims, Sam. (2021). School accountability and teacher stress: international evidence from the OECD TALIS study. Educational Assessment, Evaluation and Accountability, 34, 5-32. https://doi.org/10.1007/s11092-021-09360-0 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Jia, Weichen; Peng, Jun. (2022). The Public Sentiment Analysis of Double Reduction Policy on Weibo Platform. Computational Intelligence and Neuroscience, 2022, 1-9. https://doi.org/10.1155/2022/3212681 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Jiang, Qiaodan; Shi, Li; Zheng, Donghui; Mao, Weijie. (2023). Parental homework involvement and students' mathematics achievement: a meta-analysis. Frontiers in Psychology, 14. https://doi.org/10.3389/fpsyg.2023.1218534"
+      },
+      {
+        "reference": "KALSEN, Cemal; KAPLAN, İzzet; ŞİMŞEK, Muzaffer. (2020). İLKOKULLARDAKİ EV ÖDEVLERİNE İLİŞKİN YÖNETİCİ, ÖĞRETMEN VE VELİ GÖRÜŞLERİ. Abant İzzet Baysal Üniversitesi Eğitim Fakültesi Dergisi, 20, 527-547. https://doi.org/10.17240/aibuefd.2020.20.52925-622803"
+      },
+      {
+        "reference": "Karau, Steven J.; Williams, Kipling D. (1993). Social loafing: A meta-analytic review and theoretical integration. Journal of Personality and Social Psychology, 65, 681-706. https://doi.org/10.1037/0022-3514.65.4.681 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kates, Aaron W.; Wu, Huang; Coryn, Chris L.S. (2018). The effects of mobile phone use on academic performance: A meta-analysis. Computers & Education, 127, 107-112. https://doi.org/10.1016/j.compedu.2018.08.012 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kestin, Greg; Miller, Kelly; Klales, Anna; Milbourne, Timothy; Ponti, Gregorio. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15. https://doi.org/10.1038/s41598-025-97652-6 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kluger, Avraham N.; DeNisi, Angelo. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119, 254-284. https://doi.org/10.1037/0033-2909.119.2.254 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Komatsu, Hikaru; Rappleye, Jeremy. (2017). A new global policy regime founded on invalid statistics? Hanushek, Woessmann, PISA, and economic growth. Comparative Education, 53, 166-191. https://doi.org/10.1080/03050068.2017.1300008 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kool, Wouter; McGuire, Joseph T.; Rosen, Zev B.; Botvinick, Matthew M. (2010). Decision making and the avoidance of cognitive demand. Journal of Experimental Psychology: General, 139, 665-682. https://doi.org/10.1037/a0020198 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Korea Federation of Teachers' Associations. (2025). 서이초 2주기…교원 10명 중 8명 \"교권보호, 긍정적 변화 못 느껴\". Newsis. https://www.newsis.com/view/NISX20250717_0003255589"
+      },
+      {
+        "reference": "Korea Times. (2026). Suicide remains top cause of death among Korean youth for 14th straight year. The Korea Times. https://www.koreatimes.co.kr/southkorea/society/20260522/suicide-remains-top-cause-of-death-among-korean-youth-for-14th-straight-year"
+      },
+      {
+        "reference": "Korean Teachers and Education Workers Union. (2023). 전교조 \"교사 28.6%, 학부모 민원 생겨도 도움 못 받아\". Newsis. https://www.newsis.com/view/NISX20230725_0002389336"
+      },
+      {
+        "reference": "Kosmyna, Nataliya; Hauptmann, Eugene; Yuan, Ye Tong; Situ, Jessica; Liao, Xian-Hao; Beresnitzky, Ashly Vivian; Braunstein, Iris; Maes, Pattie. (2025). Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task. arXiv (preprint, not peer reviewed). https://arxiv.org/abs/2506.08872"
+      },
+      {
+        "reference": "Kulik, James A.; Kulik, Chen-Lin C. (1988). Timing of Feedback and Verbal Learning. Review of Educational Research, 58, 79-97. https://doi.org/10.3102/00346543058001079 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Kurzban, Robert; Duckworth, Angela; Kable, Joseph W.; Myers, Justus. (2013). An opportunity cost model of subjective effort and task performance. Behavioral and Brain Sciences, 36, 661-679. https://doi.org/10.1017/S0140525X12003196"
+      },
+      {
+        "reference": "Lavy, V.; Sand, E. (2018). On the Origins of Gender Human Capital Gaps: Short and Long Term Consequences of Teachers' Stereotypical Biases. Journal of Public Economics. https://www.nber.org/papers/w20909"
+      },
+      {
+        "reference": "LCH. (2019). Bericht LCH Arbeitszeiterhebung 2019. LCH Dachverband Lehrerinnen und Lehrer Schweiz. https://www.lch.ch/fileadmin/user_upload_lch/Aktuell/Medienkonferenzen/Bericht_LCH_Arbeitszeiterhebung_2019.pdf"
+      },
+      {
+        "reference": "LCH. (2023). Hausaufgaben: unverzichtbare Lernaktivität oder überholtes pädagogisches Ritual? (Faktenblatt). LCH. https://www.lch.ch/fileadmin/user_upload_lch/Orientierung/Faktenblaetter/20230330_Faktenblatt_LCH_Hausaufgaben_neu.pdf"
+      },
+      {
+        "reference": "LCH. (2024). Kurzbericht LCH Berufszufriedenheitsstudie 2024. LCH. https://www.lch.ch/fileadmin/user_upload_legr/Dateien_Aktuelles/Kurzbericht_LCH-Berufszufriedenheitsstudie_2024.pdf"
+      },
+      {
+        "reference": "Lee, Victor R.; Pope, Denise; Miles, Sarah; Zárate, Rosalía C. (2024). Cheating in the age of generative AI: A high school survey study of cheating behaviors before and after the release of ChatGPT. Computers and Education: Artificial Intelligence, 7, 100253. https://doi.org/10.1016/j.caeai.2024.100253 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Li, Lingyao; Ma, Zihui; Fan, Lizhou; Lee, Sanggyu; Yu, Huizi; Hemphill, Libby. (2023). ChatGPT in education: a discourse analysis of worries and concerns on social media. Education and Information Technologies, 29, 10729-10762. https://doi.org/10.1007/s10639-023-12256-9"
+      },
+      {
+        "reference": "Liang, Weixin; Yuksekgonul, Mert; Mao, Yining; Wu, Eric; Zou, James. (2023). GPT detectors are biased against non-native English writers. Patterns, 4, 100779. https://doi.org/10.1016/j.patter.2023.100779 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Liu, Shuhong; Feng, Bo. (2026). Analyzing public opinion on China’s “Double Reduction” policy: A sentiment and content analysis of microblog discourse. PLOS One, 21, e0338541. https://doi.org/10.1371/journal.pone.0338541"
+      },
+      {
+        "reference": "Madigan, Daniel J.; Kim, Lisa E. (2021a). Does teacher burnout affect students? A systematic review of its association with academic achievement and student-reported outcomes. International Journal of Educational Research, 105, 101714. https://doi.org/10.1016/j.ijer.2020.101714"
+      },
+      {
+        "reference": "Madigan, Daniel J.; Kim, Lisa E. (2021b). Towards an understanding of teacher attrition: A meta-analysis of burnout, job satisfaction, and teachers’ intentions to quit. Teaching and Teacher Education, 105, 103425. https://doi.org/10.1016/j.tate.2021.103425"
+      },
+      {
+        "reference": "Maloney, Erin A.; Ramirez, Gerardo; Gunderson, Elizabeth A.; Levine, Susan C.; Beilock, Sian L. (2015). Intergenerational Effects of Parents’ Math Anxiety on Children’s Math Achievement and Anxiety. Psychological Science, 26, 1480-1488. https://doi.org/10.1177/0956797615592630 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Manheim, David; Garrabrant, Scott. (2018). Categorizing Variants of Goodhart's Law. arXiv preprint arXiv:1803.04585. https://doi.org/10.48550/arxiv.1803.04585"
+      },
+      {
+        "reference": "Mellon, Jonathan; Prosser, Christopher. (2017). Twitter and Facebook are not representative of the general population: Political attitudes and demographics of British social media users. Research & Politics, 4. https://doi.org/10.1177/2053168017720008 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Miller, Dale T.; Ross, Michael. (1975). Self-serving biases in the attribution of causality: Fact or fiction?. Psychological Bulletin, 82, 213-225. https://doi.org/10.1037/h0076486 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Min, SungEun; Choi, Gayoung. (2025). Online Teacher Communities and Collective Teacher Resistance:The Role of Indischool After the Seoi Elementary School Incident in South Korea. MDPI AG. https://doi.org/10.20944/preprints202511.1841.v1"
+      },
+      {
+        "reference": "Ministry of Education, Culture, Sports, Science and Technology (MEXT). (2024a). 令和5年度公立学校教職員の人事行政状況調査について. MEXT. https://www.mext.go.jp/a_menu/shotou/jinji/1411820_00008.htm"
+      },
+      {
+        "reference": "Ministry of Education, Culture, Sports, Science and Technology (MEXT). (2024b). 令和5年度 児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査. MEXT. https://www.mext.go.jp/content/20241031-mxt_jidou02-100002753_1_2.pdf"
+      },
+      {
+        "reference": "Ministry of Education, Culture, Sports, Science and Technology. (2024c). 教員勤務実態調査（令和4年度）の集計（確定値）について. MEXT (文部科学省). https://www.mext.go.jp/content/000289500.pdf"
+      },
+      {
+        "reference": "Ministry of Education, Culture, Sports, Science and Technology (MEXT). (2024d). Ministry of Education (MEXT) budget material, teacher working-hours survey (2024-04-04). MEXT (Japanese). https://www.mext.go.jp/content/20240404-mxt_zaimu01-100003067-1.pdf"
+      },
+      {
+        "reference": "Ministry of Education (Korea). (2025). 2024년 초중고 사교육비 조사 결과 (교육부 조간보도자료). Ministry of Education press release. https://files-scs.pstatic.net/2025/03/14/Wn6SO171JY/[교육부+03-14(금)+조간보도자료]+2024년+초중고+사교육비+조사+결과.pdf"
+      },
+      {
+        "reference": "Morris, Rebecca; Gorard, Stephen; See, Beng Huat; Siddiqui, Nadia. (2023). Can a code-based approach to marking and feedback reduce teachers’ workload? An evaluation of the FLASH marking intervention. Oxford Review of Education, 50, 552-569. https://doi.org/10.1080/03054985.2023.2258779 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Mzidabi, Johanne; Goudeau, Sébastien; Delès, Romain; Claes, Nele; Easterbrook, Matthew J.; Alexopoulos, Theodore; Rouet, Jean‐François. (2024). Unequal homework: The hidden forces of social class contexts and parental self‐efficacy in shaping educational outcomes. Journal of Social Issues, 80, 1315-1344. https://doi.org/10.1111/josi.12656 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Na, Hunhui; Staudt Willet, K. Bret. (2024). Understanding beginning teachers’ socio-ecological challenges: self-directed learning in the r/Teachers subreddit. Information and Learning Sciences, 125, 769-791. https://doi.org/10.1108/ils-12-2023-0197 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Nash, John F. (1950). Equilibrium points in n -person games. Proceedings of the National Academy of Sciences, 36, 48-49. https://doi.org/10.1073/pnas.36.1.48 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "NASUWT. (2025a). NASUWT Big Question survey 2025 (all teachers headlines). NASUWT (union survey, n=10,626 teachers, England, Wales, Scotland, Northern Ireland, Crown Dependencies). https://www.nasuwt.org.uk/be-involved/big-question-survey.html"
+      },
+      {
+        "reference": "NASUWT. (2025b). NASUWT Wellbeing at Work Survey 2025: key findings. NASUWT (union survey, n=10,347 respondents). https://www.nasuwt.org.uk/news/campaigns/teacher-wellbeing-survey.html"
+      },
+      {
+        "reference": "National Institute for Educational Policy Research. (2025). 我が国の教員の現状と課題 – TALIS 2024結果より – (points summary). NIER (国立教育政策研究所), international comparison pages. https://www.nier.go.jp/kokusai/talis/pdf/talis2024_point.pdf"
+      },
+      {
+        "reference": "Neal, Derek; Schanzenbach, Diane Whitmore. (2010). Left Behind by Design: Proficiency Counts and Test-Based Accountability. Review of Economics and Statistics, 92, 263-283. https://doi.org/10.1162/rest.2010.12318 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "NFER. (2019). Teacher workload survey 2019 report. Department for Education, Research and analysis. https://gov.uk/government/publications/teacher-workload-survey-2019"
+      },
+      {
+        "reference": "Nippon.com. (2023). いまだにブラック職場! : 中学教諭36.6%が過労死ライン超の残業. nippon.com (reporting MEXT 2022 teacher working-time survey, preliminary). https://www.nippon.com/ja/japan-data/h01666/"
+      },
+      {
+        "reference": "OECD. (2025). Results from TALIS 2024. TALIS. https://doi.org/10.1787/90df6235-en [résumé uniquement consulté]"
+      },
+      {
+        "reference": "OECD Education Working Papers. (2012). The Policy Impact of PISA. OECD Education Working Papers. https://doi.org/10.1787/5k9fdfqffr28-en [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Ofqual. (2014). Review of quality of marking in exams in A levels, GCSEs and other academic qualifications: final report. Ofqual. https://assets.publishing.service.gov.uk/media/5a82e77aed915d74e6238374/2014-02-14-review-of-quality-of-marking-in-exams-in-a-levels-gcses-and-other-academic-qualifications-final-report.pdf"
+      },
+      {
+        "reference": "Ofsted. (2026). Independent wellbeing impact assessment of the revised Ofsted framework. GOV.UK, publication of independent evaluation. https://assets.publishing.service.gov.uk/media/68b8762fcc8356c3c882aa4c/Independent_wellbeing_impact_assessment_of_the_revised_Ofsted_framework.pdf"
+      },
+      {
+        "reference": "Ok, Mustafa; Çalışkan, Muhittin. (2019). Ev Ödevleri: Öğretmen, Öğrenci ve Veli Görüşleri. OPUS Uluslararası Toplum Araştırmaları Dergisi. https://doi.org/10.26466/opus.544599"
+      },
+      {
+        "reference": "Olteanu, Alexandra; Castillo, Carlos; Diaz, Fernando; Kıcıman, Emre. (2019). Social Data: Biases, Methodological Pitfalls, and Ethical Boundaries. Frontiers in Big Data, 2. https://doi.org/10.3389/fdata.2019.00013"
+      },
+      {
+        "reference": "Ozyildirim, Gulnar. (2021). Time Spent on Homework and Academic Achievement: A Meta-analysis Study Related to Results of TIMSS. Psicología Educativa, 28, 13-21. https://doi.org/10.5093/psed2021a30"
+      },
+      {
+        "reference": "Parentkind. (2024). The National Parent Survey 2024. Parentkind. https://www.parentkind.org.uk/research-and-policy/parent-research/parent-voice-reports/national-parent-survey-2024"
+      },
+      {
+        "reference": "Patall, Erika A.; Cooper, Harris; Robinson, Jorgianne Civey. (2008). Parent Involvement in Homework: A Research Synthesis. Review of Educational Research, 78, 1039-1101. https://doi.org/10.3102/0034654308325185 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Paterna, Adrian; Alcaraz-Ibáñez, Manuel; Aguilar-Parra, Jose M.; Salavera, Carlos; Demetrovics, Zsolt; Griffiths, Mark D. (2024). Problematic smartphone use and academic achievement: A systematic review and meta-analysis. Journal of Behavioral Addictions, 13, 313-326. https://doi.org/10.1556/2006.2024.00014 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Pew Research Center. (2024a). How Teachers Manage Their Workload. Pew Research Center, Social Trends. https://www.pewresearch.org/social-trends/2024/04/04/how-teachers-manage-their-workload/"
+      },
+      {
+        "reference": "Pew Research Center. (2024b). Teacher survey topline (April 2024). Pew Research Center. https://www.pewresearch.org/social-trends/2024/04/04/how-teachers-manage-their-workload/"
+      },
+      {
+        "reference": "Pew Research Center. (2024c). What's It Like To Be a Teacher in America Today?. Pew Research Center, Social Trends. https://www.pewresearch.org/social-trends/2024/04/04/whats-it-like-to-be-a-teacher-in-america-today/"
+      },
+      {
+        "reference": "Pew Research Center. (2025). About a quarter of U.S. teens have used ChatGPT for schoolwork. Pew Research Center. https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork"
+      },
+      {
+        "reference": "Pew Research Center. (2026). How Teens Use and View AI. Pew Research Center. https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+      },
+      {
+        "reference": "Pressman, Robert M.; Sugarman, David B.; Nemon, Melissa L.; Desjarlais, Jennifer; Owens, Judith A.; Schettini-Evans, Allison. (2015). Homework and Family Stress: With Consideration of Parents’ Self Confidence, Educational Level, and Cultural Background. The American Journal of Family Therapy, 43, 297-313. https://doi.org/10.1080/01926187.2015.1061407 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Pro Juventute. (2024). Pro Juventute Jugendstudie 2024. Pro Juventute. https://edudoc.ch/record/238506/files/pro_juventute_jugendstudie_2024_f.pdf"
+      },
+      {
+        "reference": "Rakocevic, Robert. (2025). Cnesco CCI Métier enseignant (presentation). Cnesco (presentation, DEPP speaker). https://www.cnesco.fr/wp-content/uploads/2026/04/Cnesco_CCI-Metier-enseignant_PPT-Rakocevic.pdf"
+      },
+      {
+        "reference": "Retanal, Fraulein; Johnston, Nichole B.; Di Lonardo Burr, Sabrina M.; Storozuk, Andie; DiStefano, Michela; Maloney, Erin A. (2021). Controlling-Supportive Homework Help Partially Explains the Relation between Parents’ Math Anxiety and Children’s Math Achievement. Education Sciences, 11, 620. https://doi.org/10.3390/educsci11100620"
+      },
+      {
+        "reference": "Rhead, S.; Black, B. (2016). Marking consistency metrics - November 2016. Ofqual. https://www.gov.uk/government/publications/marking-consistency-metrics"
+      },
+      {
+        "reference": "Robert Bosch Stiftung. (2025). Deutsches Schulbarometer Lehrkräfte 2025. Robert Bosch Stiftung. https://www.bosch-stiftung.de/sites/default/files/documents/2025-06/Deutsches%20Schulbarometer_Lehrkr%C3%A4fte_2025.pdf"
+      },
+      {
+        "reference": "Roskam, Isabelle; Aguiar, Joyce; Akgun, Ege; Arikan, Gizem; Artavia, Mariana; Avalosse, Hervé; Aunola, Kaisa; Bader, Michel et al. (2021). Parental Burnout Around the Globe: a 42-Country Study. Affective Science, 2, 58-79. https://doi.org/10.1007/s42761-020-00028-4 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Rosário, Pedro; Núñez, José C.; Vallejo, Guillermo; Cunha, Jennifer; Nunes, Tânia; Suárez, Natalia; Fuentes, Sonia; Moreira, Tânia. (2015). The effects of teachers' homework follow-up practices on students' EFL performance: a randomized-group design. Frontiers in Psychology, 6. https://doi.org/10.3389/fpsyg.2015.01528"
+      },
+      {
+        "reference": "Salamone, John D.; Correa, Mercè. (2024). The Neurobiology of Activational Aspects of Motivation: Exertion of Effort, Effort-Based Decision Making, and the Role of Dopamine. Annual Review of Psychology, 75, 1-32. https://doi.org/10.1146/annurev-psych-020223-012208 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Segye Ilbo. (2025). Korean press coverage of KEDI TALIS 2024 results (10 Oct 2025). Segye Ilbo (newspaper). https://www.segye.com/newsView/20251010513649"
+      },
+      {
+        "reference": "Shadmehr, Reza; Orban de Xivry, Jean Jacques; Xu-Wilson, Minnan; Shih, Ting-Yu. (2010). Temporal Discounting of Reward and the Cost of Time in Motor Control. The Journal of Neuroscience, 30, 10507-10516. https://doi.org/10.1523/jneurosci.1343-10.2010 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "SNES-FSU. (2018). #PasDeVague : l'enquête du SNES-FSU pour comprendre et agir. SNES-FSU (union survey). https://www.snes.edu/article/communiques/enquete-snes-fsu-pasdevagues/"
+      },
+      {
+        "reference": "Soutschek, Alexander; Jetter, Alexander; Tobler, Philippe N. (2023). Toward a Unifying Account of Dopamine’s Role in Cost-Benefit Decision Making. Biological Psychiatry Global Open Science, 3, 179-186. https://doi.org/10.1016/j.bpsgos.2022.02.010 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "State Council of the PRC. (2021). Opinions on Further Reducing the Homework and Off-Campus Training Burden (Ministry republication). https://www.mee.gov.cn/zcwj/zyygwj/202107/t20210724_849863.shtml"
+      },
+      {
+        "reference": "Steare, Thomas; Gutiérrez Muñoz, Carolina; Sullivan, Alice; Lewis, Gemma. (2023). The association between academic pressure and adolescent mental health problems: A systematic review. Journal of Affective Disorders, 339, 302-317. https://doi.org/10.1016/j.jad.2023.07.028 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Steel, Piers. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. Psychological Bulletin, 133, 65-94. https://doi.org/10.1037/0033-2909.133.1.65 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Steiner, E. D.; Levine, P. R.; Doan, S.; Woo, A. (2025). Teacher Well-Being, Pay, and Intentions to Leave in 2025: Findings from the State of the American Teacher Survey. RAND Corporation. https://doi.org/10.7249/rra1108-16 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Syndicat des Enseignants Romands. (2024). Rapport enquête de satisfaction Suisse romande. SER. https://le-ser.ch/wp-content/uploads/2024/09/Rapport-enquete-de-satisfaction-Suisse-romande-1.pdf"
+      },
+      {
+        "reference": "Sözcü. (2023). Parası olan puanı kaptı (private schools inflated diploma grades, YKS rankings). Sözcü newspaper. https://www.sozcu.com.tr/parasi-olan-puani-kapti-wp7756704"
+      },
+      {
+        "reference": "Tampere University (TRePo). (2020). Teacher burnout profiles 2020. Tampere University (TRePo). https://trepo.tuni.fi/bitstream/10024/122297/2/Teacher_burnout_profiles_2020.pdf"
+      },
+      {
+        "reference": "Tan, Yilin. (2024). Current Attitudes of Parents towards Homework under the ‘Double Reduction’ Policy. Advances in Social Science, Education and Humanities Research, 672-678. https://doi.org/10.2991/978-2-38476-214-9_79"
+      },
+      {
+        "reference": "The Korea Times. (2026). Korea's child protection paradox: Safeguarding children, sidelining teachers. https://www.koreatimes.co.kr/southkorea/society/20260620/koreas-child-protection-paradox-safeguarding-children-sidelining-teachers"
+      },
+      {
+        "reference": "Tian, Yao; Tong, Chengwei; Lee, Lik-Hang; Mogavi, Reza Hadi; Liao, Yong; Zhou, Pengyuan. (2026). Last Week with ChatGPT: A Weibo Study on Social Perspective Regarding ChatGPT for Education and Beyond. Lecture Notes in Computer Science, 262-284. https://doi.org/10.1007/978-3-032-30408-7_15"
+      },
+      {
+        "reference": "Tisi, J. (2013). A review of literature on marking reliability. NFER for Ofqual. https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/605688/0613_JoTisi_et_al-nfer-a-review-of-literature-on-marking-reliability.pdf"
+      },
+      {
+        "reference": "Türk Eğitim-Sen. (2024). Türk Eğitim-Sen anketi: Öğretmenlerin %68'i mesleği bırakmaya hazır. Türkgün. https://www.turkgun.com/gundem/turk-egitim-sen-anketi-ogretmenlerin-68i-meslegi-birakmaya-hazir/255642"
+      },
+      {
+        "reference": "Türk Eğitim-Sen. (2025). Öğretmene şiddet yüzde 41'den 45'e yükseldi. Habertürk (report of union survey; survey date not stated in article). https://www.haberturk.com/ogretmene-siddet-yuzde-41den-45e-yukseldi-1758885"
+      },
+      {
+        "reference": "van den Hoven, Melanie. (2023). Shadow Education in the Middle East Private Supplementary Tutoring and its Policy Implications by Mark Bray & Anas Hajar. IJREE – International Journal for Research on Extended Education, 10, 73-76. https://doi.org/10.3224/ijree.v10i2.06"
+      },
+      {
+        "reference": "Wang, Dongfang; Chen, Xiao-Yan; Ma, Zijuan; Liu, Xianchen; Fan, Fang. (2022). Has the “Double Reduction” policy relieved stress? A follow-up study on Chinese adolescents. Child and Adolescent Psychiatry and Mental Health, 16. https://doi.org/10.1186/s13034-022-00530-6 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Westbrook, A.; van den Bosch, R.; Määttä, J. I.; Hofmans, L.; Papadopetraki, D.; Cools, R.; Frank, M. J. (2020). Dopamine promotes cognitive effort by biasing the benefits versus costs of cognitive work. Science, 367, 1362-1366. https://doi.org/10.1126/science.aaz5891 [résumé uniquement consulté]"
+      },
+      {
+        "reference": "Wisniewski, Benedikt; Zierer, Klaus; Hattie, John. (2020). The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research. Frontiers in Psychology, 10. https://doi.org/10.3389/fpsyg.2019.03087"
+      },
+      {
+        "reference": "World Health Organization Regional Office for Europe. (2024). Rising school pressure and declining family support, especially among girls, finds new WHO/Europe report. WHO/Europe news release (HBSC 2021/22 Volume 7 report). https://www.who.int/europe/news/item/13-11-2024-rising-school-pressure-and-declining-family-support-especially-among-girls--finds-new-who-europe-report"
+      },
+      {
+        "reference": "Xu, Jianzhong; Guo, Shengli; Feng, Yuxiang; Ma, Yidan; Zhang, Yichi; Núñez, José Carlos; Fan, Huiyong. (2023). Parental Homework Involvement and Students’ Achievement: A Three-Level Meta-Analysis. Psicothema, 36, 1-14. https://doi.org/10.7334/psicothema2023.92"
+      },
+      {
+        "reference": "Yang, Zhiping; Yu, Yating; Chen, Ruyi. (2026). The effect of E-homework on K-12 students’ academic achievements: a meta-analysis study. Frontiers in Psychology, 17. https://doi.org/10.3389/fpsyg.2026.1758739"
+      },
+      {
+        "reference": "Zhang, Shuyang; Sulong, Rose Manisah; Hassan, Norlizah Che. (2024). The impact of parents’ perceptions of the double reduction policy on educational anxiety: parental involvement as a mediator and gender as a moderator. Cogent Education, 12. https://doi.org/10.1080/2331186X.2024.2444803 [résumé uniquement consulté]"
+      }
+    ]
+  },
+  "custom_fields": {}
+}

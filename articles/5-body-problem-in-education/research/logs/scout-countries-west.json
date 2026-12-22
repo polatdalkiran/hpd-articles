@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 162718,
+ "stop_reason": "end_turn",
+ "session_id": "86c1e374-89f6-46c1-a448-76710fa66a99",
+ "total_cost_usd": 0.21687204999999998,
+ "usage": {
+  "input_tokens": 16,
+  "cache_creation_input_tokens": 63697,
+  "cache_read_input_tokens": 279355,
+  "output_tokens": 21365,
+  "output_tokens_details": {
+   "thinking_tokens": 7209
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 63697,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 397,
+    "cache_read_input_tokens": 63277,
+    "cache_creation_input_tokens": 5654,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5654
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 231991,
+   "outputTokens": 36280,
+   "cacheReadInputTokens": 279355,
+   "cacheCreationInputTokens": 63697,
+   "webSearchRequests": 16,
+   "costUSD": 0.21687204999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 9546,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 63697,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 29,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `research/sources/countries-west.json` with **25 sources, not 26**. I dropped a Slate opinion piece because its year was not in any result.\n\n- **Coverage:** US 4, GB 2, FR 4, NO 3, CH 6, FI 3, DE 2, cross-national 2. Types: 9 stats, 6 reports, 7 studies, 1 meta, 2 opinion.\n- **Counter-evidence:** The Norway 2010 paper and the 2026 e-homework meta-analysis are tagged for the homework-inequality and homework-effect propositions. The Pädagogik 2025 piece argues homework is useful. The Schwyz petition reply is tagged to a ministry proposition (M3).\n- **Searches:** 25 WebSearch and library calls, above the 12–18 budget.\n- **Gaps:** No 2024 LCH workload survey found. No Ronning source, Juvenir 2024, APA 2024, chronic absenteeism, or 1956 ban found. Schwyz/Luzern 1990s status is contested. Several records have empty authors and need `library.py fetch`.\n- **Not verified:** No source was opened or checked against full text.",
+ "ttft_ms": 1781,
+ "type": "result",
+ "duration_ms": 115170,
+ "uuid": "ea5a960c-6a53-4a93-9cd7-1e487fc3446d",
+ "ttft_stream_ms": 1602,
+ "time_to_request_ms": 833,
+ "first_content_frame_ms": 1602,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

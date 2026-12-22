@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 168339,
+ "stop_reason": "end_turn",
+ "session_id": "77ce964a-d940-4a8d-8efe-07db628c1309",
+ "total_cost_usd": 0.18051684999999998,
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 55671,
+  "cache_read_input_tokens": 294405,
+  "output_tokens": 24360,
+  "output_tokens_details": {
+   "thinking_tokens": 10300
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 55671,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 667,
+    "cache_read_input_tokens": 56504,
+    "cache_creation_input_tokens": 5760,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5760
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 172546,
+   "outputTokens": 38368,
+   "cacheReadInputTokens": 294405,
+   "cacheCreationInputTokens": 55671,
+   "webSearchRequests": 13,
+   "costUSD": 0.18051684999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 12723,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 55671,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 25,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Wrote `research/sources/countries-east.json` with 26 sources: CN 11, KR 4, JP 3, TR 5, SG 2, INT 1. Nothing was opened or verified beyond search snippets, so authors are empty where unknown and several venues are marked unverified.\n\nGaps (not found): the 2021 MOE homework-parent text; Seo-i 2023 death and protest sources; Korean youth happiness index; KTU surveys; post-Double-Reduction teacher workload; Benesse marking-burden data; Turkish homework regulation; PISA life-satisfaction figures for Turkey; Singapore homework policy. The Japanese working-time figures come from nippon.com, not MEXT.\n\nCounter-evidence is thin: the CN stress follow-up and the OECD homework-satisfaction report are the main contrary items; both need full-text reading.\n\nEdit was unavailable, so I rewrote the whole file. About 17 searches were run.",
+ "ttft_ms": 2291,
+ "type": "result",
+ "duration_ms": 146009,
+ "uuid": "675fe29e-a559-4f7f-97ef-4848fae1f875",
+ "ttft_stream_ms": 2151,
+ "time_to_request_ms": 1509,
+ "first_content_frame_ms": 2151,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

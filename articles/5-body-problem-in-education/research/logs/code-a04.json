@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 152850,
+ "stop_reason": "end_turn",
+ "session_id": "8735e82f-cde5-431b-bdb4-dd2f4b6f8342",
+ "total_cost_usd": 0.036585730000000004,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 86488,
+  "cache_read_input_tokens": 200913,
+  "output_tokens": 34556,
+  "output_tokens_details": {
+   "thinking_tokens": 28224
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 86488,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 315,
+    "cache_read_input_tokens": 77189,
+    "cache_creation_input_tokens": 9299,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 9299
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 34556,
+   "cacheReadInputTokens": 200913,
+   "cacheCreationInputTokens": 86488,
+   "webSearchRequests": 0,
+   "costUSD": 0.036585730000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 28224,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 86488,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Coded all three batches and wrote one CSV per batch to `research/social/coded/`:\n\n- `a04.csv`: 120 rows\n- `a05.csv`: 120 rows\n- `a06.csv`: 120 rows\n\nGaps: I had no shell in this session, so I did not run `social.py` or any row-count check. The counts above come from my line-by-line coding against the input. Several posts were only a URL or too short to judge and were coded as not school-related; the codes on borderline rows are judgement calls.",
+ "ttft_ms": 2185,
+ "type": "result",
+ "duration_ms": 159211,
+ "uuid": "1755b5da-6c7d-4186-82e1-6acdaab5703f",
+ "ttft_stream_ms": 1999,
+ "time_to_request_ms": 1337,
+ "first_content_frame_ms": 2000,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

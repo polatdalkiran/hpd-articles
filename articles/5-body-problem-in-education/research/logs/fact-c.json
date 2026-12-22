@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 173252,
+ "stop_reason": "end_turn",
+ "session_id": "4e184017-486b-4969-ba52-6d006fa92495",
+ "total_cost_usd": 0.7895263,
+ "usage": {
+  "input_tokens": 58,
+  "cache_creation_input_tokens": 98060,
+  "cache_read_input_tokens": 1514303,
+  "output_tokens": 24574,
+  "output_tokens_details": {
+   "thinking_tokens": 6603
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 98060,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 551,
+    "cache_read_input_tokens": 93017,
+    "cache_creation_input_tokens": 5043,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5043
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 58,
+   "outputTokens": 24574,
+   "cacheReadInputTokens": 1514303,
+   "cacheCreationInputTokens": 98060,
+   "webSearchRequests": 0,
+   "costUSD": 0.7895263,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 6603,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 98060,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 115,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I checked every cited sentence and table cell in sections 09 to 15 against the stored source text, and made eight corrections in files 10 and 11. Each one is logged in `research/reviews/factcheck-c.md`.\n\n- **Corrections:**\n  - **File 10:** the Pew overwhelmed wording, the DfE \"not or were unsure\" comparison group, the coroner's \"more than minimally\", the Steare 48-of-52 wording, and the Korean income bands.\n  - **File 11:** the Google tutoring figure (the interval includes zero), the NCLB maths effect, and the China interview sentence.\n- **Tallies:** the abstract and the verdict table agree: 11 partly supported, 4 contested, 2 contradicted, 9 untested, 26 in total. There is no mismatch.\n- **Social and disclosures:** all social numbers match `analysis.json`, and the disclosures match `provenance.md`.\n- **`numbers en`:** I resolved the flags in my files as being in the cited source. The flagged figures sit in table rows or are unit conversions the check can't see. They are listed in the log. Thirteen paragraphs, including files 02 to 08, remain flagged.\n- **Gaps:**\n  - The Pew n=2,531 comes from library metadata only.\n  - The TALIS chart layout is garbled, so the OECD column was identified by pattern.\n  - K1 is \"Untested\" with grade D, which depends on the scale wording in Section 2.\n  - Not every abstract-only source in Table 8 was reopened.",
+ "ttft_ms": 1606,
+ "type": "result",
+ "duration_ms": 258069,
+ "uuid": "3c7229d6-480e-4478-8faa-ce8a3809a6cd",
+ "ttft_stream_ms": 1254,
+ "time_to_request_ms": 294,
+ "first_content_frame_ms": 1254,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

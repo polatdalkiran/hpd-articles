@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 97064,
+ "stop_reason": "end_turn",
+ "session_id": "e19e53d6-8132-4954-b701-5f5411edb58b",
+ "total_cost_usd": 0.37607390000000007,
+ "usage": {
+  "input_tokens": 30,
+  "cache_creation_input_tokens": 45744,
+  "cache_read_input_tokens": 427379,
+  "output_tokens": 15030,
+  "output_tokens_details": {
+   "thinking_tokens": 3278
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 45744,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 398,
+    "cache_read_input_tokens": 50383,
+    "cache_creation_input_tokens": 1774,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1774
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 30,
+   "outputTokens": 15030,
+   "cacheReadInputTokens": 427379,
+   "cacheCreationInputTokens": 45744,
+   "webSearchRequests": 0,
+   "costUSD": 0.37607390000000007,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 3278,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 45744,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 42,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote 21 evidence rows, one short of your 20–35 target at the low end of the range, and `verify.py` passed all 21 of 21. The memo is also written. Library coverage of grouped percentages was thin, so I stopped there rather than pad the count.\n\nFiles are in `research/evidence/`:\n- `ev-social.jsonl`\n- `ev-social.md`\n\n**Teacher complaints** are the best-evidenced group. Marking is not the main driver: 38% of English teachers and middle leaders say they spend too much time on it, and NASUWT reports marking hours as stable. That contradicts T1 as stated.\n\n**LLM coding reliability:** the two stored studies report kappa 0.87 falling to 0.54, and 80% agreement. Neither tests education complaints.\n\n**Gaps:**\n- No grouped-percentage surveys for students or parents.\n- K1, K2 and M1–M3 have no complaint data.\n- S1, S3, S5, P2, P4 and P6 have no evidence.\n- KR, JP, TR, NO and CH are missing.\n- I did not code any social posts into complaint groups.\n- Respondent counts for NASUWT, SNES and Pew were not read.",
+ "ttft_ms": 3899,
+ "type": "result",
+ "duration_ms": 137920,
+ "uuid": "c0e6b5d8-9b00-4386-a554-6878070231cc",
+ "ttft_stream_ms": 3602,
+ "time_to_request_ms": 2991,
+ "first_content_frame_ms": 3603,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

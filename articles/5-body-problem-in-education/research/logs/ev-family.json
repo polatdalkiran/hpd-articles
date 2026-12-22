@@ -1,0 +1,117 @@
+{
+ "duration_api_ms": 194761,
+ "stop_reason": "end_turn",
+ "session_id": "a4b2516a-8b00-4cab-85bf-c22ea184b91c",
+ "total_cost_usd": 0.9083036999999999,
+ "usage": {
+  "input_tokens": 56,
+  "cache_creation_input_tokens": 104905,
+  "cache_read_input_tokens": 1911317,
+  "output_tokens": 29744,
+  "output_tokens_details": {
+   "thinking_tokens": 9854
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 104905,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 355,
+    "cache_read_input_tokens": 107381,
+    "cache_creation_input_tokens": 2257,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2257
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 56,
+   "outputTokens": 29744,
+   "cacheReadInputTokens": 1911317,
+   "cacheCreationInputTokens": 104905,
+   "webSearchRequests": 0,
+   "costUSD": 0.9083036999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 9854,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 104905,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_019uhGeDK3JpoCbGpTzG6mUq",
+   "tool_input": {
+    "command": "ls resources/library/parents-family/roskam-2021-parental-burnout resources/library/parents-family/dizon-ross-2019-beliefs resources/library/parents-family/barger-2019-involvement"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01GYWQ4SXaD8voK2Y4LCLqUA",
+   "tool_input": {
+    "command": ".claude/.venv/Scripts/python.exe -I -X utf8 .claude/scripts/library.py find \"parents' beliefs are inaccurate; report cards; provide information; update beliefs\" --id dizon-ross-2019-beliefs --n 2"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 67,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `research/evidence/ev-family.jsonl` and `ev-family.md`. All 46 evidence rows pass `verify.py` (46/46); I fixed one row that failed on a too-short quote. The verdict file is under 700 words.\n\n**Verdicts**\n- **P1:** no direct evidence.\n- **P2:** partly supported, but only in China. France has banned written homework since 1956.\n- **P3:** partly supported.\n- **P4:** partly supported. Effect sizes are small, and reverse causation is documented.\n- **P5:** weak support.\n- **P6:** no direct evidence, contested.\n\n**Gaps**\n- Metadata-only sources were not used.\n- I found no Korean, Japanese, Norwegian or Swiss parent-homework evidence.\n- I found no representative share of parents unable to help.\n- I found no explicit ministry text assigning daily checking to parents.\n- Shadow-education figures are missing.\n- Several rows are tagged INT because the sources do not name a country.\n\nThe row count is 46, within the 30–50 you asked for.",
+ "ttft_ms": 3474,
+ "type": "result",
+ "duration_ms": 254564,
+ "uuid": "fe2d6cd4-7c5b-4b05-8a81-929849cb1b24",
+ "ttft_stream_ms": 3162,
+ "time_to_request_ms": 2522,
+ "first_content_frame_ms": 3163,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

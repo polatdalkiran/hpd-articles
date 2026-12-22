@@ -1,0 +1,440 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "title": "Проблема пяти тел в школьном образовании: как требования к домашним заданиям и оцениванию перемещаются между национальными органами образования, школами, учителями, родителями и учениками",
+    "publication_date": "2026-12-22",
+    "publisher": "Zenodo",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "family_name": "DALKIRAN",
+          "given_name": "H.Polat",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0003-6925-4893"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "NONE"
+          }
+        ]
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (gemini-argon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (gemini-neon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (gemini-hydrogen) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (gemini-carbon) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-orchestrator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "projectmanager"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-scout (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-librarian (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-domain-expert (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-comparativist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-synthesizer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-brainstormer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-skeptic (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-methodologist (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "researcher"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-architect (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "workpackageleader"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-writer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-visualizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "producer"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-fact-checker (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-reviewer (claude-opus) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-humanizer (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-style-editor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "editor"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-translator (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "other"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-coder (claude-haiku) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacollector"
+        }
+      },
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "paper-social-auditor (claude-sonnet) [AI-Agent]"
+        },
+        "role": {
+          "id": "datacurator"
+        }
+      }
+    ],
+    "description": "<p><strong>Abstract:</strong><br>Выдать домашнее задание или тест занимает минуты, а внимательно проверить каждый ответ требует часов. В авторской концепции пяти тел эта неравномерная стоимость проверки перемещается между пятью связанными группами: учреждениями, ответственными за национальное образование (министерствами, федеральными или региональными ведомствами и национальными органами образования), школами, учителями, родителями и учениками. Ни одно из 26 авторских положений не заявляется как универсальный или общепризнанный факт; каждое представляет собой аналитический вывод, сделанный исключительно на основе собственных жизненных наблюдений автора, изначально опирающихся на опыт Турции. Цель работы состоит в том, чтобы сопоставить эти наблюдения с данными других стран и стимулировать культурно и регионально укорененные последующие исследования. Настоящее исследование носит строго диагностический характер и не предлагает мер политики, педагогических или программных решений. Оно объединяет структурированный ускоренный обзор предметного поля (275 источников, 320 записей с дословно проверенными цитатами), формальную модель ограничений по времени проверки и стратегического поведения в классе, национальные школьные показатели и размеченную моделями ИИ выборку из 18 695 открытых публикаций на восьми языках (2 328 размечено; 723 жалобы; 419 размечено двумя моделями). Опубликованные данные частично подтверждают парные перекладывания нагрузки: время учителя на проверку (в среднем 4.6 ч/нед по TALIS 2024 ОЭСР против 13.9 ч/нед в арифметическом сценарии автора), стресс от проверки, предпочтение учениками немедленных наград вместо отложенных оценок, сокращение усилий с помощью генеративного ИИ, домашние конфликты из-за уроков и тестовое давление на школы. Остается эмпирически не проверенным, замыкаются ли все пять групп в неустойчивую общесистемную спираль, поскольку взаимодействия между всеми пятью группами редко измеряются одновременно. Руководство по чтению: вместо последовательного чтения длинного текста и формул рекомендуется начать с Раздела 14 (Заключение и программа будущих исследований), чтобы сразу увидеть основные выводы, предлагаемые области исследований, метрики, открытые проблемы, подположения и системы опросов для непроверенных тезисов, а затем обращаться к Разделам 2–13 по мере необходимости.</p><hr><p><strong>Author Disclaimer &amp; Publication Statements</strong></p><p><strong>Contributors:</strong><br>H.P. Dalkıran — единственный автор (концептуальная архитектура, постановка проблемы пяти тел, 26 положений, протокол исследования, теоретический синтез и полная научная ответственность) · ИИ-ассистенты исследования (Antigravity / Claude; неавторы, вычислительные инструменты) — поиск литературы в нескольких архивах, индексирование документов, скрипты дословной проверки цитат, автоматическая разметка корпуса публикаций из соцсетей, построение воспроизводимых рисунков, проверка ясности языка и редакционная поддержка под постоянным контролем человека-автора<br><br><strong>License:</strong><br>Creative Commons Attribution 4.0 International (CC BY 4.0) — свободно копируется, распространяется и адаптируется в любом формате для любых целей при условии указания автора и ссылки на оригинальную работу (https://creativecommons.org/licenses/by/4.0/).<br><br><strong>Privacy Policy:</strong><br>Научный препринт открытого доступа. Персональные данные и данные участников-людей не собирались; открытые публикации из социальных сетей очищены от личных идентификаторов, ограничены по числу постов на аккаунт и не распространяются повторно.<br><br><strong>AI Notice:</strong><br>Препринт открытого доступа, еще не прошедший официального рецензирования. Подготовлен при прозрачной технической, аналитической и редакционной помощи инструментов ИИ (не являющихся авторами) под постоянным контролем человека. Все оригинальные идеи, формальные определения, теоретические рамки и аналитические выводы принадлежат исключительно автору. Поскольку инструменты ИИ могут допускать скрытые ошибки или пропуски, ответственность за все утверждения, ссылки и эмпирические цифры несет только автор.<br><br><strong>Invitation to Contribute:</strong><br>Открытое приглашение к научной критике и воспроизведению: исследователи, независимые ученые, методологи и практики в области образовательной политики и сложных систем приглашаются проверить доказательную базу, оспорить теоретические тезисы или провести независимые эмпирические репликации через репозиторий GitHub (https://github.com/polatdalkiran/hpd-articles/) либо по адресу polatdalkiran@gmail.com.<br><br><strong>Funding:</strong><br>Независимое самофинансируемое исследование; внешние гранты, институциональное спонсорство и коммерческое финансирование на разработку, проведение и распространение этой работы не привлекались.<br><br><strong>Competing Interests:</strong><br>Автор (H.P. Dalkıran) разрабатывает образовательное программное приложение UnTrap, ориентированное на метапознание школьников и организацию домашних заданий. Этот факт раскрывается здесь как существенный конфликт интересов для исследования нагрузки на проверку домашних заданий и оценивание. Строго диагностический дизайн работы (без рекомендаций по ПО, педагогике или политике) снижает риск предвзятости.<br><br><strong>Data Repository:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education). Открытые материалы исследования, включая списки источников (research/sources/), журналы доказательств с проверенными дословными цитатами (research/evidence/), протокол (research/5-body-problem-in-education/protocol.md), записи критического анализа и синтеза (research/reviews/, research/brainstorm/), воспроизводимые векторные рисунки (docs/figures/*.svg) и сопроводительную документацию (docs/), архивированы в открытом репозитории. Защищенные авторским правом полные тексты третьих сторон (resources/library/) и исходные публикации из соцсетей исключены из распространения.<br><br><strong>Author Review Status:</strong><br>Проблема пяти тел в школьном образовании: как требования к домашним заданиям и оцениванию перемещаются между национальными органами образования, школами, учителями, родителями и учениками (5-body-problem-in-education, 2.3.0-preprint). Препринт доработан с помощью журналов доказательств с дословной проверкой цитат, аудита математической модели, скептической проверки, внутреннего рецензирования и заключительной редакторской проверки на ясность языка, наличие вводного словаря, прямые ссылки на первоисточники и защиту от галлюцинаций. Все оригинальные определения, концепция пяти тел, 26 положений и аналитические выводы принадлежат исключительно автору, который несет полную ответственность за каждую ссылку, цитату и эмпирическую цифру.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "version": "2.3.0-preprint",
+    "languages": [
+      {
+        "id": "rus"
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "проблема пяти тел"
+      },
+      {
+        "subject": "домашние задания"
+      },
+      {
+        "subject": "нагрузка оценивания"
+      },
+      {
+        "subject": "рабочая нагрузка учителей"
+      },
+      {
+        "subject": "вовлеченность родителей"
+      },
+      {
+        "subject": "школьная подотчетность"
+      },
+      {
+        "subject": "игра с проверкой"
+      },
+      {
+        "subject": "генеративный ИИ"
+      },
+      {
+        "subject": "сложные системы"
+      },
+      {
+        "subject": "сравнительное образование"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/polatdalkiran/hpd-articles/",
+        "scheme": "url",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "references": [
+      {
+        "reference": "H.P. Dalkıran. HPD Articles — Independent Research Repository (5-body-problem-in-education). https://github.com/polatdalkiran/hpd-articles/"
+      }
+    ]
+  },
+  "custom_fields": {}
+}

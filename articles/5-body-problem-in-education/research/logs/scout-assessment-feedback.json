@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 113954,
+ "stop_reason": "end_turn",
+ "session_id": "920280b2-e353-4f32-936f-ab17815221c6",
+ "total_cost_usd": 0.16812668,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 38432,
+  "cache_read_input_tokens": 98378,
+  "output_tokens": 13708,
+  "output_tokens_details": {
+   "thinking_tokens": 7448
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 38432,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 546,
+    "cache_read_input_tokens": 32973,
+    "cache_creation_input_tokens": 10693,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 10693
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 177785,
+   "outputTokens": 23356,
+   "cacheReadInputTokens": 98378,
+   "cacheCreationInputTokens": 38432,
+   "webSearchRequests": 13,
+   "costUSD": 0.16812668,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 8600,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 38432,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 21,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Wrote `research/sources/assessment-feedback.json` with **16 sources**, not the 20 requested. Search was limited to about 20 calls, and several leads had no verifiable record.\n\n- **Counter-evidence:** Fyfe et al. 2021 (null timing effect), EEF (little evidence on marking types), Lavy 2008 and Lavy & Sand 2018 (teacher bias, qualifying), Wisniewski 2020 (praise effects low).\n- **Not found:** Starch & Elliott, Klein & El 2003, Malouff halo, Butler (timing), decision-fatigue replications, and Pei/Wang 2024 under that title. Kaufmann 2024 and Machts 2016 were seen but lacked verified authors.\n- **Metadata-only:** Kulik 1988 and Sudkamp 2012 (DOI only, no open PDF seen). The SSRN Pei preprint is abstract-only.\n- **Verify before citing:** Several given names (Kluger, Wisniewski, Fyfe, Lavy & Sand, Butler, Sudkamp) and the Brimi author entry were not in the results. Brimi is entered as a single name.",
+ "ttft_ms": 2020,
+ "type": "result",
+ "duration_ms": 85813,
+ "uuid": "f757d1d0-33bf-4237-9075-6d882adc0960",
+ "ttft_stream_ms": 1808,
+ "time_to_request_ms": 1163,
+ "first_content_frame_ms": 1808,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

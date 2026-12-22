@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 19146,
+ "stop_reason": "end_turn",
+ "session_id": "a312460e-e7f2-4d08-9e48-a3a4c23d12b1",
+ "total_cost_usd": 0.0955022,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 14908,
+  "cache_read_input_tokens": 50642,
+  "output_tokens": 3079,
+  "output_tokens_details": {
+   "thinking_tokens": 617
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14908,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 369,
+    "cache_read_input_tokens": 19764,
+    "cache_creation_input_tokens": 1050,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1050
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 3079,
+   "cacheReadInputTokens": 50642,
+   "cacheCreationInputTokens": 14908,
+   "webSearchRequests": 0,
+   "costUSD": 0.0955022,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 617,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14908,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 13,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made seven light edits across `01-introduction.md`, `03-coupling-model.md` and `05-student.md`, and logged each in `research/reviews/style-edited-a.md`. The style check shows no tics in the three files either before or after. The 5 tics it still reports are in `00-front.md` and `15-statements.md`, which you didn't ask me to touch.\n\n- **01:** I rewrote the no-solution paragraph, dropping the \"deliberate, not a gap\" construction. I also changed \"The short version of our thesis is\" to \"In short, we argue\".\n- **03:** In the Nash equilibrium section I changed \"The game below uses\" to \"We borrow\". I also reworded the \"further consequence\" line.\n- **05:** \"Pictures\" became \"illustrates\". The hyperbolic-discounting sentence now ends \"no moral lapse need be assumed\", with the \"our analogy, untested in classrooms\" sentence left alone.\n\nNumbers, citation keys, math, table cells and hedges are unchanged. The self-determination sentences were already plain, so I left them as they were. I didn't run the `citations` or `numbers` checks.",
+ "ttft_ms": 1454,
+ "type": "result",
+ "duration_ms": 22195,
+ "uuid": "fe11c8f3-de4d-4159-a2d5-38228b06c1e7",
+ "ttft_stream_ms": 1076,
+ "time_to_request_ms": 498,
+ "first_content_frame_ms": 1077,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-20T17:38:56.999Z"
+}

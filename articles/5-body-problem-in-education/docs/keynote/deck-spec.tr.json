@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "Eğitim Endüstrisinde Beş Cisim Problemi: Ödev ve Ölçme-Değerlendirme Talepleri Ülkelerin Millî Eğitiminden Sorumlu Kurumları, Okul, Öğretmen, Veli ve Öğrenci Arasında Nasıl Taşınır?",
+    "author": "H.P. Dalkıran",
+    "date": "22.12.2026",
+    "version": "2.3.0-onbaski",
+    "source_article": "article.tr.md",
+    "source_doi": "PENDING: DOI",
+    "footer": "H.P. Dalkıran  |  2.3.0-onbaski (22.12.2026)  |  DOI: PENDING: DOI"
+  },
+  "theme": {
+    "bg_dark": "#0F172A",
+    "bg_light": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "ink_dark": "#0F172A",
+    "ink_muted": "#475569",
+    "ink_light": "#F8FAFC",
+    "accent": "#2563EB",
+    "accent_warm": "#D97706",
+    "divider": "#CBD5E1",
+    "font_title": "DejaVu Sans",
+    "font_body": "DejaVu Sans"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "ANA SUNUM  •  2.3.0-ONBASKI",
+      "title": "Eğitim Endüstrisinde Beş Cisim Problemi",
+      "subtitle": "Ödev ve ölçme-değerlendirme talepleri ülkelerin millî eğitiminden sorumlu kurumları, okul, öğretmen, veli ve öğrenci arasında nasıl taşınır?",
+      "byline": "H.P. Dalkıran  •  22.12.2026  •  DOI: PENDING: DOI",
+      "speaker_notes": "[00:00–00:50 | Sıcak, acele etmeyen | ORTAYA ADIM AT, 2 sn BEKLE]\nKONUŞMA: Bir salı akşamı bir öğretmenin masasında duran beş defter yığını düşünün. On soruyu vermek üç dakika sürdü. Özenle kontrol etmek saatler alıyor. Bu akşam bu eşitsiz maliyetin ülkelerin millî eğitiminden sorumlu kurumları, okullar, öğretmenler, veliler ve öğrenciler arasında nasıl dolaştığını izleyeceğiz.\n\nEĞİTMEN NOTU: Devam etmeden önce katılımcılara günlük ödevin en büyük gizli zaman maliyetini hangi tek aktörün üstlendiğini sorun. Oy sayılarını Slayt 16'da yeniden bakmak üzere tahtaya yazın."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "KAPSAM VE OKUMA YÖNTEMİ",
+      "title": "Bu Önbaskı Nasıl Okunmalı?",
+      "left": {
+        "heading": "Kapsam ve Yalnızca-Tanı",
+        "bullets": [
+          "Türkiye kökenli yaşam döngüsü gözlemleri",
+          "Hiçbir önerme evrensel sayılmaz",
+          "Yalnızca tanı: sıfır politika reçetesi"
+        ]
+      },
+      "right": {
+        "heading": "Önerilen Okuma Yöntemi",
+        "bullets": [
+          "Önce Bölüm 14 (bulgular, gündem)",
+          "Bölüm 2–13'ü gerektiğinde incele",
+          "Kültürel, bölgesel çalışmalara davet"
+        ]
+      },
+      "speaker_notes": "[00:50–01:55 | Açık sözlü | Sohbet tonunda]\nKONUŞMA: Önce dürüst çerçeve. 26 önermenin hiçbiri evrensel ya da kanıtlanmış doğru olarak öne sürülmüyor. Her biri başlangıçta Türkiye özelindeki yaşam döngüsü gözlemlerimden doğdu ve yerel yeni araştırmalara kapı açmak için küresel kanıtlarla sınandı. Sıfır politika, öğretim veya yazılım reçetesi öneriyoruz. Makaleyi açtığınızda formülleri atlayıp önce Bölüm 14'ü okuyun, sonra Bölüm 2–13'e geçin.\n\nEĞİTMEN NOTU: Araştırmacı konumunu baştan beyan eden hipotez üretici çerçeve ile evrensel ampirik iddia arasındaki farkı açıklayın. Yalnızca-tanı kapsamının savunuculuk yanlılığını neden azalttığını vurgulayın."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "PERDE I - GİZLİ MALİYET",
+      "title": "Vermek Dakikalar. Kontrol Etmek Saatler.",
+      "stat_value": "4,6 sa",
+      "stat_label": "OECD TALIS 2024 haftalık notlama ortalaması (toplam 41,0 sa)",
+      "bullets": [
+        "100 öğrenci senaryosu: 13,9 sa/hf (3× ortalama)",
+        "4,6 sa madde başına 3,3 sn bırakır",
+        "Aradaki açığı birileri üstleniyor"
+      ],
+      "speaker_notes": "[01:55–03:15 | Hans Rosling çıkışı | TIKLA -> 4,6 sa, 3 sn BEKLE]\nKONUŞMA: Odayı değiştiren sayı bu. 27 OECD sisteminde TALIS 2024 verilerine göre ortaokul öğretmenleri 41 saatlik haftada notlamaya 4,6 saat ayırıyor. Şimdi temel senaryoyu hesaplayın: 5 sınıf, 20 öğrenci, günde 10 test sorusu, soru başına 10 saniye. Haftada 13,9 saat eder, yani OECD ortalamasının üç katı. 4,6 saat içinde günlük 1.000 sorunun her birine 3,3 saniye kalır.\n\nEĞİTMEN NOTU: Öğrencilere N × n × τ hesabını canlı yaptırın: 5 × 20 × 50 × 10 s = 50.000 s (13,89 sa). Sorun: '4,6 saat, öğretmenlerin daha az madde verdiğini mi, daha yüzeysel kontrol ettiğini mi, yoksa ikisini birden mi gösterir?'"
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "ÇERÇEVE  •  ŞEKİL 1",
+      "title": "Tek Bir Suçlu Değil, Bağlı Beş Cisim",
+      "bullets": [
+        "B1 Ulusal Kurumlar · B2 Okul · B3 Öğretmen",
+        "B4 Veli · B5 Öğrenci",
+        "4 güçlendirici (R1–R4), 2 zayıf fren",
+        "Ölçülmüş etki değil, nedensel hipotez"
+      ],
+      "image_path": "docs/keynote/assets/fig1-five-body-tr.png",
+      "visual_cue": "Şekil 1: Dört güçlendirici döngü (R1–R4) ve iki zayıflamış dengeleyici döngü (D1–D2) ile beş cisim mimarisi.",
+      "speaker_notes": "[03:15–04:45 | Sistem mimarisi | Diyagramı soldan sağa izle]\nKONUŞMA: Bir sistem zorlandığında tek bir suçlu ararız. Beş cisim çerçevesi suçlamaya direnir. 1. Cisim ülkelerin millî eğitiminden sorumlu kurumları; 2. Cisim okullar; 3. Cisim öğretmenler; 4. Cisim veliler; 5. Cisim öğrenciler. Dört hipotez döngüsü (R1–R4) gerginliği büyütür; ücret artışı (D1) ve ödev yasağı (D2) ise zayıf frenler gibi görünür. Buradaki oklar ölçülmüş etkiler değil, hipotezlerdir.\n\nEĞİTMEN NOTU: Bölüm 3'teki metafor sınırını vurgulayın: birebir yörünge fiziği değildir. Güçler eşit değildir ve zaman ölçekleri farklıdır: ödev günler, sınavlar aylar, politika yıllar içinde döner."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "MODEL MEKANİĞİ  •  ŞEKİL 2",
+      "title": "Kontrol Kapasite Tuzağına Çarptığında",
+      "bullets": [
+        "5.000 haftalık madde × 10 s = 13,9 sa",
+        "4,6 sa tavanda ulaşılabilir q̄ = 0,33",
+        "Yüzeysel kontrol kestirmeyi besler",
+        "Gözlem değil, senaryo aritmetiği"
+      ],
+      "image_path": "docs/keynote/assets/fig2-feasibility-tr.png",
+      "visual_cue": "Şekil 2: Kontrol süresi τ boyunca notlama yapılabilirliği ve kapasite tuzağı eşiği.",
+      "speaker_notes": "[04:45–06:10 | Sakin, analitik tırmanış]\nKONUŞMA: Panel A ile Panel B'ye bakın. Günde 10 test sorusunda kontrol, 10 saniye üzerinden sekiz derslik günün %52,1'ini yutuyor ve 4,6 saatlik tavanı aşıyor. Ulaşılabilir kontrol payı üçte bire düşüyor. Denetim oyununda gerekli caydırıcılık kapasiteyi aştığında kaçınma ve yüzeysel kontrol rasyonel bir tuzağa kilitlenir.\n\nEĞİTMEN NOTU: Tablo 1'deki iki Nash dengesini anlatın: karma strateji dengesi (q* ≤ q̄) ile kapasite tuzağı (q̄ < q*, s = 1). Hiçbir getiri parametresinin ampirik olarak uyumlandırılmadığını hatırlatın."
+    },
+    {
+      "layout": "section",
+      "kicker": "PERDE II - KANIT KONTROLÜ",
+      "title": "Yayımlanmış Araştırmalar Gerçekte Ne Gösteriyor?",
+      "subtitle": "275 kaynak (115 tam metin, 95 yalnızca özet)  •  320 doğrulanmış alıntı  •  18.695 gönderi",
+      "speaker_notes": "[06:10–06:45 | Enerji yenileme | Bir adım öne]\nKONUŞMA: Güzel modeller ucuzdur; zor olan kendi hikâyemizi kırmaya çalışmaktır. Hızlı bir kapsam incelemesi yürüttük: 275 kaynak, 115 tam metin, 95 yalnızca özet, atıf yapılmayan 65 yalnızca üstveri, mekanik doğrulamalı 320 birebir alıntı, ulusal anketler ve sekiz dilde 18.695 kamuya açık gönderi.\n\nEĞİTMEN NOTU: A–D kanıt ölçeğini ve yalnızca üstveri kayıtlarına neden hiç atıf yapılmadığını kısaca açıklayın."
+    },
+    {
+      "layout": "comparison",
+      "kicker": "B3 - ÖĞRETMEN MASASI",
+      "title": "Notlama: Varsayım ve Veri",
+      "left": {
+        "heading": "Başlangıç Varsayımı",
+        "bullets": [
+          "Notlama 1 numaralı sorun (T1)",
+          "13,9 sa/hf tipik yük (T2)",
+          "Yeniden öğretimi kısar (T3)"
+        ]
+      },
+      "right": {
+        "heading": "Anket Kanıtları",
+        "bullets": [
+          "TALIS: idari %51,7 > %40,3",
+          "İngiltere: idari %71 > %38",
+          "ABD: %84 zaman yetersiz"
+        ]
+      },
+      "speaker_notes": "[06:45–08:15 | Hans Rosling sürprizi]\nKONUŞMA: İlk sürpriz: veriler başlangıç sezgime itiraz etti. Notlama gerçek bir stres (%40,3, TALIS 2024), ancak idari işler (%51,7) ve veli kaygıları (%41,6) onun önünde. İngiltere 4. Dalga aynı sırayı veriyor: idari işler %71, notlama %38. Japonya ise eğriyi büküyor: 55,1 saat/hafta ile en uzun mesai, yine de OECD üstü iş doyumu. Buna karşılık tükenmişlik ayrılma niyetini güçlü biçimde öngörüyor (r+ = 0,41).\n\nEĞİTMEN NOTU: T1 ve T2'nin neden Çürütüldü değil Tartışmalı sayıldığını tartışın. İngiltere 2016–2019 notlama düşüşünü (ortaokul 8,0 sa -> 6,3 sa) mesai süresinin sabit olmadığına örnek gösterin."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "B5 - ÖĞRENCİ",
+      "title": "Çaba, Gecikme ve Yapay Zekâ",
+      "left": {
+        "heading": "Çaba ve Dönüt",
+        "bullets": [
+          "Çaba itici ama şekillenebilir",
+          "Dönüt: d=0,55; %17 negatif",
+          "Gecikme etkisi: 0,002 (sıfır)"
+        ]
+      },
+      "right": {
+        "heading": "Üretken Yapay Zekâ",
+        "bullets": [
+          "ChatGPT: %13 -> %26 ABD genç",
+          "%59: akranlar kopya çekiyor",
+          "Korumasız: +%48 alıştırma, -%17 sınav"
+        ]
+      },
+      "speaker_notes": "[08:15–09:40 | Akıcı, keskin tempo]\nKONUŞMA: Öğrenci tarafında 170 çalışmada zihinsel çaba gerçekten itici geliyor ama özerklik desteği isteği değiştiriyor. Dönüt ortalamada yararlı (d = 0,55), fakat %17 oranında negatif ve üniversitede birkaç günlük gecikmenin etkisi 0,002. Sonra sohbet botları giriyor. ABD'li gençlerde ChatGPT kullanımı 2024'te %26'ya katlandı; 2025 sonbaharında %59'u akranlarının kopya çektiğini düşündü. Bir matematik deneyinde korumasız bot alıştırmayı %48 yükseltti ama desteksiz sınav puanını %17 düşürdü.\n\nEĞİTMEN NOTU: Öğrencilerden YZ'yi Tablo 1 değişkenlerine yerleştirmelerini isteyin: düşük kestirme maliyeti (c_a) ve düşük tespit olasılığı (d). Dedektör yanlılığını da (Liang vd., 2023) anın."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "B4, B2 VE B1",
+      "title": "Mutfak Masası ve Hedefler",
+      "left": {
+        "heading": "Veliler (B4)",
+        "bullets": [
+          "BK velilerinin 1/3'ü: tartışma",
+          "Denetim r=-0,153 (ters bağ)",
+          "Kore: %56,9 veli şikâyeti"
+        ]
+      },
+      "right": {
+        "heading": "Okullar ve Ulusal Kurumlar",
+        "bullets": [
+          "ABD bölgelerinin %71'i daraldı",
+          "NCLB: 4. sf mat +0,22 SD",
+          "Kore özel ders: %80, 29,2T KRW"
+        ]
+      },
+      "speaker_notes": "[09:40–11:10 | Döngüye doğru ivme]\nKONUŞMA: Okulda kontrol incelince iş mutfak masasına iniyor. Birleşik Krallık'ta velilerin %70'i ödevi yararlı bulsa da üçte biri tartışma bildiriyor. Denetleyici yardımdaki negatif korelasyon (r = -0,153) ters nedensellik içeriyor: zorlanan çocuk daha sıkı denetim çekiyor. Ardından gerginlik okula dönüyor: Kore TALIS 2024 basın haberlerinde öğretmenlerin %56,9'u veli şikâyetlerini stres kaynağı gösteriyor. Yukarıda ise yüksek riskli hedefler ABD bölgelerinin %71'inde sınav dışı dersleri daraltırken 4. sınıf matematikte +0,22 SD getiriyor. Çin'in 2021 kuralı ve Fransa'nın 1956 yasağı bile aile talebiyle çarpışıyor.\n\nEĞİTMEN NOTU: Dumont vd. (2014) ve Bodovski vd. (2022) üzerinden ters nedensellik ve sabit etkiler tasarımını öğretin."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "BİRİNCİL SOSYAL DERLEM  •  ŞEKİL 3",
+      "title": "5 Cisimde 723 Kodlanmış Şikâyet",
+      "bullets": [
+        "8 dilde 18.695 gönderi toplandı",
+        "2.328 YZ kodladı (419 çift)",
+        "κ = 0,68 konu · κ = 0,76 tutum",
+        "Yaygınlık değil, söylem örneklemi"
+      ],
+      "image_path": "docs/keynote/assets/fig3-complaints-by-body-tr.png",
+      "visual_cue": "Şekil 3: Birincil derlemde aktörlere göre şikâyet temaları (n = 723 kodlanmış şikâyet, %95 Wilson aralığı).",
+      "speaker_notes": "[11:10–12:25 | Yöntem uyarısı]\nKONUŞMA: Yayımlanmış sosyal medya çalışmalarını kendi derlemimizden ayrı tuttuk: Bluesky ile İngilizce Hacker News ve Stack Exchange'den 8 dilde 18.695 gönderi. İki yapay zekâ modeli 2.328 gönderiyi insan kodlayıcı olmadan kodladı (κ = 0,68 konu, 0,76 tutum). 723 şikâyette öğretmen %28,9, öğrenci %23,2, veli %17,6, ulusal eğitim kurumları %16,7, okul %16,3. Unutmayın: notlamayı yalnızca İngilizce sorgular adlandırdı; bunlar kamuoyu yaygınlığı değildir.\n\nEĞİTMEN NOTU: D düzeyi birincil derlemi ikincil yayımlanmış çalışmalarla (r/Teachers, #teacherquittok, Sina Weibo, Indischool) karşılaştırın."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "ŞİKÂYET SINIFLANDIRMASI  •  ŞEKİL 4",
+      "title": "Kullanılabilir 12 Şikâyet Türü (κ ≥ 0,60)",
+      "bullets": [
+        "Okul yönetimi önde: %15,1 (k=109)",
+        "Notlama ve ücret eşit: %7,2",
+        "Öğrenci YZ ve kopya: %6,5 (k=47)",
+        "10 zayıf/seyrek kod ayrıldı"
+      ],
+      "image_path": "docs/keynote/assets/fig4-complaints-by-type-tr.png",
+      "visual_cue": "Şekil 4: κ ≥ 0,60 ve k ≥ 15 koşulunu sağlayan 12 şikâyet türü (%95 Wilson güven aralıkları).",
+      "speaker_notes": "[12:25–13:30 | Şeffaflık vurgusu]\nKONUŞMA: Özgül etiketlere indiğimizde yalnızca 12 kod hem κ ≥ 0,60 hem en az 15 gönderi koşulunu geçti; güvenilmez ya da seyrek 10 kodu bilerek dışarıda bıraktık. Okul yönetimi, disiplin ve kaynaklar %15,1 ile önde. Notlama yükü ve ücret/statü %7,2'de eşit. Öğrenci YZ ve kopya %6,5. Zayıf sinyali ayırmak şeffaflığın gereği.\n\nEĞİTMEN NOTU: 10 düşük güvenilirlikli kodu neden dışarıda bıraktığımızı ve öğrenci aşırı yükündeki κ = 1,00 değerinin neden temkinli okunması gerektiğini açıklayın."
+    },
+    {
+      "layout": "bullet_visual",
+      "kicker": "ÇOK DİLLİ GÖRÜNÜM  •  ŞEKİL 5",
+      "title": "Dile Göre Aktör Karışımı (Bluesky)",
+      "bullets": [
+        "Öğretmen: FR %43,1, EN %41,8, DE %35,6",
+        "Öğrenci: ZH %39,1, KO %29,1",
+        "Okul JA %27,5 · TR Öğretmen %25,5",
+        "Dil ≠ ülke; çiftler çok seyrek"
+      ],
+      "image_path": "docs/keynote/assets/fig5-complaints-by-language-tr.png",
+      "visual_cue": "Şekil 5: 8 dilde aktör şikâyet temalarının yalnızca Bluesky ısı haritası (n = 618 şikâyet).",
+      "speaker_notes": "[13:30–14:35 | Küresel bakış]\nKONUŞMA: Yalnızca Bluesky'a bakmak İngilizce teknoloji forumu etkisini siler. Öğretmen temaları Fransızca (%43,1), İngilizce (%41,8), Almanca (%35,6) ve Türkçede (%25,5; veli %24,5 ile hemen arkasında) önde. Öğrenci Çince (%39,1) ve Korecede (%29,1), okul ise Japoncada (%27,5) önde. Ancak tekil gönderilerde herhangi iki aktör çift başına yalnızca 0 ila 13 gönderide birlikte geçiyor.\n\nEĞİTMEN NOTU: Dili ülke ile eşitlememe uyarısını tekrarlayın. Tekil gönderilerin sistem geri beslemesini neden kaçırdığını tartışın."
+    },
+    {
+      "layout": "big_stat",
+      "kicker": "PERDE III - KARNE",
+      "title": "26 Önermenin Tamamına İlişkin Yargılar",
+      "stat_value": "0 / 26",
+      "stat_label": "Yazıldığı biçimiyle tam desteklendi (0 çürütüldü)",
+      "bullets": [
+        "11 kısmen desteklendi (ikili bağlar)",
+        "6 tartışmalı: T1, T2, S2, S5, P2, M3",
+        "9 sınanmadı: T3, T4, S4, S6, P1, P6, K1, M1, X1"
+      ],
+      "speaker_notes": "[14:35–15:50 | 0 / 26 üzerinde 3 sn BEKLE | Net, sade]\nKONUŞMA: 26 önermemin sıfırı yazıldığı biçimiyle tam desteklendi ve sıfırı tamamen çürütüldü. On biri kısmen desteklendi, altısı tartışmalı, dokuzu ise tamamen sınanmamış kaldı. İkili bağlarda gerçek izler var. Henüz kimsenin ölçmediği şey ise X1: beş aktörün spektral yarıçap r(J) > 1 olacak biçimde kararsız bir sarmala girip girmediği.\n\nEĞİTMEN NOTU: '0/26 makalenin başarısızlığı mı, yoksa eğitim araştırmalarındaki kör noktaların tanı haritası mı?' sorusunu tartışmaya açın."
+    },
+    {
+      "layout": "two_column",
+      "kicker": "BÖLÜM 14 - ARAŞTIRMA GÜNDEMİ",
+      "title": "9 Boşluk, 5 Öncelik",
+      "left": {
+        "heading": "Yeni Alanlar ve Metrikler",
+        "bullets": [
+          "Çok cisimli bilim: J, r(J)",
+          "Doğrulama ekonomisi: τ",
+          "Yeniden öğretim ve hatırlama",
+          "Denetim q̂ ve sürtünme endeksi"
+        ]
+      },
+      "right": {
+        "heading": "5 Aktörlü Anketler",
+        "bullets": [
+          "T3,T4,S4,S6,P1,P6,K1,M1,X1",
+          "Bağlı boylamsal kohortlar",
+          "İnsan doğrulamalı kodlama",
+          "Kültürlerarası sınamalar"
+        ]
+      },
+      "speaker_notes": "[15:50–17:15 | İleriye dönük bilimsel çağrı]\nKONUŞMA: Bölüm 14 bu yüzden en önemli bölüm. Sınanmamış dokuz önermeyi sıfır politika dayatmasıyla bilimsel bir yol haritasına dönüştürüyor. Beş öncelik: yeni disiplinlerarası alanlar, madde başına kontrol süresi τ ve algılanan denetim olasılığı q̂ gibi standart metrikler, beş açık nedensel sorun, kültürlerarası yanlışlanabilir alt önermeler ve aynı okullarda beş aktörü birlikte izleyen eşzamanlı boylamsal anketler.\n\nEĞİTMEN NOTU: Grup etkinliği (10 dk): her ekibe Tablo 9'dan sınanmamış bir kod verin ve bir dönemlik gizlilik güvenli veri toplama taslağı çizdirin."
+    },
+    {
+      "layout": "quote",
+      "kicker": "SINIRLILIKLAR VE BÜTÜNLÜK",
+      "title": "Dürüst Sınırlar",
+      "quote": "Ödev verilir. Bir öğrencinin o ödevi gerçekten yapıp yapmadığını ve anlayıp anlamadığını görmek gerçek bir insan zamanı maliyeti taşır ve bu maliyetin sahibi yoktur.",
+      "attribution": "H.P. Dalkıran  •  Hızlı kapsam incelemesi · Yazar olmayan YZ araçları · UnTrap çıkar çatışması beyanı",
+      "speaker_notes": "[17:15–18:10 | Yavaşla | İçten, sade]\nKONUŞMA: Tam açıklıkla kapatalım. Bu PRISMA olmayan, İngilizce/ABD/İngiltere ağırlıklı hızlı bir kapsam incelemesidir. Gölge eğitim ve eğitim teknolojisi yalnızca dış şok olarak yer alır. YZ araçları insan gözetiminde yardım etti ve yazar değildir. Ayrıca UnTrap adlı bir ödev iş akışı uygulaması geliştirdiğimi somut çıkar çatışması olarak beyan ediyorum; yalnızca-tanı kapsamında kalmamızın nedeni de bu.\n\nEĞİTMEN NOTU: Bölüm 12'deki üç alternatif açıklamaya eleştiri davet edin: yetersiz finansman/düşük statü, diploma rekabeti ve anket kapsam yanlılığı."
+    },
+    {
+      "layout": "closing",
+      "title": "Önce Bölüm 14'ü Okuyun. Sonra Bağlantıları Sınayın.",
+      "subtitle": "Açık erişimli önbaskı (CC BY 4.0)  •  Kendi okul sisteminizde denetleyin, eleştirin veya tekrarlayın",
+      "bullets": [
+        "2.3.0-onbaski (22.12.2026)  •  DOI: PENDING: DOI",
+        "Arşiv: github.com/polatdalkiran/hpd-articles/",
+        "İletişim: polatdalkiran@gmail.com  •  ORCID 0009-0003-6925-4893"
+      ],
+      "speaker_notes": "[18:10–19:00 | Yavaş, doğrudan göz teması]\nKONUŞMA: Birinci slayttaki tahta oylarına yeniden bakalım. Hangi tek aktörü seçmiştiniz? Kanıtları gezdikten sonra yanıt net: kontrol maliyetinin sahibi tek başına hiçbiri değil; maliyet aralarında taşınıyor. Araştırmacı, eğitimci, veli veya öğrenciyseniz Bölüm 14'ten başlayın ve bu beş cismin kendi kültürünüzde dengeye mi oturduğunu yoksa sarmala mı girdiğini sınamaya yardım edin. Teşekkür ederim.\n\nEĞİTMEN NOTU: Açılış oylarını yeniden alın ve katılımcıların zihinsel modellerindeki değişimi sorun. Soru-cevabı yalnızca tanı ve araştırma tasarımı üzerine tutun."
+    }
+  ]
+}

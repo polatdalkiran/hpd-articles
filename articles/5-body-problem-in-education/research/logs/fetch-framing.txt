@@ -1,0 +1,15 @@
+abstract-only  baeck-2010-parental-involvement-practices 
+abstract-only  baeck-2017-it-is-the-air-that-we-breathe 
+abstract-only  deci-2000-what-and-why-of-goal-pursuits 
+abstract-only  kamran-2023-private-tutoring-punjab 
+abstract-only  jia-2022-double-reduction-weibo-sentiment 
+full-text      liu-2026-double-reduction-microblog-discourse 
+abstract-only  steiner-2025-teacher-well-being-pay-intentions 
+metadata-only  rittel-1973-dilemmas-general-theory-planning 
+abstract-only  shadmehr-2010-temporal-discounting-motor-control 
+full-text      al-gobari-2022-burnout-switzerland-prevalence 
+abstract-only  zhang-2024-double-reduction-parents-perceptions 
+abstract-only  oecd-2025-talis-2024-results 
+abstract-only  emerald-2024-beginning-teachers-reddit 
+{'abstract-only': 93, 'metadata-only': 64, 'full-text': 112}
+exit=0

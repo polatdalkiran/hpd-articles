@@ -1,0 +1,300 @@
+[
+ {
+  "id": "bastani-2025-ai-harm",
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "doi": "10.1073/pnas.2422633122",
+  "url": "https://doi.org/10.1073/pnas.2422633122",
+  "year": 2025,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "lee-2024-cheating",
+  "title": "Cheating in the age of generative AI: A high school survey study of cheating behaviors before and after the release of ChatGPT",
+  "doi": "10.1016/j.caeai.2024.100253",
+  "url": "https://doi.org/10.1016/j.caeai.2024.100253",
+  "year": 2024,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "kestin-2025-tutor",
+  "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+  "doi": "10.1038/s41598-025-97652-6",
+  "url": "https://doi.org/10.1038/s41598-025-97652-6",
+  "year": 2025,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "liang-2023-detectors",
+  "title": "GPT detectors are biased against non-native English writers",
+  "doi": "10.1016/j.patter.2023.100779",
+  "url": "https://doi.org/10.1016/j.patter.2023.100779",
+  "year": 2023,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "fan-2025-laziness",
+  "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+  "doi": "10.1111/bjet.13544",
+  "url": "https://doi.org/10.1111/bjet.13544",
+  "year": 2025,
+  "authors": [],
+  "countries": [
+   "INT"
+  ],
+  "type": "study"
+ },
+ {
+  "id": "pew-2026-teens-ai-schoolwork",
+  "title": "How Teens Use and View AI",
+  "authors": [
+   "Pew Research Center"
+  ],
+  "year": 2026,
+  "venue": "Pew Research Center",
+  "url": "https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/",
+  "pdf_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/02/PI_2026.02.24_Teens-and-AI_REPORT.pdf",
+  "countries": [
+   "US"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S7"
+  ]
+ },
+ {
+  "id": "pew-2025-teens-chatgpt-schoolwork",
+  "title": "About a quarter of U.S. teens have used ChatGPT for schoolwork",
+  "authors": [
+   "Pew Research Center"
+  ],
+  "year": 2025,
+  "venue": "Pew Research Center",
+  "url": "https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork",
+  "countries": [
+   "US"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S7"
+  ]
+ },
+ {
+  "id": "rand-2026-student-ai-homework",
+  "title": "Student Use of AI for Homework Rises as Concerns Grow About Critical Thinking Skills",
+  "authors": [
+   "RAND Corporation"
+  ],
+  "year": 2026,
+  "venue": "RAND Corporation (press release; American Youth Panel)",
+  "url": "https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html",
+  "countries": [
+   "US"
+  ],
+  "type": "report",
+  "propositions": [
+   "S7",
+   "S4"
+  ]
+ },
+ {
+  "id": "common-sense-2025-teens-ai-companions",
+  "title": "Talk, Trust, and Trade-Offs: How and Why Teens Use AI Companions",
+  "authors": [
+   "Common Sense Media"
+  ],
+  "year": 2025,
+  "venue": "Common Sense Media",
+  "url": "https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
+  "countries": [
+   "US"
+  ],
+  "type": "report",
+  "propositions": []
+ },
+ {
+  "id": "dec-2024-global-ai-student-survey",
+  "title": "Digital Education Council Global AI Student Survey 2024",
+  "authors": [
+   "Digital Education Council"
+  ],
+  "year": 2024,
+  "venue": "Digital Education Council",
+  "url": "https://www.digitaleducationcouncil.com/post/digital-education-council-global-ai-student-survey-2024",
+  "countries": [
+   "INT"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S7"
+  ]
+ },
+ {
+  "id": "hepi-kortext-2026-student-genai-survey",
+  "title": "Student Generative Artificial Intelligence Survey 2026 (HEPI Report 199)",
+  "authors": [
+   "Higher Education Policy Institute"
+  ],
+  "year": 2026,
+  "venue": "HEPI and Kortext",
+  "url": "https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/",
+  "pdf_url": "https://www.hepi.ac.uk/wp-content/uploads/2026/03/HEPI-Report-199-Gen-AI-Survey-2026.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S7",
+   "S4"
+  ]
+ },
+ {
+  "id": "oecd-2026-digital-education-outlook",
+  "title": "OECD Digital Education Outlook 2026: How generative AI can support learning when used well",
+  "authors": [
+   "OECD"
+  ],
+  "year": 2026,
+  "venue": "OECD Publishing",
+  "url": "https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html",
+  "countries": [
+   "INT"
+  ],
+  "type": "report",
+  "propositions": [
+   "S7",
+   "X1"
+  ]
+ },
+ {
+  "id": "google-2025-learnlm-uk-tutoring-trial",
+  "title": "AI tutoring can safely and effectively support students",
+  "authors": [
+   "Google LearnLM Team and Eedi"
+  ],
+  "year": 2025,
+  "venue": "arXiv (preprint, not peer reviewed)",
+  "url": "https://arxiv.org/abs/2512.23633v1",
+  "pdf_url": "https://arxiv.org/html/2512.23633v1",
+  "countries": [
+   "GB"
+  ],
+  "type": "study",
+  "propositions": [
+   "S7"
+  ]
+ },
+ {
+  "id": "kosmyna-2025-your-brain-on-chatgpt",
+  "title": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+  "authors": [
+   "Kosmyna, Nataliya",
+   "Hauptmann, Eugene",
+   "Yuan, Ye Tong",
+   "Situ, Jessica",
+   "Liao, Xian-Hao",
+   "Beresnitzky, Ashly Vivian",
+   "Braunstein, Iris",
+   "Maes, Pattie"
+  ],
+  "year": 2025,
+  "venue": "arXiv (preprint, not peer reviewed)",
+  "url": "https://arxiv.org/abs/2506.08872",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "S3",
+   "S7"
+  ]
+ },
+ {
+  "id": "gerlich-2025-ai-tools-society",
+  "title": "AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking",
+  "authors": [
+   "Gerlich, Michael"
+  ],
+  "year": 2025,
+  "venue": "Societies",
+  "url": "https://doi.org/10.3390/soc15010006",
+  "doi": "10.3390/soc15010006",
+  "countries": [
+   "INT"
+  ],
+  "type": "study",
+  "propositions": [
+   "S3"
+  ]
+ },
+ {
+  "id": "glass-kang-2022-homework-internet",
+  "title": "Fewer students are benefiting from doing their homework: an eleven-year study",
+  "authors": [
+   "Glass, Arnold L.",
+   "Kang, Mengxue"
+  ],
+  "year": 2022,
+  "venue": "Educational Psychology",
+  "url": "https://www.sciencedaily.com/releases/2020/08/200818114941.htm",
+  "countries": [
+   "US"
+  ],
+  "type": "study",
+  "propositions": [
+   "S2"
+  ]
+ },
+ {
+  "id": "lee-pope-2024-chatgpt-cheating",
+  "title": "What do AI chatbots really mean for students and cheating?",
+  "authors": [
+   "Lee, Victor",
+   "Pope, Denise"
+  ],
+  "year": 2024,
+  "venue": "Stanford Graduate School of Education (news report on survey study)",
+  "url": "https://ed.stanford.edu/news/what-do-ai-chatbots-really-mean-students-and-cheating",
+  "countries": [
+   "US"
+  ],
+  "type": "news",
+  "propositions": [
+   "S4",
+   "S7"
+  ]
+ },
+ {
+  "id": "ofcom-2025-children-media-use",
+  "title": "Children and parents: media use and attitudes report 2025",
+  "authors": [
+   "Ofcom"
+  ],
+  "year": 2025,
+  "venue": "Ofcom",
+  "url": "https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-children/children-and-parents-media-use-and-attitudes-report-2025",
+  "pdf_url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/children/childrens-media-use-and-attitudes-report-2025/childrens-media-literacy-report-2025.pdf",
+  "countries": [
+   "GB"
+  ],
+  "type": "stats",
+  "propositions": [
+   "S7"
+  ]
+ }
+]

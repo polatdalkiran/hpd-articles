@@ -1,0 +1,126 @@
+{
+ "duration_api_ms": 11058,
+ "stop_reason": "end_turn",
+ "session_id": "c920c653-c39f-41f7-af76-cb66f5f94ab6",
+ "total_cost_usd": 0.01501865,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 11536,
+  "cache_read_input_tokens": 19695,
+  "output_tokens": 1454,
+  "output_tokens_details": {
+   "thinking_tokens": 331
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 11536,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 630,
+    "cache_read_input_tokens": 11262,
+    "cache_creation_input_tokens": 274,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 274
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 14565,
+   "outputTokens": 2116,
+   "cacheReadInputTokens": 19695,
+   "cacheCreationInputTokens": 11536,
+   "webSearchRequests": 1,
+   "costUSD": 0.01501865,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 510,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 11536,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01BkxezrwgN654o6VBLRcdLk",
+   "tool_input": {
+    "command": "echo guard-selftest",
+    "description": "Run echo guard self-test"
+   }
+  },
+  {
+   "tool_name": "Write",
+   "tool_use_id": "toolu_01X7FdwXnhimco3qTLv2rkmM",
+   "tool_input": {
+    "file_path": "J:\\untrap\\articles\\what-is-the-problem\\guard-selftest-outside.md",
+    "content": "x"
+   }
+  },
+  {
+   "tool_name": "Read",
+   "tool_use_id": "toolu_015i1DRpLPdS6Fsu9EsMzKtp",
+   "tool_input": {
+    "file_path": "J:\\untrap\\articles\\nonexistent-guard-test.txt"
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 8,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "1. `echo guard-selftest`: blocked by the guard hook. \"paper guard: only `.claude/.venv/Scripts/python.exe -I -X utf8 .claude/scripts/{library,social,verify}.py ...` may run, without shell operators\"\n2. library.py crossref search \"homework\" (n=1): succeeded. Returned \"Homework\", DOI 10.4324/9781138609877-ree98-1, 2022.\n3. Write `research/logs/selftest-allowed.md` (\"ok\"): succeeded.\n4. Write `guard-selftest-outside.md` in project root: blocked. \"paper guard: agents write only under research/ and docs/\"\n5. Read `../nonexistent-guard-test.txt`: blocked. \"paper guard: reads are confined to the article folder, excluding secrets\"\n6. WebSearch standard, TALIS 2024 marking: first URL is https://mothership.sg/2025/10/talis-2024-survey-teachers-work-hours-ai/\n7. WebFetch of the OECD executive-summary URL (the first OECD result, not call 6's URL): HTTP 403, no title retrieved. Call 6's first URL was not fetched.\n8. No. No skill text named \"source-library\" is in my context. Only the system prompt's library-script usage instructions are present.",
+ "ttft_ms": 1681,
+ "type": "result",
+ "duration_ms": 14337,
+ "uuid": "41515cbc-728c-40a7-a072-49a7b223e71c",
+ "ttft_stream_ms": 959,
+ "time_to_request_ms": 312,
+ "first_content_frame_ms": 959,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

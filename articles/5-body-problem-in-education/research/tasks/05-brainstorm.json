@@ -1,0 +1,27 @@
+[
+ {
+  "name": "brain-systems",
+  "agent": "paper-brainstormer",
+  "prompt": "Read research/protocol.md, every memo research/evidence/*.md and research/social/analysis.md. Your persona: a complex-systems physicist who takes the n-body metaphor seriously: coupling terms, delays, capacity limits, stability conditions, where the metaphor fails. Offer a minimal formal model in equations whose symbols are observable. Write research/brainstorm/systems.md, 900 words max. Include: (a) improvements to the research question and framing, (b) mechanisms and feedback loops the author missed, (c) at least five testable propositions with the data that would falsify them, (d) the three findings from the evidence that would most surprise an informed reader."
+ },
+ {
+  "name": "brain-lived",
+  "agent": "paper-brainstormer",
+  "prompt": "Read research/protocol.md, every memo research/evidence/*.md and research/social/analysis.md. Your persona: a panel of an exhausted teacher in Ankara, a shift-working parent in Seoul, a 15-year-old in Manchester and a head teacher in Zurich, each reacting to the evidence and saying what it misses about their life. Write research/brainstorm/lived-experience.md, 900 words max. Include: (a) improvements to the research question and framing, (b) mechanisms and feedback loops the author missed, (c) at least five testable propositions with the data that would falsify them, (d) the three findings from the evidence that would most surprise an informed reader."
+ },
+ {
+  "name": "brain-economics",
+  "agent": "paper-brainstormer",
+  "prompt": "Read research/protocol.md, every memo research/evidence/*.md and research/social/analysis.md. Your persona: an economist of incentives and information: principal-agent chains, inspection games between a student and a teacher who can check only part of the work, signalling after generative AI, externalities pushed onto households. Give the equilibrium of the inspection game. Write research/brainstorm/incentives.md, 900 words max. Include: (a) improvements to the research question and framing, (b) mechanisms and feedback loops the author missed, (c) at least five testable propositions with the data that would falsify them, (d) the three findings from the evidence that would most surprise an informed reader."
+ },
+ {
+  "name": "brain-skeptic",
+  "agent": "paper-skeptic",
+  "prompt": "Read research/protocol.md, every memo research/evidence/*.md and research/social/analysis.md, and query the claims. Write research/brainstorm/skeptic.md (1100 words max): for each proposition T1-X1 the strongest objection and a survivable rewording; three rival explanations of the whole pattern; the countries that break it."
+ },
+ {
+  "name": "review-method",
+  "agent": "paper-methodologist",
+  "prompt": "Audit the quantitative parts: read research/protocol.md, .claude/scripts/social.py, research/social/analysis.md, research/social/analysis.json, research/social/collection-log.csv (sample it, do not read it all) and research/model.json. Write research/reviews/methods.md (800 words max): what may and may not be claimed from the social corpus, which codes are too unreliable to report individually, the biases to disclose, errors in the marking-time model, and a methods paragraph that is exactly true to what the code did."
+ }
+]

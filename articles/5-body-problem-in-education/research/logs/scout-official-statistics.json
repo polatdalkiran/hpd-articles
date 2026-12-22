@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 136690,
+ "stop_reason": "end_turn",
+ "session_id": "cb4b9a2f-39e8-433b-a198-42e923ac4cdc",
+ "total_cost_usd": 0.20784713999999999,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 40671,
+  "cache_read_input_tokens": 143194,
+  "output_tokens": 13062,
+  "output_tokens_details": {
+   "thinking_tokens": 5119
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40671,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 651,
+    "cache_read_input_tokens": 46565,
+    "cache_creation_input_tokens": 699,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 699
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 349915,
+   "outputTokens": 26579,
+   "cacheReadInputTokens": 143194,
+   "cacheCreationInputTokens": 40671,
+   "webSearchRequests": 15,
+   "costUSD": 0.20784713999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 7438,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 40671,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 22,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "**Files written:** `research/sources/official-statistics.json` (17 sources, valid JSON, parsed by `library.py fetch`).\n\n**Counts by status (my assessment):** 0 full-text, 5 abstract-only, 12 metadata-only. The `fetch` command labelled most entries \"full-text\", which contradicts my assessment. I could not read any PDF text: the gov.uk and NIER PDF fetches returned compressed binary. Treat my `status` field as authoritative and the library label as unreliable.\n\n**Gaps:**\n- No DfE England TALIS 2024 report found.\n- No NCES TALIS 2024 U.S. report found.\n- No Udir/NIFU Norway TALIS report found; only the government press release.\n- No KEDI/MOE Korea press release found; only a newspaper report (grade D).\n- No MEXT working-time figure for take-home or grading time verified.\n- No Pew grading-outside-hours figure found.\n- No NCES PISA homework-hours figure found.\n- No Swiss or Hong Kong PISA report found.\n- The EC TALIS working-time figures are not verified.\n\nOECD hosts were excluded as instructed.",
+ "ttft_ms": 1214,
+ "type": "result",
+ "duration_ms": 131379,
+ "uuid": "1aef3caa-4288-4c7b-901d-e20e5d19a3bd",
+ "ttft_stream_ms": 957,
+ "time_to_request_ms": 365,
+ "first_content_frame_ms": 957,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

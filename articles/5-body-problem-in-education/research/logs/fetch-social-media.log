@@ -1,0 +1,19 @@
+abstract-only  mellon-2017-representative 
+full-text      olteanu-2019-social-data 
+abstract-only  bps-2021-ethics-internet-research 
+abstract-only  jmir-2025-llm-thematic-summarization 
+full-text      li-2023-llm-in-the-loop-thematic 
+full-text      frontiers-2020-teacher-emotions-forums 
+abstract-only  sci-rep-2025-after-hours-social-media-burnout 
+abstract-only  emerald-2024-teacherquittok-tiktok-attrition 
+full-text      snes-fsu-2018-pasdevague-survey 
+metadata-only  releve-2021-quebec-teacher-cyberharassment 
+metadata-only  pmc-2025-weibo-double-reduction-effectiveness 
+full-text      pure-au-2026-weibo-chatgpt-education 
+full-text      arxiv-2023-chatgpt-education-worries-social-media 
+full-text      arxiv-2023-accused-students-chatgpt 
+full-text      nasuwt-2025-big-question-survey 
+full-text      nasuwt-2025-wellbeing-at-work-survey 
+full-text      education-support-2025-twix 
+full-text      dfe-2025-working-lives-wave4 
+{'abstract-only': 65, 'metadata-only': 42, 'full-text': 84}

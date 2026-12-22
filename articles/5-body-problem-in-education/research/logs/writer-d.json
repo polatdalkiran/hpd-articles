@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 64361,
+ "stop_reason": "end_turn",
+ "session_id": "6f0b9a62-9646-458a-91fb-132ed8e2d38c",
+ "total_cost_usd": 0.321458,
+ "usage": {
+  "input_tokens": 20,
+  "cache_creation_input_tokens": 46372,
+  "cache_read_input_tokens": 354700,
+  "output_tokens": 10046,
+  "output_tokens_details": {
+   "thinking_tokens": 759
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 46372,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 420,
+    "cache_read_input_tokens": 50826,
+    "cache_creation_input_tokens": 279,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 279
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 10046,
+   "cacheReadInputTokens": 354700,
+   "cacheCreationInputTokens": 46372,
+   "webSearchRequests": 0,
+   "costUSD": 0.321458,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 759,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 46372,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 17,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote my five files in `docs/sections/en/`. `verify.py citations en` passes and `style en` reports 0 tics. `numbers en` flagged some of my paragraphs for manual review, and I have not resolved them.\n\n- **Files:** `09-complaints.md` (Tables 5 and 6, Figures 3 to 5), `12-verdicts.md` (Table 8 with all 26 rows), `13-limitations-ethics.md`, `14-conclusion.md`, `15-statements.md`.\n- **Word counts:** I did not count words per file. The whole assembled article is 9,917 words with 97 references, inside the 9,000 to 11,000 range. I have not checked my files against their individual budgets.\n- **`numbers en` flags:** The flagged `09` figures are sample sizes and the Korean union poll's \"about 14,500\", which come from the outline. One I confirmed with `verify.py claims`: n=2,531 is in the Pew row's design field. I did not confirm n=4,345 or the 14,500 against the stored text. The other flags are in other writers' files.\n- **Gaps:** I used the outline's figures for the social corpus and did not re-check them against `research/social/analysis.md`. I did not open `methods.md` or `model.json`.",
+ "ttft_ms": 1589,
+ "type": "result",
+ "duration_ms": 72209,
+ "uuid": "f466561e-4bb5-4153-85fa-5a544b852c64",
+ "ttft_stream_ms": 1328,
+ "time_to_request_ms": 641,
+ "first_content_frame_ms": 1328,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}

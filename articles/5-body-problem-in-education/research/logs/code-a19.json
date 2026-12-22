@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 80394,
+ "stop_reason": "end_turn",
+ "session_id": "40e23410-01aa-4531-9960-26252aadff68",
+ "total_cost_usd": 0.01743014,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 40498,
+  "cache_read_input_tokens": 31344,
+  "output_tokens": 18033,
+  "output_tokens_details": {
+   "thinking_tokens": 14962
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 40498,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 144,
+    "cache_read_input_tokens": 24976,
+    "cache_creation_input_tokens": 17952,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 17952
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 18033,
+   "cacheReadInputTokens": 31344,
+   "cacheCreationInputTokens": 40498,
+   "webSearchRequests": 0,
+   "costUSD": 0.01743014,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 14962,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 40498,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Files written:\n- research/social/coded/a19.csv: 120 rows (one per input line)\n- research/social/coded/a20.csv: 48 rows (one per input line)\n\nGaps: none in reading. Some codings are judgement calls on short or truncated posts (for example a19 lines 1, 19 and 46), and a few complaints with no matching code are left with empty codes. Batch files were read in full, so no offset/limit was needed.",
+ "ttft_ms": 2349,
+ "type": "result",
+ "duration_ms": 85259,
+ "uuid": "8f50e1a8-6450-4887-a043-061b7be138f4",
+ "ttft_stream_ms": 2224,
+ "time_to_request_ms": 1492,
+ "first_content_frame_ms": 2225,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-01T03:03:53.174Z"
+}
