@@ -428,6 +428,106 @@
         "relation_type": {
           "id": "references"
         }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540242",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540244",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540246",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540248",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540252",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540254",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540256",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540258",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540260",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540262",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
       }
     ],
     "references": [
@@ -886,5 +986,12 @@
       }
     ]
   },
-  "custom_fields": {}
+  "custom_fields": {},
+  "pids": {
+    "doi": {
+      "identifier": "10.5281/zenodo.25540250",
+      "provider": "datacite",
+      "client": "datacite"
+    }
+  }
 }

@@ -3,7 +3,7 @@ title: "Tatizo la Miili Mitano Katika Elimu: Jinsi Mahitaji ya Kazi za Nyumbani 
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540258"
 orcid: "0009-0003-6925-4893"
 affiliation: "Mtafiti Huru"
 contact: "polatdalkiran@gmail.com"

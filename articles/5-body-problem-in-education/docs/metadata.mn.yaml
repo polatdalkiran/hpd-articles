@@ -3,7 +3,7 @@ title: "Сургуулийн боловсролын таван биетт бод
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540260"
 orcid: "0009-0003-6925-4893"
 affiliation: "Бие даасан судлаач"
 contact: "polatdalkiran@gmail.com"

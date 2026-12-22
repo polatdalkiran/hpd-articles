@@ -3,7 +3,7 @@ title: "Le problème à cinq corps de la scolarité : comment les exigences lié
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540248"
 orcid: "0009-0003-6925-4893"
 affiliation: "Chercheur indépendant"
 contact: "polatdalkiran@gmail.com"

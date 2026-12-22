@@ -1,0 +1,278 @@
+{
+  "en": {
+    "record_id": "25540242",
+    "submitted": [
+      {
+        "id": "3414f3d4-35e0-4593-9e3b-6431b8e8b90c",
+        "slug": "ed",
+        "title": "Education Policy Research & Innovation",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/ed/"
+      },
+      {
+        "id": "633aeb7f-3083-4999-9467-9afed8e9b355",
+        "slug": "reformed",
+        "title": "REFORMED Reforming Schools Globally: A Multi-Scalar Analysis of Autonomy and Accountability Policies in the Education Sector",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/reformed/"
+      },
+      {
+        "id": "472d5d69-183b-482a-a0c6-4fe9fe764414",
+        "slug": "o_edu",
+        "title": "Open Education",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/o_edu/"
+      },
+      {
+        "id": "fbc7a1a2-34ce-47a6-8987-47ce6a925c8d",
+        "slug": "opine",
+        "title": "Open Practices in Education (OPINE)",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/opine/"
+      },
+      {
+        "id": "e043235d-53f7-4256-bd4c-30155a4b57a5",
+        "slug": "ode",
+        "title": "Open Development & Education",
+        "review_policy": "open",
+        "url": "https://zenodo.org/communities/ode/"
+      }
+    ],
+    "processed": [
+      {
+        "community_id": "3414f3d4-35e0-4593-9e3b-6431b8e8b90c",
+        "request": {
+          "created": "2026-12-22T19:07:24.204091+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "2f6743f9-591e-4d6e-b8d6-39cbdc67cb46",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-22T19:07:24.240268+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46/comments",
+            "lock": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46/lock",
+            "self": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46",
+            "self_html": "https://zenodo.org/me/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46",
+            "timeline": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/2f6743f9-591e-4d6e-b8d6-39cbdc67cb46/unlock"
+          },
+          "number": "397vd",
+          "receiver": {
+            "community": "3414f3d4-35e0-4593-9e3b-6431b8e8b90c"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students",
+          "topic": {
+            "record": "25540242"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-22T19:07:24.240268+00:00"
+        },
+        "request_id": "2f6743f9-591e-4d6e-b8d6-39cbdc67cb46"
+      },
+      {
+        "community_id": "633aeb7f-3083-4999-9467-9afed8e9b355",
+        "request": {
+          "created": "2026-12-22T19:07:25.025678+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "497dc708-9c57-48e7-a2d5-823f229400a7",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-22T19:07:25.281379+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7/comments",
+            "lock": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7/lock",
+            "self": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7",
+            "self_html": "https://zenodo.org/me/requests/497dc708-9c57-48e7-a2d5-823f229400a7",
+            "timeline": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/497dc708-9c57-48e7-a2d5-823f229400a7/unlock"
+          },
+          "number": "397ve",
+          "receiver": {
+            "community": "633aeb7f-3083-4999-9467-9afed8e9b355"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students",
+          "topic": {
+            "record": "25540242"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-22T19:07:25.281379+00:00"
+        },
+        "request_id": "497dc708-9c57-48e7-a2d5-823f229400a7"
+      },
+      {
+        "community_id": "472d5d69-183b-482a-a0c6-4fe9fe764414",
+        "request": {
+          "created": "2026-12-22T19:07:25.983572+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "74dcfaf2-60a5-411d-8399-88b82e7ff099",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-22T19:07:26.012324+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099/comments",
+            "lock": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099/lock",
+            "self": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099",
+            "self_html": "https://zenodo.org/me/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099",
+            "timeline": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/74dcfaf2-60a5-411d-8399-88b82e7ff099/unlock"
+          },
+          "number": "397vf",
+          "receiver": {
+            "community": "472d5d69-183b-482a-a0c6-4fe9fe764414"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students",
+          "topic": {
+            "record": "25540242"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-22T19:07:26.012324+00:00"
+        },
+        "request_id": "74dcfaf2-60a5-411d-8399-88b82e7ff099"
+      },
+      {
+        "community_id": "fbc7a1a2-34ce-47a6-8987-47ce6a925c8d",
+        "request": {
+          "created": "2026-12-22T19:07:26.647985+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-22T19:07:26.676699+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d/comments",
+            "lock": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d/lock",
+            "self": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d",
+            "self_html": "https://zenodo.org/me/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d",
+            "timeline": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d/unlock"
+          },
+          "number": "397vg",
+          "receiver": {
+            "community": "fbc7a1a2-34ce-47a6-8987-47ce6a925c8d"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students",
+          "topic": {
+            "record": "25540242"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-22T19:07:26.676699+00:00"
+        },
+        "request_id": "0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d"
+      },
+      {
+        "community_id": "e043235d-53f7-4256-bd4c-30155a4b57a5",
+        "request": {
+          "created": "2026-12-22T19:07:27.781334+00:00",
+          "created_by": {
+            "user": "2033796"
+          },
+          "expires_at": null,
+          "files": {
+            "enabled": true
+          },
+          "id": "36633420-8895-472c-9ea0-9ed937b3429e",
+          "is_closed": false,
+          "is_expired": false,
+          "is_locked": false,
+          "is_open": true,
+          "last_activity_at": "2026-12-22T19:07:27.821225+00:00",
+          "last_reply": null,
+          "links": {
+            "actions": {
+              "cancel": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e/actions/cancel"
+            },
+            "comments": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e/comments",
+            "lock": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e/lock",
+            "self": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e",
+            "self_html": "https://zenodo.org/me/requests/36633420-8895-472c-9ea0-9ed937b3429e",
+            "timeline": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e/timeline",
+            "timeline_focused": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e/timeline_focused",
+            "unlock": "https://zenodo.org/api/requests/36633420-8895-472c-9ea0-9ed937b3429e/unlock"
+          },
+          "number": "397vh",
+          "receiver": {
+            "community": "e043235d-53f7-4256-bd4c-30155a4b57a5"
+          },
+          "revision_id": 3,
+          "status": "submitted",
+          "title": "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students",
+          "topic": {
+            "record": "25540242"
+          },
+          "type": "community-inclusion",
+          "updated": "2026-12-22T19:07:27.821225+00:00"
+        },
+        "request_id": "36633420-8895-472c-9ea0-9ed937b3429e"
+      }
+    ],
+    "commented_requests": [
+      "2f6743f9-591e-4d6e-b8d6-39cbdc67cb46",
+      "497dc708-9c57-48e7-a2d5-823f229400a7",
+      "74dcfaf2-60a5-411d-8399-88b82e7ff099",
+      "0f5fa5a8-ff6f-40cf-a0df-fe6d8b406e7d",
+      "36633420-8895-472c-9ea0-9ed937b3429e"
+    ],
+    "skipped": [],
+    "errors": []
+  }
+}

@@ -3,7 +3,7 @@ title: "The Five-Body Problem of Schooling: How Homework and Assessment Demands 
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540242"
 orcid: "0009-0003-6925-4893"
 affiliation: "Independent Researcher"
 contact: "polatdalkiran@gmail.com"

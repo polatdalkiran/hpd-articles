@@ -376,7 +376,7 @@
         }
       }
     ],
-    "description": "<p><strong>Derivative Deliverable (feynman-tutor):</strong> 学生学习工作表与第一性原理指南 derived from the source scholarly article <em>学校教育的五体问题：作业与评估要求如何在国家教育主管部门、学校、教师、家长与学生之间传导</em>.</p>\n<p><strong>Primary Source Article &amp; Zenodo Record:</strong> PENDING: Zenodo DOI URL | Repository: https://github.com/polatdalkiran/hpd-articles/</p>\n<p><strong>AI Assistance Disclosure:</strong> Prepared under explicit authorial direction using the repo-wide <code>feynman-tutor</code> specialist workflow; all claims, metrics, and citations remain grounded strictly in the English source article.</p>\n<p><strong>摘要:</strong><br>布置作业或测试只需几分钟，而认真核查每一份答案却要花费数小时。在作者提出的“五体问题”框架中，这种不对称的核查成本在五个相互关联的群体间流动：负责国家教育的机构（教育部、联邦或州级教育部门及国家教育主管部门）、学校、教师、家长和学生。作者的 26 条命题均不被宣称为普遍经历或已被确立的真理；每一条都是仅源于作者本人生命历程观察的推断，最初扎根于土耳其的教育情境，旨在检验跨国共鸣与差异，并激发结合本地文化与区域特征的后续研究。这项仅作诊断的研究不推荐任何政策、教学或软件对策，而是结合结构化快速范围综述（275 份文献，320 条经引文核验的证据记录）、刻画检查时间上限与课堂策略行为的形式化模型、国家教育指标，以及涵盖八种语言的 18,695 条公开帖文样本（编码 2,328 条；含 723 条投诉；双模型盲编码 419 条），对这 26 条命题逐一检验。已发表研究部分支持成对主体间的需求转嫁，包括教师批改工时（OECD TALIS 2024 均值为每周 4.6 小时，而作者情景算术中为每周 13.9 小时）、批改压力、学生偏好即时回报而非延迟成绩、生成式人工智能走捷径、家庭作业冲突以及学校考试压力。至于五个群体是否锁合成失控的整体恶性循环，目前仍未经实证检验，因为研究很少同时测量五类主体之间的交互作用。阅读指南：读者无需按顺序通读篇幅较长的论证与公式，建议先阅读第 14 节（结论与未来研究议程），快速掌握核心诊断与针对未检验命题提出的研究领域、指标、问题、子命题及调查系统，再按需查阅第 2–13 节。</p>\n<hr><p><strong>作者声明与出版说明</strong></p><p><strong>贡献者:</strong><br>H.P. Dalkıran — 唯一作者（概念架构、五体问题框架、26 条命题、研究协议、理论综合及全部学术责任） · 人工智能研究助手（Antigravity / Claude；非作者计算工具）——在人类作者持续监督下协助完成多数据库文献检索、文档索引、逐字引文核验脚本、模型编码社交语料分类、可复现图表脚本编写、通俗语言审校及编辑起草支持<br><br><strong>许可协议:</strong><br>知识共享署名 4.0 国际许可协议（CC BY 4.0）——在恰当署名作者及原作的前提下，可自由以任何媒介或格式复制、分发与改编用于任何用途（https://creativecommons.org/licenses/by/4.0/）。<br><br><strong>隐私政策:</strong><br>开放获取学术预印本。本研究未收集个人或受试者隐私数据；分析所用的公开社交媒体帖文均已去除个人身份信息、按账号限制抓取上限，且不予再分发。<br><br><strong>人工智能声明:</strong><br>开放获取预印本，尚未经过正式同行评议。本文在人类持续监督下借助非作者人工智能工具提供透明的技术、分析与编辑协助完成。所有原创概念、形式化定义、理论框架与分析结论均仅源自作者本人。由于人工智能工具可能引入细微错误或遗漏，全部论断、引用与实证数据的责任均完全由作者承担。<br><br><strong>贡献邀请:</strong><br>学术批评与复现公开征集：欢迎教育政策与复杂系统领域的研究者、独立学者、方法学家及一线实践者通过 GitHub 仓库（https://github.com/polatdalkiran/hpd-articles/）或联系 polatdalkiran@gmail.com 审查证据链、挑战理论主张或开展独立实证复现。<br><br><strong>资助信息:</strong><br>独立自筹经费研究；本研究的设计、执行与传播未接受任何外部资助、机构赞助或商业资金。<br><br><strong>利益冲突:</strong><br>作者（H.P. Dalkıran）正在开发面向学生元认知与作业流程的教育软件 UnTrap。在这项考察作业检查与评估负荷的研究中，该软件构成实质性利益冲突并在此明确披露。本文坚持严格的仅作诊断（diagnosis-only）研究设计，不推荐任何软件、教学或政策对策，从而降低倡导性偏倚。<br><br><strong>数据存储库:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education)。公开研究产物——包括文献清单（research/sources/）、逐字引文核验记录（research/evidence/）、研究协议（research/5-body-problem-in-education/protocol.md）、对抗性评审与综合记录（research/reviews/、research/brainstorm/）、可复现矢量图（docs/figures/*.svg）及配套文档（docs/）——均归档于公开仓库。受第三方版权保护的全文文献（resources/library/）与原始社交媒体帖文不予再分发。<br><br><strong>作者审校状态:</strong><br>《学校教育的五体问题：作业与评估要求如何在国家教育主管部门、学校、教师、家长与学生之间传导》（5-body-problem-in-education，2.3.0-preprint）——本预印本已完成逐字引文核验、数学模型审计、对抗性质疑、内部同行评议，并经深度推理人工审查式接管（human-reviewer），以确保行文通俗易懂、增设引言前术语表、落实一手文献直接引用及防幻觉保障。所有原创概念界定、五体分析框架、26 条命题与分析结论均仅归属作者本人，作者对每一处引文、引语与实证数据承担最终核验责任。</p>",
+    "description": "<p><strong>Derivative Deliverable (feynman-tutor):</strong> 学生学习工作表与第一性原理指南 derived from the source scholarly article <em>学校教育的五体问题：作业与评估要求如何在国家教育主管部门、学校、教师、家长与学生之间传导</em>.</p>\n<p><strong>Primary Source Article &amp; Zenodo Record:</strong> https://doi.org/10.5281/zenodo.25540242 | Repository: https://github.com/polatdalkiran/hpd-articles/</p>\n<p><strong>AI Assistance Disclosure:</strong> Prepared under explicit authorial direction using the repo-wide <code>feynman-tutor</code> specialist workflow; all claims, metrics, and citations remain grounded strictly in the English source article.</p>\n<p><strong>摘要:</strong><br>布置作业或测试只需几分钟，而认真核查每一份答案却要花费数小时。在作者提出的“五体问题”框架中，这种不对称的核查成本在五个相互关联的群体间流动：负责国家教育的机构（教育部、联邦或州级教育部门及国家教育主管部门）、学校、教师、家长和学生。作者的 26 条命题均不被宣称为普遍经历或已被确立的真理；每一条都是仅源于作者本人生命历程观察的推断，最初扎根于土耳其的教育情境，旨在检验跨国共鸣与差异，并激发结合本地文化与区域特征的后续研究。这项仅作诊断的研究不推荐任何政策、教学或软件对策，而是结合结构化快速范围综述（275 份文献，320 条经引文核验的证据记录）、刻画检查时间上限与课堂策略行为的形式化模型、国家教育指标，以及涵盖八种语言的 18,695 条公开帖文样本（编码 2,328 条；含 723 条投诉；双模型盲编码 419 条），对这 26 条命题逐一检验。已发表研究部分支持成对主体间的需求转嫁，包括教师批改工时（OECD TALIS 2024 均值为每周 4.6 小时，而作者情景算术中为每周 13.9 小时）、批改压力、学生偏好即时回报而非延迟成绩、生成式人工智能走捷径、家庭作业冲突以及学校考试压力。至于五个群体是否锁合成失控的整体恶性循环，目前仍未经实证检验，因为研究很少同时测量五类主体之间的交互作用。阅读指南：读者无需按顺序通读篇幅较长的论证与公式，建议先阅读第 14 节（结论与未来研究议程），快速掌握核心诊断与针对未检验命题提出的研究领域、指标、问题、子命题及调查系统，再按需查阅第 2–13 节。</p>\n<hr><p><strong>作者声明与出版说明</strong></p><p><strong>贡献者:</strong><br>H.P. Dalkıran — 唯一作者（概念架构、五体问题框架、26 条命题、研究协议、理论综合及全部学术责任） · 人工智能研究助手（Antigravity / Claude；非作者计算工具）——在人类作者持续监督下协助完成多数据库文献检索、文档索引、逐字引文核验脚本、模型编码社交语料分类、可复现图表脚本编写、通俗语言审校及编辑起草支持<br><br><strong>许可协议:</strong><br>知识共享署名 4.0 国际许可协议（CC BY 4.0）——在恰当署名作者及原作的前提下，可自由以任何媒介或格式复制、分发与改编用于任何用途（https://creativecommons.org/licenses/by/4.0/）。<br><br><strong>隐私政策:</strong><br>开放获取学术预印本。本研究未收集个人或受试者隐私数据；分析所用的公开社交媒体帖文均已去除个人身份信息、按账号限制抓取上限，且不予再分发。<br><br><strong>人工智能声明:</strong><br>开放获取预印本，尚未经过正式同行评议。本文在人类持续监督下借助非作者人工智能工具提供透明的技术、分析与编辑协助完成。所有原创概念、形式化定义、理论框架与分析结论均仅源自作者本人。由于人工智能工具可能引入细微错误或遗漏，全部论断、引用与实证数据的责任均完全由作者承担。<br><br><strong>贡献邀请:</strong><br>学术批评与复现公开征集：欢迎教育政策与复杂系统领域的研究者、独立学者、方法学家及一线实践者通过 GitHub 仓库（https://github.com/polatdalkiran/hpd-articles/）或联系 polatdalkiran@gmail.com 审查证据链、挑战理论主张或开展独立实证复现。<br><br><strong>资助信息:</strong><br>独立自筹经费研究；本研究的设计、执行与传播未接受任何外部资助、机构赞助或商业资金。<br><br><strong>利益冲突:</strong><br>作者（H.P. Dalkıran）正在开发面向学生元认知与作业流程的教育软件 UnTrap。在这项考察作业检查与评估负荷的研究中，该软件构成实质性利益冲突并在此明确披露。本文坚持严格的仅作诊断（diagnosis-only）研究设计，不推荐任何软件、教学或政策对策，从而降低倡导性偏倚。<br><br><strong>数据存储库:</strong><br>https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education)。公开研究产物——包括文献清单（research/sources/）、逐字引文核验记录（research/evidence/）、研究协议（research/5-body-problem-in-education/protocol.md）、对抗性评审与综合记录（research/reviews/、research/brainstorm/）、可复现矢量图（docs/figures/*.svg）及配套文档（docs/）——均归档于公开仓库。受第三方版权保护的全文文献（resources/library/）与原始社交媒体帖文不予再分发。<br><br><strong>作者审校状态:</strong><br>《学校教育的五体问题：作业与评估要求如何在国家教育主管部门、学校、教师、家长与学生之间传导》（5-body-problem-in-education，2.3.0-preprint）——本预印本已完成逐字引文核验、数学模型审计、对抗性质疑、内部同行评议，并经深度推理人工审查式接管（human-reviewer），以确保行文通俗易懂、增设引言前术语表、落实一手文献直接引用及防幻觉保障。所有原创概念界定、五体分析框架、26 条命题与分析结论均仅归属作者本人，作者对每一处引文、引语与实证数据承担最终核验责任。</p>",
     "rights": [
       {
         "id": "cc-by-4.0"
@@ -433,6 +433,66 @@
         "scheme": "url",
         "relation_type": {
           "id": "references"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540242",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isderivedfrom"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540250",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isderivedfrom"
+        },
+        "resource_type": {
+          "id": "publication-preprint"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540481",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "lesson"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540469",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "lesson"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540489",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "lesson"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.25540475",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "isvariantformof"
+        },
+        "resource_type": {
+          "id": "lesson"
         }
       }
     ],

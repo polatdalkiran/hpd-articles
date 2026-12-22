@@ -3,7 +3,7 @@ title: "El problema de los cinco cuerpos en la escolarización: cómo viajan las
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540252"
 orcid: "0009-0003-6925-4893"
 affiliation: "Investigador independiente"
 contact: "polatdalkiran@gmail.com"

@@ -268,31 +268,22 @@ Bu depo; sunulan fikirleri eleştirmek, sınamak, geliştirmek veya yeni bakış
         <sub>
           <a href="articles/5-body-problem-in-education/article.tr.md"><img src="https://img.shields.io/badge/MD-TR-0F766E?style=flat-square" alt="TR Markdown"/></a>
           <a href="articles/5-body-problem-in-education/docs/pdf/article.tr.pdf"><img src="https://img.shields.io/badge/PDF-TR-0F766E?style=flat-square" alt="TR PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540244"><img src="https://img.shields.io/badge/Zenodo-TR-0F766E?style=flat-square" alt="TR Zenodo"/></a>
           <a href="articles/5-body-problem-in-education/article.en.md"><img src="https://img.shields.io/badge/MD-EN-1E3A8A?style=flat-square" alt="EN Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.en.pdf"><img src="https://img.shields.io/badge/PDF-EN-1E3A8A?style=flat-square" alt="EN PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.de.md"><img src="https://img.shields.io/badge/MD-DE-334155?style=flat-square" alt="DE Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.de.pdf"><img src="https://img.shields.io/badge/PDF-DE-334155?style=flat-square" alt="DE PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.fr.md"><img src="https://img.shields.io/badge/MD-FR-1D4ED8?style=flat-square" alt="FR Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.fr.pdf"><img src="https://img.shields.io/badge/PDF-FR-1D4ED8?style=flat-square" alt="FR PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.zh.md"><img src="https://img.shields.io/badge/MD-ZH-B91C1C?style=flat-square" alt="ZH Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.zh.pdf"><img src="https://img.shields.io/badge/PDF-ZH-B91C1C?style=flat-square" alt="ZH PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.es.md"><img src="https://img.shields.io/badge/MD-ES-D97706?style=flat-square" alt="ES Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.es.pdf"><img src="https://img.shields.io/badge/PDF-ES-D97706?style=flat-square" alt="ES PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.ru.md"><img src="https://img.shields.io/badge/MD-RU-4338CA?style=flat-square" alt="RU Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.ru.pdf"><img src="https://img.shields.io/badge/PDF-RU-4338CA?style=flat-square" alt="RU PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.ko.md"><img src="https://img.shields.io/badge/MD-KO-0369A1?style=flat-square" alt="KO Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.ko.pdf"><img src="https://img.shields.io/badge/PDF-KO-0369A1?style=flat-square" alt="KO PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.sw.md"><img src="https://img.shields.io/badge/MD-SW-15803D?style=flat-square" alt="SW Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.sw.pdf"><img src="https://img.shields.io/badge/PDF-SW-15803D?style=flat-square" alt="SW PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.mn.md"><img src="https://img.shields.io/badge/MD-MN-7E22CE?style=flat-square" alt="MN Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.mn.pdf"><img src="https://img.shields.io/badge/PDF-MN-7E22CE?style=flat-square" alt="MN PDF"/></a>
-          <a href="articles/5-body-problem-in-education/article.ja.md"><img src="https://img.shields.io/badge/MD-JA-BE123C?style=flat-square" alt="JA Markdown"/></a>
-          <a href="articles/5-body-problem-in-education/docs/pdf/article.ja.pdf"><img src="https://img.shields.io/badge/PDF-JA-BE123C?style=flat-square" alt="JA PDF"/></a>
-          <a href="#pending-zenodo-pdf"><img src="https://img.shields.io/badge/PDF-Zenodo_(PENDING)-64748B?style=flat-square" alt="Zenodo PDF"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540242"><img src="https://img.shields.io/badge/Zenodo-EN-024DAD?style=flat-square" alt="EN Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540246"><img src="https://img.shields.io/badge/Zenodo-DE-334155?style=flat-square" alt="DE Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540248"><img src="https://img.shields.io/badge/Zenodo-FR-1D4ED8?style=flat-square" alt="FR Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540250"><img src="https://img.shields.io/badge/Zenodo-ZH-B91C1C?style=flat-square" alt="ZH Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540252"><img src="https://img.shields.io/badge/Zenodo-ES-D97706?style=flat-square" alt="ES Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540254"><img src="https://img.shields.io/badge/Zenodo-RU-4338CA?style=flat-square" alt="RU Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540256"><img src="https://img.shields.io/badge/Zenodo-KO-0369A1?style=flat-square" alt="KO Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540258"><img src="https://img.shields.io/badge/Zenodo-SW-15803D?style=flat-square" alt="SW Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540260"><img src="https://img.shields.io/badge/Zenodo-MN-7E22CE?style=flat-square" alt="MN Zenodo"/></a>
+          <a href="https://doi.org/10.5281/zenodo.25540262"><img src="https://img.shields.io/badge/Zenodo-JA-BE123C?style=flat-square" alt="JA Zenodo"/></a>
           <a href="#pending-arxiv-pdf"><img src="https://img.shields.io/badge/PDF-arXiv_(PENDING)-64748B?style=flat-square" alt="arXiv PDF"/></a>
         </sub>
       </td>
-      <td align="left"><code>PENDING: DOI</code></td>
+      <td align="left"><a href="https://doi.org/10.5281/zenodo.25540244"><code>10.5281/zenodo.25540244</code></a></td>
       <td align="center"><code>2.3.0-onbaski</code></td>
       <td align="center">15.12.2026</td>
       <td align="center">22.12.2026</td>

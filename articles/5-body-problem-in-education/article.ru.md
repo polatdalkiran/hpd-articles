@@ -3,7 +3,7 @@ title: "Проблема пяти тел в школьном образован�
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540254"
 orcid: "0009-0003-6925-4893"
 affiliation: "Независимый исследователь"
 contact: "polatdalkiran@gmail.com"

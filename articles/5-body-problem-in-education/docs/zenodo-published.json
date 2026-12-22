@@ -1,0 +1,90 @@
+{
+  "en": {
+    "record_id": "25540242",
+    "doi": "10.5281/zenodo.25540242",
+    "concept_doi": "10.5281/zenodo.25540241",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540242",
+    "published_at": "2026-12-22T18:56:13.809953+00:00"
+  },
+  "tr": {
+    "record_id": "25540244",
+    "doi": "10.5281/zenodo.25540244",
+    "concept_doi": "10.5281/zenodo.25540243",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540244",
+    "published_at": "2026-12-22T18:56:23.520514+00:00"
+  },
+  "de": {
+    "record_id": "25540246",
+    "doi": "10.5281/zenodo.25540246",
+    "concept_doi": "10.5281/zenodo.25540245",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540246",
+    "published_at": "2026-12-22T18:58:16.690806+00:00"
+  },
+  "fr": {
+    "record_id": "25540248",
+    "doi": "10.5281/zenodo.25540248",
+    "concept_doi": "10.5281/zenodo.25540247",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540248",
+    "published_at": "2026-12-22T18:58:26.559399+00:00"
+  },
+  "zh": {
+    "record_id": "25540250",
+    "doi": "10.5281/zenodo.25540250",
+    "concept_doi": "10.5281/zenodo.25540249",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540250",
+    "published_at": "2026-12-22T18:58:41.979981+00:00"
+  },
+  "es": {
+    "record_id": "25540252",
+    "doi": "10.5281/zenodo.25540252",
+    "concept_doi": "10.5281/zenodo.25540251",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540252",
+    "published_at": "2026-12-22T18:58:59.768609+00:00"
+  },
+  "ru": {
+    "record_id": "25540254",
+    "doi": "10.5281/zenodo.25540254",
+    "concept_doi": "10.5281/zenodo.25540253",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540254",
+    "published_at": "2026-12-22T18:59:15.932782+00:00"
+  },
+  "ko": {
+    "record_id": "25540256",
+    "doi": "10.5281/zenodo.25540256",
+    "concept_doi": "10.5281/zenodo.25540255",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540256",
+    "published_at": "2026-12-22T18:59:30.572779+00:00"
+  },
+  "sw": {
+    "record_id": "25540258",
+    "doi": "10.5281/zenodo.25540258",
+    "concept_doi": "10.5281/zenodo.25540257",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540258",
+    "published_at": "2026-12-22T18:59:46.205964+00:00"
+  },
+  "mn": {
+    "record_id": "25540260",
+    "doi": "10.5281/zenodo.25540260",
+    "concept_doi": "10.5281/zenodo.25540259",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540260",
+    "published_at": "2026-12-22T19:00:06.128970+00:00"
+  },
+  "ja": {
+    "record_id": "25540262",
+    "doi": "10.5281/zenodo.25540262",
+    "concept_doi": "10.5281/zenodo.25540261",
+    "published": true,
+    "url": "https://doi.org/10.5281/zenodo.25540262",
+    "published_at": "2026-12-22T19:00:34.356774+00:00"
+  }
+}

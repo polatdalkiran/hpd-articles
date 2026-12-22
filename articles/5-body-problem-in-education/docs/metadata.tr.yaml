@@ -3,7 +3,7 @@ title: "Eğitim Endüstrisinde Beş Cisim Problemi: Ödev ve Ölçme-Değerlendi
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-onbaski"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540244"
 orcid: "0009-0003-6925-4893"
 affiliation: "Bağımsız Araştırmacı"
 contact: "polatdalkiran@gmail.com"

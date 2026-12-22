@@ -1,0 +1,229 @@
+{
+  "article": "5-body-problem-in-education",
+  "open_only": true,
+  "queries": [
+    "education policy",
+    "educational research",
+    "open education",
+    "pedagogy"
+  ],
+  "unique_count": 24,
+  "communities": [
+    {
+      "id": "3414f3d4-35e0-4593-9e3b-6431b8e8b90c",
+      "slug": "ed",
+      "title": "Education Policy Research & Innovation",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ed/",
+      "matched_query": "education policy"
+    },
+    {
+      "id": "429acfdb-2cf6-4377-beca-b2249207fd4c",
+      "slug": "ingame",
+      "title": "INGAME - Gaming for Social Inclusion and Civic Participation – A holistic approach for a cultural shift in education and policy ",
+      "description": "Community sharing the resources of INGAME project funding by the European Union (Ref. 612166-ES-EPPKA3-IPI-SOC-IN).\n\nWebsite: https://ingame.erasmus.site",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ingame/",
+      "matched_query": "education policy"
+    },
+    {
+      "id": "633aeb7f-3083-4999-9467-9afed8e9b355",
+      "slug": "reformed",
+      "title": "REFORMED Reforming Schools Globally: A Multi-Scalar Analysis of Autonomy and Accountability Policies in the Education Sector",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/reformed/",
+      "matched_query": "education policy"
+    },
+    {
+      "id": "b6b29674-12f0-41fe-b01b-9baa197088e9",
+      "slug": "ieee-cis",
+      "title": "IEEE CIS Education Portal",
+      "description": "Repository associated to the IEEE CIS Education Portal.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ieee-cis/",
+      "matched_query": "education policy"
+    },
+    {
+      "id": "2ed17a44-f82d-4985-bc38-9079ac5cc692",
+      "slug": "ohsu-prep",
+      "title": "OHSU Postbaccalaureate Research Education Program",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ohsu-prep/",
+      "matched_query": "education policy"
+    },
+    {
+      "id": "1ba44853-a991-411b-a003-fc4b0cd96282",
+      "slug": "pointers",
+      "title": "Pointers: Open Datasets for (Data Science) Education",
+      "description": "A collection of open data curated for use in (data science) education.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/pointers/",
+      "matched_query": "education policy"
+    },
+    {
+      "id": "59bdbe4f-3c53-437a-b296-c7cb3c4da0ee",
+      "slug": "research-edu",
+      "title": "Academy of Educational Research",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/research-edu/",
+      "matched_query": "educational research"
+    },
+    {
+      "id": "0a09c519-0f7c-4135-84a3-75108d6e202d",
+      "slug": "researchedu_org",
+      "title": "RESEARCH AND EDUCATION",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/researchedu_org/",
+      "matched_query": "educational research"
+    },
+    {
+      "id": "19d172fe-5027-457c-af5d-f3439d9a57fa",
+      "slug": "irasdjer",
+      "title": "iRASD Journal of Educational Research",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/irasdjer/",
+      "matched_query": "educational research"
+    },
+    {
+      "id": "0fa6aa31-a930-41b9-97dd-caa2d2c5b65f",
+      "slug": "erus_uz",
+      "title": "Educational Research in Universal Sciences",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/erus_uz/",
+      "matched_query": "educational research"
+    },
+    {
+      "id": "cbbf9206-136e-44d5-985a-61cea9c65449",
+      "slug": "niraj_publishing",
+      "title": "Buddhist Center of Educational Research",
+      "description": "This community publishes peer-reviewed papers on issues related to Thai education or Buddhist educational research in Thailand under the supervision of Niraj_Publishing.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/niraj_publishing/",
+      "matched_query": "educational research"
+    },
+    {
+      "id": "b4a03f17-7f50-4f47-b782-66beb4ccdd43",
+      "slug": "ujer",
+      "title": "Universal Journal of Educational Research",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ujer/",
+      "matched_query": "educational research"
+    },
+    {
+      "id": "8a5fc0bd-bbfa-4472-9849-26c4ea04afac",
+      "slug": "opengame",
+      "title": "OPENGAME - Promoting Open Education through Gamification",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/opengame/",
+      "matched_query": "open education"
+    },
+    {
+      "id": "472d5d69-183b-482a-a0c6-4fe9fe764414",
+      "slug": "o_edu",
+      "title": "Open Education",
+      "description": "éducation libre",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/o_edu/",
+      "matched_query": "open education"
+    },
+    {
+      "id": "fbc7a1a2-34ce-47a6-8987-47ce6a925c8d",
+      "slug": "opine",
+      "title": "Open Practices in Education (OPINE)",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/opine/",
+      "matched_query": "open education"
+    },
+    {
+      "id": "cd16e162-de7a-48e5-8612-79bbd9aef3cd",
+      "slug": "ose",
+      "title": "Open Science Education",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ose/",
+      "matched_query": "open education"
+    },
+    {
+      "id": "0cceeb6d-2279-4062-9f01-753a19e2dc0a",
+      "slug": "scuolaopen",
+      "title": "Open Education Italia",
+      "description": "La community del network Open Education Italia",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/scuolaopen/",
+      "matched_query": "open education"
+    },
+    {
+      "id": "e043235d-53f7-4256-bd4c-30155a4b57a5",
+      "slug": "ode",
+      "title": "Open Development & Education",
+      "description": "This community hosts outputs produced by Open Development & Education. https://opendeved.net.",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/ode/",
+      "matched_query": "open education"
+    },
+    {
+      "id": "a9d8d8fe-394b-4dd5-81dc-169804c9f89f",
+      "slug": "sipi-ecuador",
+      "title": "Sociedad de Investigación Pedagógica Innovar",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/sipi-ecuador/",
+      "matched_query": "pedagogy"
+    },
+    {
+      "id": "6af1780d-5de7-4a70-86ef-350d1130b44f",
+      "slug": "cespe",
+      "title": "Centro Latinoamericano de Estudios en Epistemología Pedagógica",
+      "description": "Organización sin ánimo de lucro que funciona como Red Académica Internacional",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/cespe/",
+      "matched_query": "pedagogy"
+    },
+    {
+      "id": "b0cb3e07-2c6a-41f4-8e1e-e98a46443468",
+      "slug": "eesppch",
+      "title": "Escuela de Educación Superior Pedagógica Pública de Chimbote",
+      "description": "Repositorio de la Escuela de Educación Superior Pedagógica Pública de Chimbote Perú",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/eesppch/",
+      "matched_query": "pedagogy"
+    },
+    {
+      "id": "ebe5aea1-7bee-4706-9067-499efbc40212",
+      "slug": "socialpedagogy",
+      "title": "Social Pedagogy | Κοινωνική Παιδαγωγική",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/socialpedagogy/",
+      "matched_query": "pedagogy"
+    },
+    {
+      "id": "82c98846-c049-4b86-b8f8-fcddc0b455d7",
+      "slug": "digitalwriting",
+      "title": "Digital Writing Pedagogy & Research",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/digitalwriting/",
+      "matched_query": "pedagogy"
+    },
+    {
+      "id": "364ec7bc-5fac-4b72-9f50-33039aedc5b0",
+      "slug": "criticalpedagogy",
+      "title": "Critical Pedagogy | Κριτική Παιδαγωγική",
+      "description": "",
+      "review_policy": "open",
+      "url": "https://zenodo.org/communities/criticalpedagogy/",
+      "matched_query": "pedagogy"
+    }
+  ]
+}

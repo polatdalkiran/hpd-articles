@@ -3,7 +3,7 @@ title: "学校教育的五体问题：作业与评估要求如何在国家教育
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540250"
 orcid: "0009-0003-6925-4893"
 affiliation: "独立研究者（Independent Researcher）"
 contact: "polatdalkiran@gmail.com"

@@ -7,7 +7,7 @@ orcid: "0009-0003-6925-4893"
 contact: "polatdalkiran@gmail.com"
 version: "2.3.0-preprint"
 date: "22.12.2026"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540242"
 repository: "https://github.com/polatdalkiran/hpd-articles/"
 default_form_order:
   - "description_or_abstract"
@@ -35,6 +35,33 @@ funding: "Independent self-funded research; no external grants, institutional sp
 competing_interests: "The author (H.P. Dalkıran) is developing UnTrap, an educational software application focused on pupils' metacognition and homework workflows, declared here as a material competing interest in a study examining homework checking and assessment load; the strict diagnosis-only research design (with no software, pedagogical, or policy prescriptions recommended) mitigates advocacy bias."
 data_repository: "https://github.com/polatdalkiran/hpd-articles/ (articles/5-body-problem-in-education). Open research artifacts—including source manifests (research/sources/), quote-verified evidence logs (research/evidence/), study protocol (research/5-body-problem-in-education/protocol.md), adversarial review and synthesis records (research/reviews/, research/brainstorm/), reproducible vector figures (docs/figures/*.svg), and companion documentation (docs/)—are archived in the public repository. Third-party copyrighted full-text documents (resources/library/) and raw social-media posts are excluded from redistribution."
 author_verification: "The Five-Body Problem of Schooling: How Homework and Assessment Demands Travel between National Education Authorities, Schools, Teachers, Parents, and Students (5-body-problem-in-education, 2.3.0-preprint) — Preprint finalized through verbatim quote-checked evidence logs, mathematical model audits, adversarial skepticism, internal peer review, and a deep-reasoning human-reviewer takeover for plain public-accessible language, pre-introduction glossary, direct primary-source citations, and anti-hallucination safeguards. All original conceptual definitions, the five-body framing, the 26 propositions, and analytical conclusions belong solely to the author, who retains final verification responsibility for every citation, quotation, and empirical figure."
+companion_dois:
+  primary:
+    en: "10.5281/zenodo.25540242"
+    tr: "10.5281/zenodo.25540244"
+    de: "10.5281/zenodo.25540246"
+    fr: "10.5281/zenodo.25540248"
+    zh: "10.5281/zenodo.25540250"
+    es: "10.5281/zenodo.25540252"
+    ru: "10.5281/zenodo.25540254"
+    ko: "10.5281/zenodo.25540256"
+    sw: "10.5281/zenodo.25540258"
+    mn: "10.5281/zenodo.25540260"
+    ja: "10.5281/zenodo.25540262"
+  study:
+    en: "10.5281/zenodo.25540469"
+    tr: "10.5281/zenodo.25540475"
+    de: "10.5281/zenodo.25540481"
+    fr: "10.5281/zenodo.25540489"
+    zh: "10.5281/zenodo.25540498"
+    es: "10.5281/zenodo.25540518"
+  keynote:
+    en: "10.5281/zenodo.25540536"
+    tr: "10.5281/zenodo.25540551"
+    de: "10.5281/zenodo.25540556"
+    fr: "10.5281/zenodo.25540570"
+    zh: "10.5281/zenodo.25540581"
+    es: "10.5281/zenodo.25540591"
 translations:
   de:
     disclaimer_heading: "Author Disclaimer & Publication Statements"

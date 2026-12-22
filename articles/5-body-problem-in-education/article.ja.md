@@ -3,7 +3,7 @@ title: "学校教育の五体問題：宿題と評価の要求は国家教育当
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540262"
 orcid: "0009-0003-6925-4893"
 affiliation: "Independent Researcher（独立研究者）"
 contact: "polatdalkiran@gmail.com"

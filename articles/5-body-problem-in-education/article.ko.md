@@ -3,7 +3,7 @@ title: "학교 교육의 5체 문제: 숙제와 평가 요구는 국가 교육�
 author: "H.P. Dalkıran"
 date: "22.12.2026"
 version: "2.3.0-preprint"
-doi: "PENDING: DOI"
+doi: "10.5281/zenodo.25540256"
 orcid: "0009-0003-6925-4893"
 affiliation: "독립 연구자(Independent Researcher)"
 contact: "polatdalkiran@gmail.com"
